@@ -266,7 +266,8 @@ test("the best matches fill the top row from the left", async ({ page }, info) =
 test("a card with no caption shows a readable structure label, not the raw key", async ({ page }) => {
   await page.goto("./");
   const lib = await (await page.request.get("data/library.json")).json();
-  const raw = lib.items.filter((i) => !i.caption);
+  const text = await (await page.request.get(lib.text)).json(); // captions sit beside the index
+  const raw = lib.items.filter((i) => !text[i.id].caption);
   expect(raw.length).toBeGreaterThan(0);
   for (const item of raw) expect(item.subtitle).not.toContain("_");
 });
@@ -935,4 +936,35 @@ test("the footer links to the code and the library, and credits the figures", as
     expect(bg === "rgba(0, 0, 0, 0)" || bg === "transparent", `${fg} on ${bg}`).toBe(true);
   }
   await expect(foot).toContainText("belong to their authors");
+});
+
+// ---- the index and its long text ----
+test("the grid shows before the long text arrives", async ({ page }) => {
+  let release;
+  const held = new Promise((r) => (release = r));
+  await page.route("**/data/library-text.json", async (route) => { await held; await route.continue(); });
+  await page.goto("./");
+  await expect(count(page)).toHaveText("648 of 648");
+  await expect(page.locator("#library a.card").first()).toBeVisible();
+  release();
+});
+
+test("search reaches the analysis once its text has loaded", async ({ page }) => {
+  await page.goto("./");
+  await libraryReady(page);
+  // a word that is in analyses but in no title or short subtitle
+  await page.locator("#library input[type=search]").fill("Composition");
+  await expect.poll(async () => Number((await count(page).innerText()).split(" of ")[0])).toBeGreaterThan(100);
+});
+
+test("a figure opened before its text has loaded fills in when the text arrives", async ({ page }) => {
+  let release;
+  const held = new Promise((r) => (release = r));
+  await page.route("**/data/library-text.json", async (route) => { await held; await route.continue(); });
+  await page.goto("./");
+  await libraryReady(page);
+  await page.locator("#library a.card").first().click();
+  const analysis = page.locator("#library dialog .d-analysis");
+  release();
+  await expect(analysis).not.toBeEmpty();
 });

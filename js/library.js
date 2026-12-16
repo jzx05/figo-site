@@ -209,13 +209,19 @@ export function initLibrary(root, collections) {
     openDialog(byId.get(card.dataset.id));
   });
 
+  let openItem = null;
+  function fillText(item) {
+    dialog.querySelector(".d-caption").textContent = item.caption || item.subtitle;
+    dialog.querySelector(".d-analysis").textContent = item.analysis || "";
+  }
+
   function openDialog(item) {
+    openItem = item;
     dialog.querySelector("img").src = item.large; // the only place a large image is requested
     dialog.querySelector("img").alt = item.title;
     dialog.querySelector("h3").textContent = item.title;
     dialog.setAttribute("aria-label", item.title);
-    dialog.querySelector(".d-caption").textContent = item.caption || item.subtitle;
-    dialog.querySelector(".d-analysis").textContent = item.analysis;
+    fillText(item);
     dialog.querySelector(".d-meta").textContent =
       [item.venue, label(item.structure), item.orientation, item.topics.map(label).join(", "), `source: ${item.source}`, item.license && `license: ${item.license}`]
         .filter(Boolean)
@@ -233,6 +239,20 @@ export function initLibrary(root, collections) {
     dialog.querySelector("img").removeAttribute("src");
     opener?.focus();
   });
+
+  // The long text (caption, analysis) loads after the grid; merge it into the items it
+  // belongs to, then refresh what depends on it: the search results and an open dialog.
+  for (const [key, collection] of Object.entries(collections)) {
+    if (!collection.text) continue;
+    fetch(collection.text)
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`${collection.text}: HTTP ${r.status}`))))
+      .then((text) => {
+        for (const item of collection.items) Object.assign(item, text[item.id]);
+        if (key === name && search.value.trim()) update();
+        if (openItem && text[openItem.id]) fillText(openItem);
+      })
+      .catch((error) => console.warn("library text not loaded:", error.message));
+  }
 
   search.addEventListener("input", update);
   matchMedia("(max-width: 899px)").addEventListener("change", update);
