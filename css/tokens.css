@@ -1,0 +1,57 @@
+@font-face {
+  font-family: "Geist";
+  src: url("../fonts/geist-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Mono";
+  src: url("../fonts/geist-mono-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  /* Ghibli: a summer sky over a meadow, cream paper, dusk accents. No black, no white. */
+  --sky-top: #6fa8d8;     /* high summer sky */
+  --sky-mid: #a9d1ea;
+  --horizon: #f7e8c8;     /* warm haze at the horizon */
+  --bg: #f6efdc;          /* cream paper */
+  --bg-2: #eef3e2;        /* pale meadow, for alternate sections */
+  --card: #fffaf0;        /* warm card, never pure white */
+  --card-line: #e4d9bf;
+  --ink: #2e3b33;         /* forest ink for text, not black */
+  --muted: #5f6b5c;
+  --blue: #2f6b9a;        /* deep sky, the one accent for links and selection */
+  --blue-soft: #dbe9f2;
+  --meadow: #6a9a52;
+  --meadow-soft: #e3eed6;
+  --dusk: #e0895a;        /* sunset orange */
+  --dusk-soft: #f8e2d0;
+  /* the forest panels (gate, access, code), deep green instead of black */
+  --night: #1f3a33;
+  --night-2: #2a4b40;
+  --night-ink: #f4f0dc;
+  --night-muted: #c8d6bd;
+  --glow: #f4c97a;        /* lantern gold */
+  --glow-2: #e0895a;
+  --shadow: 0 1px 2px rgba(46, 59, 51, 0.05), 0 18px 40px -22px rgba(74, 64, 38, 0.35);
+  --text: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "Geist Mono", ui-monospace, "SF Mono", monospace;
+}
+
+/* Every figure sits on a card with a thin border and a soft shadow. */
+.plate {
+  background: var(--card);
+  border: 1px solid var(--card-line);
+  border-radius: 16px;
+  padding: 10px;
+  box-shadow: var(--shadow);
+}
+.plate img { display: block; width: 100%; height: auto; border-radius: 8px; }
+
+/* A placeholder is visibly not output. */
+.hatch {
+  background: repeating-linear-gradient(45deg, #efe6cf, #efe6cf 8px, #f6efdc 8px, #f6efdc 16px);
+  border: 1px dashed #cdbf99;
+}

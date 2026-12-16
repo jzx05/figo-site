@@ -1,0 +1,261 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 711" width="1200" height="711" font-family="PH Termes, TeX Gyre Termes, Times New Roman, serif">
+  <defs>
+    <style>marker path {stroke-linecap:round;stroke-linejoin:round} #ph-arrow-18 path {stroke-width:2.45} #ph-arrow-19 path, #ph-arrow-20 path {stroke-width:2.15}</style>
+    <style>@font-face{font-family:'PH Termes';font-weight:400;src:url('fonts/texgyretermes-regular.ttf') format('truetype')}@font-face{font-family:'PH Termes';font-weight:700;src:url('fonts/texgyretermes-bold.ttf') format('truetype')}</style>
+    <marker id="ph-arrow" viewBox="0 0 10 10" refX="1.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="15.6" markerHeight="13.3" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#000000" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-2" viewBox="0 0 10 10" refX="1.3" refY="5" markerUnits="userSpaceOnUse" markerWidth="19.2" markerHeight="17.9" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#006ec0" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-3" viewBox="0 0 10 10" refX="1.4" refY="5" markerUnits="userSpaceOnUse" markerWidth="11.8" markerHeight="10.1" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#00867f" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-4" viewBox="0 0 10 10" refX="2.8" refY="5" markerUnits="userSpaceOnUse" markerWidth="9.6" markerHeight="8.2" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#00837a" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-5" viewBox="0 0 10 10" refX="1.4" refY="5" markerUnits="userSpaceOnUse" markerWidth="12.8" markerHeight="11" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#00877d" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-6" viewBox="0 0 10 10" refX="1.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="11.7" markerHeight="10" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#00867e" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-7" viewBox="0 0 10 10" refX="2.9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9.7" markerHeight="8.3" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#00867c" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-8" viewBox="0 0 10 10" refX="1.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="12.8" markerHeight="10.9" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#00877d" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-9" viewBox="0 0 10 10" refX="2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11.3" markerHeight="9" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#c60166" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-10" viewBox="0 0 10 10" refX="2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11.4" markerHeight="9.1" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#c50165" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-11" viewBox="0 0 10 10" refX="1.9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10.9" markerHeight="10.9" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#c50165" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-12" viewBox="0 0 10 10" refX="1.9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10.9" markerHeight="10.9" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#c40163" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-13" viewBox="0 0 10 10" refX="2.1" refY="5" markerUnits="userSpaceOnUse" markerWidth="10.4" markerHeight="8.9" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#028680" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-14" viewBox="0 0 10 10" refX="2.1" refY="5" markerUnits="userSpaceOnUse" markerWidth="10.4" markerHeight="9.7" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#01867f" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-15" viewBox="0 0 10 10" refX="2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11.2" markerHeight="11.2" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#02857f" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-16" viewBox="0 0 10 10" refX="2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11.3" markerHeight="11.3" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#01867e" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+  <marker id="ph-arrow-17" viewBox="0 0 10 10" refX="2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse" preserveAspectRatio="none"><path fill="#000000" d="M 0 0 L 10 5 L 0 10 z" /></marker><marker id="ph-arrow-18" viewBox="0 0 10 10" refX="10" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse" preserveAspectRatio="none"><path fill="none" d="M 1 1 L 10 5 L 1 9" stroke-width="1.5" stroke="#006ec0" /></marker><marker id="ph-arrow-19" viewBox="0 0 10 10" refX="10" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse" preserveAspectRatio="none"><path fill="none" d="M 1 1 L 10 5 L 1 9" stroke-width="1.5" stroke="#00867f" /></marker><marker id="ph-arrow-20" viewBox="0 0 10 10" refX="10" refY="5" markerUnits="userSpaceOnUse" markerWidth="12.5" markerHeight="12.5" orient="auto-start-reverse" preserveAspectRatio="none"><path fill="none" d="M 1 1 L 10 5 L 1 9" stroke-width="1.5" stroke="#c70166" /></marker></defs>
+  <rect x="0" y="0" width="1200" height="711" fill="#ffffff" />
+  <g id="group-hidden" ph-role="group">
+    <rect x="12" y="249.9" width="1177.6" height="157" rx="11.1" fill="#f2f2f2" stroke="#7f7f7f" stroke-width="2.2" />
+    <path id="separator-lines" d="M428 12.8V688 M742 12.8V688 M12 242H1190 M12 414.9H1190" fill="none" stroke="#090909" stroke-width="2.18" stroke-dasharray="2.18 5.55" />
+    <g id="node-x-t0" ph-role="node" ph-label="Xt0">
+      <circle cx="214.5" cy="334.6" r="33.9" fill="#b8b8b8" />
+      <circle cx="208.3" cy="328.4" r="33.9" fill="#ecedfc" fill-opacity=".75" stroke="#6daee0" stroke-width="2.15" ph-frame="true" />
+    </g>
+    <g id="node-x-t1" ph-role="node" ph-label="Xt1">
+      <circle cx="528.6" cy="334.6" r="33.9" fill="#b8b8b8" />
+      <circle cx="522.4" cy="328.4" r="33.9" fill="#ecedfc" fill-opacity=".75" stroke="#6daee0" stroke-width="2.15" ph-frame="true" />
+    </g>
+    <g id="node-x-t2" ph-role="node" ph-label="Xt2">
+      <circle cx="842.6" cy="334.6" r="33.9" fill="#b8b8b8" />
+      <circle cx="836.4" cy="328.4" r="33.9" fill="#ecedfc" fill-opacity=".75" stroke="#6daee0" stroke-width="2.15" ph-frame="true" />
+    </g>
+    <g id="extra-ellipsis" ph-role="extra">
+      <rect x="1135.2" y="305" width="31.3" height="46" rx="14.2" fill="#f2f2f2" stroke="none" />
+    </g>
+    <g id="extra-start" ph-role="extra">
+      <rect x="65" y="314" width="55" height="30" fill="none" stroke="none" />
+    </g>
+  </g>
+  <g id="node-d2-t0" ph-role="node" ph-label="d2,t0">
+    <rect x="292" y="32.9" width="67" height="67" fill="#bfbfbf" />
+    <rect ph-frame="true" x="285.8" y="26.7" width="67" height="67" fill="#fff2f9" fill-opacity=".75" stroke="#e374ad" stroke-width="2.15" />
+  </g>
+  <g id="node-d2-t1" ph-role="node" ph-label="d2,t1">
+    <rect x="606" y="32.9" width="67" height="67" fill="#bfbfbf" />
+    <rect ph-frame="true" x="599.8" y="26.7" width="67" height="67" fill="#fff2f9" fill-opacity=".75" stroke="#e374ad" stroke-width="2.15" />
+  </g>
+  <g id="node-x2-t0" ph-role="node" ph-label="X2,t0">
+    <path d="M214.5 135.1l42.4 42.4-42.4 42.4-42.4-42.4Z" fill="#bfbfbf" />
+    <polygon ph-frame="true" points="208.3,128.9 250.7,171.3 208.3,213.7 165.9,171.3" fill="#edf4f4" fill-opacity=".75" stroke="#70bfbc" stroke-width="2.15" />
+  </g>
+  <g id="node-x2-t1" ph-role="node" ph-label="X2,t1">
+    <path d="M528.6 135.1l42.4 42.4-42.4 42.4-42.4-42.4Z" fill="#bfbfbf" />
+    <polygon ph-frame="true" points="522.4,128.9 564.8,171.3 522.4,213.7 480,171.3" fill="#edf4f4" fill-opacity=".75" stroke="#70bfbc" stroke-width="2.15" />
+  </g>
+  <g id="node-x2-t2" ph-role="node" ph-label="X2,t2">
+    <path d="M842.6 135.1l42.4 42.4-42.4 42.4-42.4-42.4Z" fill="#bfbfbf" />
+    <polygon ph-frame="true" points="836.4,128.9 878.8,171.3 836.4,213.7 794,171.3" fill="#edf4f4" fill-opacity=".75" stroke="#70bfbc" stroke-width="2.15" />
+  </g>
+  <g id="node-x1-t0" ph-role="node" ph-label="X1,t0">
+    <path d="M214.5 449.4l42.4 42.4-42.4 42.4-42.4-42.4Z" fill="#bfbfbf" />
+    <polygon ph-frame="true" points="208.3,443.2 250.7,485.6 208.3,528 165.9,485.6" fill="#edf4f4" fill-opacity=".75" stroke="#70bfbc" stroke-width="2.15" />
+  </g>
+  <g id="node-x1-t1" ph-role="node" ph-label="X1,t1">
+    <path d="M528.6 449.4l42.4 42.4-42.4 42.4-42.4-42.4Z" fill="#bfbfbf" />
+    <polygon ph-frame="true" points="522.4,443.2 564.8,485.6 522.4,528 480,485.6" fill="#edf4f4" fill-opacity=".75" stroke="#70bfbc" stroke-width="2.15" />
+  </g>
+  <g id="node-x1-t2" ph-role="node" ph-label="X1,t2">
+    <path d="M842.6 449.4l42.4 42.4-42.4 42.4-42.4-42.4Z" fill="#bfbfbf" />
+    <polygon ph-frame="true" points="836.4,443.2 878.8,485.6 836.4,528 794,485.6" fill="#edf4f4" fill-opacity=".75" stroke="#70bfbc" stroke-width="2.15" />
+  </g>
+  <g id="node-d1-t0" ph-role="node" ph-label="d1,t0">
+    <rect x="292" y="569.4" width="67" height="67" fill="#bfbfbf" />
+    <rect ph-frame="true" x="285.8" y="563.2" width="67" height="67" fill="#fff2f9" fill-opacity=".75" stroke="#e374ad" stroke-width="2.15" />
+  </g>
+  <g id="node-d1-t1" ph-role="node" ph-label="d1,t1">
+    <rect x="606" y="569.4" width="67" height="67" fill="#bfbfbf" />
+    <rect ph-frame="true" x="599.8" y="563.2" width="67" height="67" fill="#fff2f9" fill-opacity=".75" stroke="#e374ad" stroke-width="2.15" />
+  </g>
+  <g id="node-goal-top" ph-role="node" ph-label="Goal">
+    <ellipse cx="1111" cy="37.8" rx="23.45" ry="23.45" fill="#fff" stroke="#00867f" stroke-width="2.3" />
+  </g>
+  <g id="node-goal-bottom" ph-role="node" ph-label="Goal">
+    <ellipse cx="1111" cy="450.3" rx="23.45" ry="23.45" fill="#fff" stroke="#de4b2c" stroke-width="2.3" />
+  </g>
+  <g id="node-bubble-top" ph-role="node" ph-label="">
+    <ellipse cx="1071.8" cy="57.4" rx="7.4" ry="7.8" fill="#fdfefe" stroke="#01867f" stroke-width="2.3" />
+  </g>
+  <g id="node-bubble-bottom" ph-role="node" ph-label="">
+    <ellipse cx="1071.8" cy="473.8" rx="7.4" ry="7.4" fill="#fdfefd" stroke="#dd4b2c" stroke-width="2.3" />
+  </g>
+  <g id="extra-robot-top" ph-role="extra" fill="#fff" stroke="#00867f" stroke-width="2.17">
+    <rect ph-frame="true" x="986.3" y="70.2" width="96.4" height="134.6" fill="none" stroke="none" />
+    <path d="M1022.8 189V100.7a29.8 29.4 0 0 1 59.6 0V189Z" fill="#d8d8d8" />
+    <ellipse cx="1057.9" cy="91.6" rx="17.4" ry="14.65" />
+    <circle cx="1052.2" cy="189" r="14.7" />
+    <rect x="1014" y="102.9" width="4" height="4.3" />
+    <rect x="1017.1" y="100.7" width="19.7" height="8.7" />
+    <path d="M987.4 147.7H1002V162.5M1002 147.7L1052.2 127.1" fill="none" />
+  </g>
+  <g id="extra-robot-bottom" ph-role="extra" fill="#fff" stroke="#de4b2c" stroke-width="2.17">
+    <rect ph-frame="true" x="975.7" y="483.6" width="94.1" height="132.5" fill="none" stroke="none" />
+    <path d="M1011 601.4V513a29.4 29.4 0 0 1 58.8 0V601.4Z" fill="#d8d8d8" />
+    <ellipse cx="1046.3" cy="504" rx="17.4" ry="14.65" />
+    <circle cx="1040.4" cy="601.4" r="14.7" />
+    <rect x="1002.3" y="515.3" width="4" height="4.3" />
+    <rect x="1005.4" y="513.1" width="19.7" height="8.7" />
+    <path d="M975.7 560.1H990.4V574.9M990.4 560.1L1040.4 539.5" fill="none" />
+  </g>
+  <g id="edge-start-x-t0" ph-role="edge" ph-from="extra-start" ph-to="node-x-t0">
+    <path d="M 121.9 328.4 L 159.8 328.4" fill="none" stroke="#000000" stroke-width="2.2" marker-end="url(#ph-arrow-17)" /></g>
+  <g id="edge-x-t0-x-t1" ph-role="edge" ph-from="node-x-t0" ph-to="node-x-t1">
+    <path d="M 248 328.4 L 482.7 328.4" fill="none" stroke="#006ec0" stroke-width="2.6" marker-end="url(#ph-arrow-18)" /></g>
+  <g id="edge-x-t1-x-t2" ph-role="edge" ph-from="node-x-t1" ph-to="node-x-t2">
+    <path d="M 562.1 328.4 L 796.7 328.4" fill="none" stroke="#006ec0" stroke-width="2.6" marker-end="url(#ph-arrow-18)" />
+  </g>
+  <g id="edge-x-t2-ellipsis" ph-role="edge" ph-from="node-x-t2" ph-to="extra-ellipsis">
+    <path d="M 876.1 328.4 L 1129.4 328.4" fill="none" stroke="#006ec0" stroke-width="2.6" marker-end="url(#ph-arrow-18)" />
+  </g>
+  <g id="edge-x-t0-x2-t0" ph-role="edge" ph-from="node-x-t0" ph-to="node-x2-t0">
+    <path d="M 208.3 288.7 L 208.3 219.5" fill="none" stroke="#00867f" stroke-width="2.18" marker-end="url(#ph-arrow-19)" />
+  </g>
+  <g id="edge-x-t1-x2-t1" ph-role="edge" ph-from="node-x-t1" ph-to="node-x2-t1">
+    <path d="M 522.4 288.7 L 522.4 219.5" fill="none" stroke="#00867f" stroke-width="2.18" marker-end="url(#ph-arrow-19)" />
+  </g>
+  <g id="edge-x-t2-x2-t2" ph-role="edge" ph-from="node-x-t2" ph-to="node-x2-t2">
+    <path d="M 836.4 288.7 L 836.4 219.5" fill="none" stroke="#00867f" stroke-width="2.18" marker-end="url(#ph-arrow-19)" />
+  </g>
+  <g id="edge-x-t0-x1-t0" ph-role="edge" ph-from="node-x-t0" ph-to="node-x1-t0">
+    <path d="M 208.3 368.1 L 208.3 437.4" fill="none" stroke="#00867f" stroke-width="2.18" marker-end="url(#ph-arrow-19)" /></g>
+  <g id="edge-x-t1-x1-t1" ph-role="edge" ph-from="node-x-t1" ph-to="node-x1-t1">
+    <path d="M 522.4 368.1 L 522.4 437.4" fill="none" stroke="#00867f" stroke-width="2.18" marker-end="url(#ph-arrow-19)" />
+  </g>
+  <g id="edge-x-t2-x1-t2" ph-role="edge" ph-from="node-x-t2" ph-to="node-x1-t2">
+    <path d="M 836.4 368.1 L 836.4 437.4" fill="none" stroke="#00867f" stroke-width="2.18" marker-end="url(#ph-arrow-19)" />
+  </g>
+  <g id="edge-d2-t0-x-t1" ph-role="edge" ph-from="node-d2-t0" ph-to="node-x-t1">
+    <path d="M319.3 93.7 Q319.3 236.6 482.6 309.6" fill="none" stroke="#c70166" stroke-width="2.18" marker-end="url(#ph-arrow-20)" /></g>
+  <g id="edge-d2-t1-x-t2" ph-role="edge" ph-from="node-d2-t1" ph-to="node-x-t2">
+    <path d="M633.3 93.7 Q633.3 236.6 796.6 309.6" fill="none" stroke="#c70166" stroke-width="2.18" marker-end="url(#ph-arrow-20)" />
+  </g>
+  <g id="edge-d1-t0-x-t1" ph-role="edge" ph-from="node-d1-t0" ph-to="node-x-t1">
+    <path d="M319.3 563.2 Q319.3 420.3 482.6 347.3" fill="none" stroke="#c70166" stroke-width="2.18" marker-end="url(#ph-arrow-20)" />
+  </g>
+  <g id="edge-d1-t1-x-t2" ph-role="edge" ph-from="node-d1-t1" ph-to="node-x-t2">
+    <path d="M633.3 563.2 Q633.3 420.3 796.6 347.3" fill="none" stroke="#c70166" stroke-width="2.18" marker-end="url(#ph-arrow-20)" />
+  </g>
+  <g id="edge-d2-t0-x2-t1" ph-role="edge" ph-from="node-d2-t0" ph-to="node-x2-t1">
+    <path d="M319.3 93.7 Q319.3 173 474.2 171.3" fill="none" stroke="#00867f" stroke-width="2.18" marker-end="url(#ph-arrow-19)" />
+  </g>
+  <g id="edge-d2-t1-x2-t2" ph-role="edge" ph-from="node-d2-t1" ph-to="node-x2-t2">
+    <path d="M633.3 93.7 Q633.3 173 788.2 171.3" fill="none" stroke="#00867f" stroke-width="2.18" marker-end="url(#ph-arrow-19)" />
+  </g>
+  <g id="edge-d1-t0-x1-t1" ph-role="edge" ph-from="node-d1-t0" ph-to="node-x1-t1">
+    <path d="M319.3 563.2 Q319.3 483.9 474.2 485.6" fill="none" stroke="#00867f" stroke-width="2.18" marker-end="url(#ph-arrow-19)" />
+  </g>
+  <g id="edge-d1-t1-x1-t2" ph-role="edge" ph-from="node-d1-t1" ph-to="node-x1-t2">
+    <path d="M633.3 563.2 Q633.3 483.9 788.2 485.6" fill="none" stroke="#00867f" stroke-width="2.18" marker-end="url(#ph-arrow-19)" />
+  </g>
+  <g id="layer-text">
+    <g id="label-hidden" ph-role="title" ph-owner="group-hidden">
+      <text x="1043.3" y="389.4" font-size="18.9" fill="#000000" dominant-baseline="middle">Hidden</text>
+    </g>
+    <g font-family="Arial, sans-serif" fill="#6eb9b6">
+      <text x="297" y="66.6" font-size="28" ph-owner="node-d2-t0"><tspan font-style="italic">d</tspan><tspan x="310.7" y="70.5" font-size="19" fill="#e26ca5">2</tspan><tspan font-size="19">,</tspan><tspan font-size="19" font-style="italic" dx="1">t</tspan><tspan font-size="13.4" dy="3.5">0</tspan></text>
+      <text x="611" y="66.9" font-size="28" ph-owner="node-d2-t1"><tspan font-style="italic">d</tspan><tspan x="624.7" y="70.5" font-size="19" fill="#e26ca5">2</tspan><tspan font-size="19">,</tspan><tspan font-size="19" font-style="italic" dx="1">t</tspan><tspan font-size="13.4" dy="3.5">1</tspan></text>
+      <text x="186.9" y="174.8" font-size="28" ph-owner="node-x2-t0"><tspan font-style="italic">x</tspan><tspan x="199.6" y="178.7" font-size="19" fill="#e26ca5">2</tspan><tspan font-size="19">,</tspan><tspan font-size="19" font-style="italic" dx="1">t</tspan><tspan font-size="13.4" dy="3.5">0</tspan></text>
+      <text x="501" y="175.2" font-size="28" ph-owner="node-x2-t1"><tspan font-style="italic">x</tspan><tspan x="513.7" y="178.7" font-size="19" fill="#e26ca5">2</tspan><tspan font-size="19">,</tspan><tspan font-size="19" font-style="italic" dx="1">t</tspan><tspan font-size="13.4" dy="3.5">1</tspan></text>
+      <text x="815" y="175.2" font-size="28" ph-owner="node-x2-t2"><tspan font-style="italic">x</tspan><tspan x="827.7" y="178.7" font-size="19" fill="#e26ca5">2</tspan><tspan font-size="19">,</tspan><tspan font-size="19" font-style="italic" dx="1">t</tspan><tspan font-size="13.4" dy="3.5">2</tspan></text>
+    </g>
+    <g font-family="Arial,sans-serif" fill="#707076">
+      <text x="194.7" y="332.1" font-size="28" ph-owner="node-x-t0"><tspan font-style="italic">x</tspan><tspan font-size="19" font-style="italic" dy="4.4">t</tspan><tspan font-size="13.4" dy="2.7" dx="-1">0</tspan></text>
+      <text x="508.7" y="332.1" font-size="28" ph-owner="node-x-t1"><tspan font-style="italic">x</tspan><tspan font-size="19" font-style="italic" dy="4.4">t</tspan><tspan font-size="13.4" dy="2.7" dx="-1">1</tspan></text>
+      <text x="822.7" y="332.1" font-size="28" ph-owner="node-x-t2"><tspan font-style="italic">x</tspan><tspan font-size="19" font-style="italic" dy="4.4">t</tspan><tspan font-size="13.4" dy="2.7" dx="-1">2</tspan></text>
+    </g>
+    <g font-family="Arial, sans-serif" fill="#ee9585">
+      <text x="186.9" y="489" font-size="28" ph-owner="node-x1-t0"><tspan font-style="italic">x</tspan><tspan x="199.6" y="492.9" font-size="19" fill="#e26ca5">1</tspan><tspan font-size="19">,</tspan><tspan font-size="19" font-style="italic" dx="1">t</tspan><tspan font-size="13.4" dy="3.5">0</tspan></text>
+      <text x="501" y="489.4" font-size="28" ph-owner="node-x1-t1"><tspan font-style="italic">x</tspan><tspan x="513.7" y="492.9" font-size="19" fill="#e26ca5">1</tspan><tspan font-size="19">,</tspan><tspan font-size="19" font-style="italic" dx="1">t</tspan><tspan font-size="13.4" dy="3.5">1</tspan></text>
+      <text x="815" y="489.4" font-size="28" ph-owner="node-x1-t2"><tspan font-style="italic">x</tspan><tspan x="827.7" y="492.9" font-size="19" fill="#e26ca5">1</tspan><tspan font-size="19">,</tspan><tspan font-size="19" font-style="italic" dx="1">t</tspan><tspan font-size="13.4" dy="3.5">2</tspan></text>
+      <text x="297" y="603.1" font-size="28" ph-owner="node-d1-t0"><tspan font-style="italic">d</tspan><tspan x="310.7" y="607" font-size="19" fill="#e26ca5">1</tspan><tspan font-size="19">,</tspan><tspan font-size="19" font-style="italic" dx="1">t</tspan><tspan font-size="13.4" dy="3.5">0</tspan></text>
+      <text x="611" y="603.1" font-size="28" ph-owner="node-d1-t1"><tspan font-style="italic">d</tspan><tspan x="624.7" y="607" font-size="19" fill="#e26ca5">1</tspan><tspan font-size="19">,</tspan><tspan font-size="19" font-style="italic" dx="1">t</tspan><tspan font-size="13.4" dy="3.5">1</tspan></text>
+    </g>
+    <text x="1111" y="39.55" font-size="18.9" fill="#00857e" dominant-baseline="middle" text-anchor="middle" ph-owner="node-goal-top">Goal</text>
+    <text x="1111" y="452" font-size="18.9" fill="#dd4a2b" dominant-baseline="middle" text-anchor="middle" ph-owner="node-goal-bottom">Goal</text>
+    <text x="1150.3" y="330" font-size="25.5" fill="#000" font-family="Arial,sans-serif" text-anchor="middle" ph-owner="extra-ellipsis">...</text>
+    <text x="92.4" y="330" font-size="26.4" fill="#000000" dominant-baseline="middle" text-anchor="middle" ph-owner="extra-start">start</text>
+    <g id="label-tau-0" ph-role="label">
+      <text x="277.4" y="320.5" font-size="13.65" font-family="Arial,sans-serif"><tspan font-style="italic" font-family="PH Termes">τ</tspan>(<tspan font-style="italic">x</tspan>, <tspan font-style="italic">d</tspan><tspan dy="2.1" font-size="9.7" fill="#cd006b">1</tspan><tspan dy="-2.1">, </tspan><tspan font-style="italic">d</tspan><tspan dy="2.1" font-size="9.7" fill="#cd006b">2</tspan><tspan dy="-2.1">)</tspan></text>
+    </g>
+    <g id="label-rho-0" ph-role="label">
+      <text x="266.2" y="343.3" font-size="13.65" font-family="Arial,sans-serif"><tspan font-style="italic" font-family="PH Termes">ρ</tspan>(<tspan font-style="italic">x</tspan>, <tspan font-style="italic">d</tspan><tspan dy="2.1" font-size="9.7" fill="#cd006b">1</tspan><tspan dy="-2.1">, </tspan><tspan font-style="italic">d</tspan><tspan dy="2.1" font-size="9.7" fill="#cd006b">2</tspan><tspan dy="-2.1">)</tspan></text>
+    </g>
+    <g id="label-tau-1" ph-role="label">
+      <text x="591.4" y="320.5" font-size="13.65" font-family="Arial,sans-serif"><tspan font-style="italic" font-family="PH Termes">τ</tspan>(<tspan font-style="italic">x</tspan>, <tspan font-style="italic">d</tspan><tspan dy="2.1" font-size="9.7" fill="#cd006b">1</tspan><tspan dy="-2.1">, </tspan><tspan font-style="italic">d</tspan><tspan dy="2.1" font-size="9.7" fill="#cd006b">2</tspan><tspan dy="-2.1">)</tspan></text>
+    </g>
+    <g id="label-rho-1" ph-role="label">
+      <text x="580.2" y="343.3" font-size="13.65" font-family="Arial,sans-serif"><tspan font-style="italic" font-family="PH Termes">ρ</tspan>(<tspan font-style="italic">x</tspan>, <tspan font-style="italic">d</tspan><tspan dy="2.1" font-size="9.7" fill="#cd006b">1</tspan><tspan dy="-2.1">, </tspan><tspan font-style="italic">d</tspan><tspan dy="2.1" font-size="9.7" fill="#cd006b">2</tspan><tspan dy="-2.1">)</tspan></text>
+    </g>
+    <g id="label-tau-2" ph-role="label">
+      <text x="911" y="320.5" font-size="13.65" font-family="Arial,sans-serif"><tspan font-style="italic" font-family="PH Termes">τ</tspan>(<tspan font-style="italic">x</tspan>, <tspan font-style="italic">d</tspan><tspan dy="2.1" font-size="9.7" fill="#cd006b">1</tspan><tspan dy="-2.1">, </tspan><tspan font-style="italic">d</tspan><tspan dy="2.1" font-size="9.7" fill="#cd006b">2</tspan><tspan dy="-2.1">)</tspan></text>
+    </g>
+    <g id="label-rho-2" ph-role="label">
+      <text x="898.9" y="343.3" font-size="13.65" font-family="Arial,sans-serif"><tspan font-style="italic" font-family="PH Termes">ρ</tspan>(<tspan font-style="italic">x</tspan>, <tspan font-style="italic">d</tspan><tspan dy="2.1" font-size="9.7" fill="#cd006b">1</tspan><tspan dy="-2.1">, </tspan><tspan font-style="italic">d</tspan><tspan dy="2.1" font-size="9.7" fill="#cd006b">2</tspan><tspan dy="-2.1">)</tspan></text>
+    </g>
+    <g id="label-view-top" ph-role="label">
+      <text x="974.2" y="222.6" font-size="18.9" fill="#01867f" dominant-baseline="middle">(P)layer’s viewpoint</text>
+    </g>
+    <g id="label-view-bottom" ph-role="label">
+      <text x="974.2" y="631.5" font-size="18.9" fill="#de4b2c" dominant-baseline="middle">(P)layer’s viewpoint</text>
+    </g>
+    <g id="label-time" ph-role="label">
+      <text x="101" y="695.8" font-size="27.4" fill="#000000" dominant-baseline="middle">Time</text>
+    </g>
+    <g id="label-t0" ph-role="label">
+      <text x="311" y="702" font-family="Arial,sans-serif" font-size="28"><tspan font-style="italic">t</tspan><tspan font-size="19" dy="4" dx="-1.7">0</tspan></text>
+    </g>
+    <g id="label-t1" ph-role="label">
+      <text x="625" y="702" font-family="Arial,sans-serif" font-size="28"><tspan font-style="italic">t</tspan><tspan font-size="19" dy="4" dx="-1.7">1</tspan></text>
+    </g>
+    <g id="label-t2" ph-role="label">
+      <text x="939" y="702" font-family="Arial,sans-serif" font-size="28"><tspan font-style="italic">t</tspan><tspan font-size="19" dy="4" dx="-1.7">2</tspan></text>
+    </g>
+  </g>
+</svg>

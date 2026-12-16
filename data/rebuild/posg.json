@@ -1,0 +1,710 @@
+{
+ "slug": "posg",
+ "title": "(ε)-Optimally Solving Two-Player Zero-Sum POSGs",
+ "canvas": [
+  1200.0,
+  711.0
+ ],
+ "original": {
+  "src": "img/rebuild/posg/original.jpg",
+  "size": [
+   1600,
+   948
+  ]
+ },
+ "parts": [
+  {
+   "id": "group-hidden",
+   "role": "group",
+   "texts": [
+    "Hidden",
+    "xt0",
+    "xt1",
+    "xt2",
+    "...",
+    "start"
+   ],
+   "bbox": [
+    12.0,
+    12.8,
+    1178.0,
+    675.2
+   ]
+  },
+  {
+   "id": "separator-lines",
+   "role": "element",
+   "texts": [],
+   "bbox": [
+    12.0,
+    12.8,
+    1178.0,
+    675.2
+   ]
+  },
+  {
+   "id": "node-x-t0",
+   "role": "node",
+   "texts": [
+    "xt0"
+   ],
+   "bbox": [
+    174.4,
+    294.5,
+    74.0,
+    74.0
+   ]
+  },
+  {
+   "id": "node-x-t1",
+   "role": "node",
+   "texts": [
+    "xt1"
+   ],
+   "bbox": [
+    488.5,
+    294.5,
+    74.0,
+    74.0
+   ]
+  },
+  {
+   "id": "node-x-t2",
+   "role": "node",
+   "texts": [
+    "xt2"
+   ],
+   "bbox": [
+    802.5,
+    294.5,
+    74.0,
+    74.0
+   ]
+  },
+  {
+   "id": "extra-ellipsis",
+   "role": "extra",
+   "texts": [
+    "..."
+   ],
+   "bbox": [
+    1135.2,
+    305.0,
+    31.3,
+    46.0
+   ]
+  },
+  {
+   "id": "extra-start",
+   "role": "extra",
+   "texts": [
+    "start"
+   ],
+   "bbox": [
+    65.0,
+    314.0,
+    55.0,
+    30.0
+   ]
+  },
+  {
+   "id": "node-d2-t0",
+   "role": "node",
+   "texts": [
+    "d2,t0"
+   ],
+   "bbox": [
+    285.8,
+    26.7,
+    73.2,
+    73.2
+   ]
+  },
+  {
+   "id": "node-d2-t1",
+   "role": "node",
+   "texts": [
+    "d2,t1"
+   ],
+   "bbox": [
+    599.8,
+    26.7,
+    73.2,
+    73.2
+   ]
+  },
+  {
+   "id": "node-x2-t0",
+   "role": "node",
+   "texts": [
+    "x2,t0"
+   ],
+   "bbox": [
+    165.9,
+    128.9,
+    91.0,
+    91.0
+   ]
+  },
+  {
+   "id": "node-x2-t1",
+   "role": "node",
+   "texts": [
+    "x2,t1"
+   ],
+   "bbox": [
+    480.0,
+    128.9,
+    91.0,
+    91.0
+   ]
+  },
+  {
+   "id": "node-x2-t2",
+   "role": "node",
+   "texts": [
+    "x2,t2"
+   ],
+   "bbox": [
+    794.0,
+    128.9,
+    91.0,
+    91.0
+   ]
+  },
+  {
+   "id": "node-x1-t0",
+   "role": "node",
+   "texts": [
+    "x1,t0"
+   ],
+   "bbox": [
+    165.9,
+    443.2,
+    91.0,
+    91.0
+   ]
+  },
+  {
+   "id": "node-x1-t1",
+   "role": "node",
+   "texts": [
+    "x1,t1"
+   ],
+   "bbox": [
+    480.0,
+    443.2,
+    91.0,
+    91.0
+   ]
+  },
+  {
+   "id": "node-x1-t2",
+   "role": "node",
+   "texts": [
+    "x1,t2"
+   ],
+   "bbox": [
+    794.0,
+    443.2,
+    91.0,
+    91.0
+   ]
+  },
+  {
+   "id": "node-d1-t0",
+   "role": "node",
+   "texts": [
+    "d1,t0"
+   ],
+   "bbox": [
+    285.8,
+    563.2,
+    73.2,
+    73.2
+   ]
+  },
+  {
+   "id": "node-d1-t1",
+   "role": "node",
+   "texts": [
+    "d1,t1"
+   ],
+   "bbox": [
+    599.8,
+    563.2,
+    73.2,
+    73.2
+   ]
+  },
+  {
+   "id": "node-goal-top",
+   "role": "node",
+   "texts": [
+    "Goal"
+   ],
+   "bbox": [
+    1087.6,
+    14.3,
+    46.9,
+    46.9
+   ]
+  },
+  {
+   "id": "node-goal-bottom",
+   "role": "node",
+   "texts": [
+    "Goal"
+   ],
+   "bbox": [
+    1087.6,
+    426.8,
+    46.9,
+    46.9
+   ]
+  },
+  {
+   "id": "node-bubble-top",
+   "role": "node",
+   "texts": [],
+   "bbox": [
+    1064.4,
+    49.6,
+    14.8,
+    15.6
+   ]
+  },
+  {
+   "id": "node-bubble-bottom",
+   "role": "node",
+   "texts": [],
+   "bbox": [
+    1064.4,
+    466.4,
+    14.8,
+    14.8
+   ]
+  },
+  {
+   "id": "extra-robot-top",
+   "role": "extra",
+   "texts": [],
+   "bbox": [
+    986.3,
+    70.2,
+    96.4,
+    134.6
+   ]
+  },
+  {
+   "id": "extra-robot-bottom",
+   "role": "extra",
+   "texts": [],
+   "bbox": [
+    975.7,
+    483.6,
+    94.1,
+    132.5
+   ]
+  },
+  {
+   "id": "edge-start-x-t0",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    121.9,
+    328.4,
+    37.9,
+    0.0
+   ]
+  },
+  {
+   "id": "edge-x-t0-x-t1",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    248.0,
+    328.4,
+    234.7,
+    0.0
+   ]
+  },
+  {
+   "id": "edge-x-t1-x-t2",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    562.1,
+    328.4,
+    234.6,
+    0.0
+   ]
+  },
+  {
+   "id": "edge-x-t2-ellipsis",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    876.1,
+    328.4,
+    253.3,
+    0.0
+   ]
+  },
+  {
+   "id": "edge-x-t0-x2-t0",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    208.3,
+    219.5,
+    0.0,
+    69.2
+   ]
+  },
+  {
+   "id": "edge-x-t1-x2-t1",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    522.4,
+    219.5,
+    0.0,
+    69.2
+   ]
+  },
+  {
+   "id": "edge-x-t2-x2-t2",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    836.4,
+    219.5,
+    0.0,
+    69.2
+   ]
+  },
+  {
+   "id": "edge-x-t0-x1-t0",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    208.3,
+    368.1,
+    0.0,
+    69.3
+   ]
+  },
+  {
+   "id": "edge-x-t1-x1-t1",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    522.4,
+    368.1,
+    0.0,
+    69.3
+   ]
+  },
+  {
+   "id": "edge-x-t2-x1-t2",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    836.4,
+    368.1,
+    0.0,
+    69.3
+   ]
+  },
+  {
+   "id": "edge-d2-t0-x-t1",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    319.3,
+    93.7,
+    163.3,
+    215.9
+   ]
+  },
+  {
+   "id": "edge-d2-t1-x-t2",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    633.3,
+    93.7,
+    163.3,
+    215.9
+   ]
+  },
+  {
+   "id": "edge-d1-t0-x-t1",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    319.3,
+    347.3,
+    163.3,
+    215.9
+   ]
+  },
+  {
+   "id": "edge-d1-t1-x-t2",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    633.3,
+    347.3,
+    163.3,
+    215.9
+   ]
+  },
+  {
+   "id": "edge-d2-t0-x2-t1",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    319.3,
+    93.7,
+    154.9,
+    77.6
+   ]
+  },
+  {
+   "id": "edge-d2-t1-x2-t2",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    633.3,
+    93.7,
+    154.9,
+    77.6
+   ]
+  },
+  {
+   "id": "edge-d1-t0-x1-t1",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    319.3,
+    485.6,
+    154.9,
+    77.6
+   ]
+  },
+  {
+   "id": "edge-d1-t1-x1-t2",
+   "role": "edge",
+   "texts": [],
+   "bbox": [
+    633.3,
+    485.6,
+    154.9,
+    77.6
+   ]
+  },
+  {
+   "id": "layer-text",
+   "role": "element",
+   "texts": [
+    "τ(x, d1, d2)",
+    "ρ(x, d1, d2)",
+    "τ(x, d1, d2)",
+    "ρ(x, d1, d2)",
+    "τ(x, d1, d2)",
+    "ρ(x, d1, d2)",
+    "(P)layer’s viewpoint",
+    "(P)layer’s viewpoint"
+   ],
+   "bbox": [
+    68.4,
+    23.8,
+    1092.5,
+    687.2
+   ]
+  },
+  {
+   "id": "label-hidden",
+   "role": "title",
+   "texts": [
+    "Hidden"
+   ],
+   "bbox": [
+    1043.3,
+    373.6,
+    59.0,
+    25.0
+   ]
+  },
+  {
+   "id": "label-tau-0",
+   "role": "label",
+   "texts": [
+    "τ(x, d1, d2)"
+   ],
+   "bbox": [
+    277.4,
+    306.5,
+    64.1,
+    19.1
+   ]
+  },
+  {
+   "id": "label-rho-0",
+   "role": "label",
+   "texts": [
+    "ρ(x, d1, d2)"
+   ],
+   "bbox": [
+    265.2,
+    329.3,
+    66.1,
+    19.1
+   ]
+  },
+  {
+   "id": "label-tau-1",
+   "role": "label",
+   "texts": [
+    "τ(x, d1, d2)"
+   ],
+   "bbox": [
+    591.4,
+    306.5,
+    64.1,
+    19.1
+   ]
+  },
+  {
+   "id": "label-rho-1",
+   "role": "label",
+   "texts": [
+    "ρ(x, d1, d2)"
+   ],
+   "bbox": [
+    579.2,
+    329.3,
+    66.1,
+    19.1
+   ]
+  },
+  {
+   "id": "label-tau-2",
+   "role": "label",
+   "texts": [
+    "τ(x, d1, d2)"
+   ],
+   "bbox": [
+    911.0,
+    306.5,
+    64.1,
+    19.1
+   ]
+  },
+  {
+   "id": "label-rho-2",
+   "role": "label",
+   "texts": [
+    "ρ(x, d1, d2)"
+   ],
+   "bbox": [
+    897.9,
+    329.3,
+    66.1,
+    19.1
+   ]
+  },
+  {
+   "id": "label-view-top",
+   "role": "label",
+   "texts": [
+    "(P)layer’s viewpoint"
+   ],
+   "bbox": [
+    974.2,
+    206.9,
+    155.0,
+    25.0
+   ]
+  },
+  {
+   "id": "label-view-bottom",
+   "role": "label",
+   "texts": [
+    "(P)layer’s viewpoint"
+   ],
+   "bbox": [
+    974.2,
+    615.8,
+    155.0,
+    25.0
+   ]
+  },
+  {
+   "id": "label-time",
+   "role": "label",
+   "texts": [
+    "Time"
+   ],
+   "bbox": [
+    101.0,
+    673.0,
+    56.0,
+    37.0
+   ]
+  },
+  {
+   "id": "label-t0",
+   "role": "label",
+   "texts": [
+    "t0"
+   ],
+   "bbox": [
+    311.0,
+    677.0,
+    16.7,
+    34.0
+   ]
+  },
+  {
+   "id": "label-t1",
+   "role": "label",
+   "texts": [
+    "t1"
+   ],
+   "bbox": [
+    625.0,
+    677.0,
+    16.7,
+    34.0
+   ]
+  },
+  {
+   "id": "label-t2",
+   "role": "label",
+   "texts": [
+    "t2"
+   ],
+   "bbox": [
+    939.0,
+    677.0,
+    16.7,
+    34.0
+   ]
+  }
+ ],
+ "verdict": {
+  "passed": true,
+  "revision": 21,
+  "errors": 0,
+  "warnings": 0,
+  "classes": [
+   "assets",
+   "coverage",
+   "export",
+   "layout"
+  ]
+ }
+}

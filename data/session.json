@@ -1,0 +1,264 @@
+{
+ "command": "/figo-paper \"Dendritic Resonate-and-Fire Neuron.md\"",
+ "duration": 1054,
+ "lines": [
+  {
+   "kind": "command",
+   "text": "/figo-paper \"Dendritic Resonate-and-Fire Neuron.md\"",
+   "at": 0
+  },
+  {
+   "kind": "phase",
+   "text": "Idea: 4 Method",
+   "at": 158
+  },
+  {
+   "kind": "question",
+   "text": "What should the method overview make obvious first?",
+   "options": [
+    "The multi-dendritic neuron broadens frequency selectivity: different branches resonate at different frequencies and the soma integrates them.",
+    "The adaptive threshold converts recent spike history into a higher current threshold, producing sparse firing.",
+    "The complete efficiency story: dendritic convolutions and the causal threshold convolution make the neuron parallelizable while retaining sparse spikes."
+   ],
+   "at": 381,
+   "answer": "The complete efficiency story: dendritic convolutions and the causal threshold convolution make the neuron parallelizable while retaining sparse spikes."
+  },
+  {
+   "kind": "answer",
+   "text": "The complete efficiency story: dendritic convolutions and the causal threshold convolution make the neuron parallelizable while retaining sparse spikes.",
+   "auto": false,
+   "at": 395
+  },
+  {
+   "kind": "question",
+   "text": "Should the figure stay at the single-neuron mechanism level, or include a small surrounding SNN-layer context?",
+   "options": [
+    "Single D-RF neuron only: temporal input, multiple dendritic branches, weighted soma, adaptive threshold, and output spikes.",
+    "Neuron plus a minimal layer context: presynaptic spike sequence enters the D-RF neuron and its output spike sequence leaves toward the next layer."
+   ],
+   "at": 411,
+   "answer": "Single D-RF neuron only: temporal input, multiple dendritic branches, weighted soma, adaptive threshold, and output spikes."
+  },
+  {
+   "kind": "answer",
+   "text": "Single D-RF neuron only: temporal input, multiple dendritic branches, weighted soma, adaptive threshold, and output spikes.",
+   "auto": false,
+   "at": 431
+  },
+  {
+   "kind": "question",
+   "text": "Which canvas shape should the figure use for the 17.5 cm printed width?",
+   "options": [
+    "21:9 (2.33), approximately 17.5 × 7.5 cm",
+    "16:9 (1.78), approximately 17.5 × 9.8 cm",
+    "3:2 (1.5), approximately 17.5 × 11.7 cm",
+    "4:3 (1.33), approximately 17.5 × 13.1 cm"
+   ],
+   "at": 447,
+   "answer": "21:9 (2.33), approximately 17.5 × 7.5 cm"
+  },
+  {
+   "kind": "answer",
+   "text": "21:9 (2.33), approximately 17.5 × 7.5 cm",
+   "auto": true,
+   "at": 447
+  },
+  {
+   "kind": "question",
+   "text": "How should we show the source of the spike history? Section 4.3 speaks of prior spikes, but its parallel Conv1d expression uses earlier soma values compared with the original threshold, not the final sparse output.",
+   "options": [
+    "Show the soma splitting into a direct path and a preliminary spike train at the original threshold. Only past preliminary spikes enter the causal convolution; both paths meet at firing.",
+    "Show a past-spike window feeding the causal convolution, without specifying how those spikes are obtained. Keep the final output separate."
+   ],
+   "at": 531,
+   "answer": "Show the soma splitting into a direct path and a preliminary spike train at the original threshold. Only past preliminary spikes enter the causal convolution; both paths meet at firing."
+  },
+  {
+   "kind": "answer",
+   "text": "Show the soma splitting into a direct path and a preliminary spike train at the original threshold. Only past preliminary spikes enter the causal convolution; both paths meet at firing.",
+   "auto": true,
+   "at": 531
+  },
+  {
+   "kind": "question",
+   "text": "How should the neuron and its parallel implementation fit together, given the three views described in the paper’s Figure 2 caption?",
+   "options": [
+    "One left-to-right computation: parallel resonant kernels inside the branches, weighted soma, then causal thresholding and sparse output. Vary the layout across the three blueprints.",
+    "Three linked views like the caption: neuron structure, adaptive threshold detail, and a separate parallel computation view.",
+    "Two linked views: neuron schematic plus a single detailed implementation view covering both kinds of convolution."
+   ],
+   "at": 537,
+   "answer": "One left-to-right computation: parallel resonant kernels inside the branches, weighted soma, then causal thresholding and sparse output. Vary the layout across the three blueprints."
+  },
+  {
+   "kind": "answer",
+   "text": "One left-to-right computation: parallel resonant kernels inside the branches, weighted soma, then causal thresholding and sparse output. Vary the layout across the three blueprints.",
+   "auto": true,
+   "at": 537
+  },
+  {
+   "kind": "question",
+   "text": "How much mathematical detail should the 17.5 cm figure carry?",
+   "options": [
+    "Short labels and key signal symbols only: input, branch frequency, branch weights, soma potential, original and adaptive thresholds, sparse spikes. Use time traces and shared kernel windows to explain the rest.",
+    "Include the soma and firing equations alongside the signal diagrams; leave kernel details visual.",
+    "Words and signal diagrams only, without equations or variables."
+   ],
+   "at": 542,
+   "answer": "Short labels and key signal symbols only: input, branch frequency, branch weights, soma potential, original and adaptive thresholds, sparse spikes. Use time traces and shared kernel windows to explain the rest."
+  },
+  {
+   "kind": "answer",
+   "text": "Short labels and key signal symbols only: input, branch frequency, branch weights, soma potential, original and adaptive thresholds, sparse spikes. Use time traces and shared kernel windows to explain the rest.",
+   "auto": true,
+   "at": 542
+  },
+  {
+   "kind": "question",
+   "text": "How explicitly should the parallel dendritic convolution be illustrated?",
+   "options": [
+    "Show parallel damped kernels with different frequencies, each applied to the full shared input, with a compact FFT convolution label. Show causal Conv1d as shared taps over shifted past windows.",
+    "Show the same kernels and past windows without the FFT label; leave Fourier acceleration to the caption.",
+    "Expand the Fourier transform, pointwise product and inverse transform as operations alongside the causal convolution."
+   ],
+   "at": 549,
+   "answer": "Show parallel damped kernels with different frequencies, each applied to the full shared input, with a compact FFT convolution label. Show causal Conv1d as shared taps over shifted past windows."
+  },
+  {
+   "kind": "answer",
+   "text": "Show parallel damped kernels with different frequencies, each applied to the full shared input, with a compact FFT convolution label. Show causal Conv1d as shared taps over shifted past windows.",
+   "auto": true,
+   "at": 549
+  },
+  {
+   "kind": "answer",
+   "text": "Yes, write the figure from it",
+   "auto": true,
+   "at": 616
+  },
+  {
+   "kind": "title",
+   "text": "spec session ended",
+   "at": 764
+  },
+  {
+   "kind": "fact",
+   "text": "gate passed",
+   "at": 764
+  },
+  {
+   "kind": "fact",
+   "text": "agent did not finish",
+   "at": 764
+  },
+  {
+   "kind": "phase",
+   "text": "Figure: Dendritic Resonate-and-Fire neuron: parallel computation and sparse firing",
+   "at": 764
+  },
+  {
+   "kind": "title",
+   "text": "style session ended",
+   "at": 1015
+  },
+  {
+   "kind": "fact",
+   "text": "gate passed",
+   "at": 1015
+  },
+  {
+   "kind": "fact",
+   "text": "agent success",
+   "at": 1015
+  },
+  {
+   "kind": "answer",
+   "text": "figo-ref/icml-65673-fig01 (cited by 9 traits) …",
+   "auto": true,
+   "at": 1015
+  },
+  {
+   "kind": "title",
+   "text": "Reference chosen",
+   "at": 1015
+  },
+  {
+   "kind": "fact",
+   "text": "image set-1-2.png",
+   "at": 1015
+  },
+  {
+   "kind": "answer",
+   "text": "figurebench-dev/2402.05956 (cited by 10 traits) …",
+   "auto": true,
+   "at": 1015
+  },
+  {
+   "kind": "title",
+   "text": "Reference chosen",
+   "at": 1015
+  },
+  {
+   "kind": "fact",
+   "text": "image set-2-4.png",
+   "at": 1015
+  },
+  {
+   "kind": "answer",
+   "text": "figo-ref/2605.27020v1-fig01 (cited by 10 traits) …",
+   "auto": true,
+   "at": 1015
+  },
+  {
+   "kind": "title",
+   "text": "Reference chosen",
+   "at": 1015
+  },
+  {
+   "kind": "fact",
+   "text": "image set-3-1.png",
+   "at": 1015
+  },
+  {
+   "kind": "title",
+   "text": "Candidates",
+   "at": 1053
+  },
+  {
+   "kind": "item",
+   "text": "✓ c2 drawn",
+   "at": 1053
+  },
+  {
+   "kind": "item",
+   "text": "✓ c3 drawn",
+   "at": 1053
+  },
+  {
+   "kind": "item",
+   "text": "✓ c1 drawn",
+   "at": 1053
+  },
+  {
+   "kind": "answer",
+   "text": "c1: gemini-nano-banana-3, direction 1; labels 12/12 found, 4 line(s) not in the spec",
+   "auto": true,
+   "at": 1053
+  },
+  {
+   "kind": "title",
+   "text": "Blueprint: c1",
+   "at": 1053
+  },
+  {
+   "kind": "title",
+   "text": "Figure blueprint ready",
+   "at": 1053
+  },
+  {
+   "kind": "done",
+   "text": "Blueprint ready · 14m16s",
+   "at": 1053
+  }
+ ]
+}

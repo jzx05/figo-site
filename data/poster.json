@@ -1,0 +1,16 @@
+{
+ "title": "Collective Certified Robustness against Graph Injection Attacks",
+ "authors": "Yuni Lai, Bailin Pan, Kaihuang Chen, Yancheng Yuan, Kai Zhou",
+ "orientation": "portrait",
+ "layout": "full",
+ "style": "framed",
+ "theme": "mono",
+ "rounds": 5,
+ "minutes": 14,
+ "image": "img/poster/poster.jpg",
+ "pdf": "img/poster/poster.pdf",
+ "size": [
+  1800,
+  2546
+ ]
+}

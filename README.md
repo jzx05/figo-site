@@ -1,0 +1,44 @@
+# Figo site
+
+The showcase page for Figo: one page, eight
+screens, a searchable library of 648 method figures. Static files only, no build step.
+
+## View it
+
+```bash
+python3 -m http.server 4173      # then open http://localhost:4173/
+```
+
+The page needs HTTP; opening `index.html` from `file://` is not supported.
+
+## Test it
+
+```bash
+npm install
+npx playwright install chromium
+npm test                          # unit tests (search) and the browser tests
+```
+
+## What is real
+
+Every picture and number comes from a real Figo run, and a screen with no real run yet
+shows a hatched "to come" frame. The paper-to-figure screens use one run on
+*Adaptable Safe Policy Learning from Multi-task Data with Constraint Prioritized
+Decision Transformer* (NeurIPS 2025): `data/run.json` and `img/showcase/`.
+
+## The library
+
+`data/library.json` and `img/library/` are generated from Figo's exemplar library by
+`examples/scripts/site/build_library.py` in the Figo repository (not yet public):
+
+```bash
+python examples/scripts/site/build_library.py --out /path/to/figo-site
+```
+
+The figures belong to their authors. Each card names its source dataset and shows the
+license the index records; open a card for the paper link.
+
+## License
+
+The code is Apache-2.0 (see `LICENSE`). The figures in `img/library/` and the CoPDT
+figure in `img/showcase/` are not covered by it; see `NOTICE`.

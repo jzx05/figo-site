@@ -1,0 +1,42 @@
+Figo site
+Copyright 2026 the Figo authors. Licensed under the Apache License 2.0 (LICENSE).
+
+Fonts (fonts/), served from this repository:
+  - Geist (SIL Open Font License 1.1), Copyright 2024 The Geist Project Authors
+    (https://github.com/vercel/geist-font)
+  - Geist Mono (SIL Open Font License 1.1), Copyright 2024 The Geist Project Authors
+    (https://github.com/vercel/geist-font)
+  Packaged from the @fontsource-variable npm packages.
+  - TeX Gyre Termes regular and bold (fonts/texgyretermes-*.ttf), under the GUST
+    Font License (fonts/GUST-FONT-LICENSE.txt), the text face of the rebuilt
+    figure; copied from Figo's bundled fonts.
+
+The Apache License does not cover the pictures:
+  - img/library/ holds 648 method figures from other papers, reduced to
+    thumbnails and 1400 px views. They belong to their authors. data/library.json
+    records, per figure, its source dataset (paperdata, WestlakeNLP/FigureBench,
+    dwzhu/PaperBananaBench) and the license the index carries where it has one.
+  - img/showcase/ shows candidates an image model drew for the figure of the
+    NeurIPS 2025 paper "Adaptable Safe Policy Learning from Multi-task Data with
+    Constraint Prioritized Decision Transformer" (Xue et al.). The paper is theirs.
+  - img/rebuild/<example>/ holds a figure from another paper (original.jpg),
+    Figo's SVG reconstruction of it (figure.svg), and the pictures the
+    reconstruction crops from that figure (assets/). The examples are figures
+    of "AlignedGen: Aligning Style Across Generated Images" and
+    "(ε)-Optimally Solving Two-Player Zero-Sum POSGs". The figures and the papers
+    belong to their authors.
+  - img/poster/ holds a poster Figo made (poster.pdf, and poster.jpg rendered
+    from it) for "Collective Certified Robustness against Graph Injection
+    Attacks" (Lai, Pan, Chen, Yuan, Zhou). Its text and figures come from that
+    paper, which belongs to its authors.
+  - img/edit/ holds a figure of "Context-Aware Regularization with Markovian
+    Integration for Attention-Based Nucleotide Analysis" before (before.jpg) and
+    after (after.jpg) one Figo edit round. The figure and the paper belong to
+    their authors.
+  - img/posters/ holds 660 conference posters of ICLR 2026 and ICML 2026,
+    reduced to thumbnails and 2000 px views. They belong to their authors;
+    data/posters.json links each to its paper on OpenReview.
+  - data/session.json and img/session/ are one real /figo-paper session (pi
+    log, questions and the three blueprint candidates) for a figure of
+    "Dendritic Resonate-and-Fire Neuron for Effective and Efficient Long
+    Sequence Modeling". The paper belongs to its authors.

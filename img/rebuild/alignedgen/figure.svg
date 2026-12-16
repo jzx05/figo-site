@@ -1,0 +1,619 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 582" width="1200" height="582" font-family="PH Termes, TeX Gyre Termes, Times New Roman, serif">
+  <defs>
+    <style>@font-face{font-family:'PH Termes';font-weight:400;src:url('fonts/texgyretermes-regular.ttf') format('truetype')}@font-face{font-family:'PH Termes';font-weight:700;src:url('fonts/texgyretermes-bold.ttf') format('truetype')}</style>
+    <style>#label-text-tar text,#label-text-ref text,#label-image-ref text,#label-image-tar text{letter-spacing:-0.16px} g[id^='part-']:not(#part-cache) rect {stroke:none;rx:1px;ry:1px;width:31.8px;height:31.8px} .token-frame {fill:none;stroke:#404040;stroke-width:1.3;stroke-dasharray:10.4 4;rx:1.5px}</style>
+    <linearGradient id="ph-fill-group-dog-grid" x1="0.0" y1="0.0" x2="1.0" y2="1.0">
+      <stop offset="0" stop-color="#a28e6c" />
+      <stop offset="1" stop-color="#b5a483" />
+    </linearGradient>
+    <linearGradient id="ph-fill-node-dog" x1="0.0" y1="0.0" x2="1.0" y2="1.0">
+      <stop offset="0" stop-color="#d6bd91" />
+      <stop offset="1" stop-color="#f3dbaf" />
+    </linearGradient>
+    <marker id="ph-arrow" viewBox="0 0 10 10" refX="1.7" refY="5" markerUnits="userSpaceOnUse" markerWidth="6" markerHeight="6" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#d9d9d9" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-2" viewBox="0 0 10 10" refX="4" refY="5" markerUnits="userSpaceOnUse" markerWidth="5" markerHeight="6" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#000000" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-3" viewBox="0 0 10 10" refX="3.3" refY="5" markerUnits="userSpaceOnUse" markerWidth="13.5" markerHeight="5.1" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#000000" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-4" viewBox="0 0 10 10" refX="10" refY="5" markerUnits="userSpaceOnUse" markerWidth="1" markerHeight="11.1" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#000000" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-5" viewBox="0 0 10 10" refX="4.3" refY="5" markerUnits="userSpaceOnUse" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#010101" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-6" viewBox="0 0 10 10" refX="3.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="6.5" markerHeight="4" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#000000" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-7" viewBox="0 0 10 10" refX="4.3" refY="5" markerUnits="userSpaceOnUse" markerWidth="4.7" markerHeight="4.7" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#000000" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-8" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="4" markerHeight="4" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#000000" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-9" viewBox="0 0 10 10" refX="1.8" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#000000" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-10" viewBox="0 0 10 10" refX="3.3" refY="5" markerUnits="userSpaceOnUse" markerWidth="6" markerHeight="6" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#010101" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-11" viewBox="0 0 10 10" refX="3.3" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="4.9" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#000000" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-12" viewBox="0 0 10 10" refX="3.3" refY="5" markerUnits="userSpaceOnUse" markerWidth="12.9" markerHeight="4.8" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#000000" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-13" viewBox="0 0 10 10" refX="6.1" refY="5" markerUnits="userSpaceOnUse" markerWidth="10.2" markerHeight="10.2" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#010101" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-14" viewBox="0 0 10 10" refX="6.1" refY="5" markerUnits="userSpaceOnUse" markerWidth="10.2" markerHeight="10.2" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#000000" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-15" viewBox="0 0 10 10" refX="3.3" refY="5" markerUnits="userSpaceOnUse" markerWidth="6" markerHeight="6" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#000000" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-16" viewBox="0 0 10 10" refX="10" refY="5" markerUnits="userSpaceOnUse" markerWidth="2.4" markerHeight="6" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#d9d9d9" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-17" viewBox="0 0 10 10" refX="4.1" refY="5" markerUnits="userSpaceOnUse" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#010101" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-18" viewBox="0 0 10 10" refX="1.9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="5.2" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#010101" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-19" viewBox="0 0 10 10" refX="2.1" refY="5" markerUnits="userSpaceOnUse" markerWidth="6.6" markerHeight="6.6" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#010101" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-20" viewBox="0 0 10 10" refX="2.4" refY="5" markerUnits="userSpaceOnUse" markerWidth="6.2" markerHeight="6.2" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#010101" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-21" viewBox="0 0 10 10" refX="10" refY="5" markerUnits="userSpaceOnUse" markerWidth="1.3" markerHeight="4.5" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#010101" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-22" viewBox="0 0 10 10" refX="7.4" refY="5" markerUnits="userSpaceOnUse" markerWidth="10.8" markerHeight="5.9" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#030303" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+    <marker id="ph-arrow-23" viewBox="0 0 10 10" refX="3.7" refY="5" markerUnits="userSpaceOnUse" markerWidth="10.8" markerHeight="5.9" orient="auto-start-reverse" preserveAspectRatio="none">
+      <path fill="#000000" d="M 0 0 L 10 5 L 0 10 z" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="582" fill="#ffffff" />
+  <path d="M5.8 269.2H1200 M524.6 63.4L523.2 269.2 M912.4 269.2L914.1 582" stroke="#bfbfbf" stroke-width="1.4" fill="none" />
+  <g id="group-flux-tar" ph-role="group">
+    <rect x="704.1" y="79" width="279.4" height="169.3" rx="7.5" fill="#f1f1f1" stroke="#d9d9d9" stroke-width="1.4" />
+    <g id="group-modified" ph-role="group">
+      <rect x="883" y="89.9" width="94" height="150.6" rx="4" fill="#f8cdab" />
+      <g id="node-shift" ph-role="node" ph-label="ShiftPE">
+        <rect x="892.5" y="103.2" width="32.4" height="128.6" rx="3.8" fill="#b6c6ea" />
+      </g>
+      <g id="node-ssa" ph-role="node" ph-label="SSA">
+        <rect x="935.3" y="103.2" width="30.5" height="128.8" rx="3.8" fill="#dae2f5" />
+      </g>
+    </g>
+    <g id="node-double-tar" ph-role="node" ph-label="Double Block">
+      <rect x="717" y="89.9" width="37.3" height="150.6" rx="3.9" fill="#91addf" />
+    </g>
+    <g id="node-dots-tar-text" ph-role="node" ph-label="">
+      <rect x="784" y="120" width="27" height="5" fill="#f1f1f1"/><circle cx="787.5" cy="122.3" r="1.22"/><circle cx="795.5" cy="122.3" r="1.22"/><circle cx="803.5" cy="122.3" r="1.22"/>
+    </g>
+    <g id="node-dots-tar-image" ph-role="node" ph-label="">
+      <rect x="784" y="188.4" width="27" height="5" fill="#f1f1f1"/><circle cx="787.6" cy="190.9" r="1.22"/><circle cx="795.6" cy="190.9" r="1.22"/><circle cx="803.6" cy="190.9" r="1.22"/>
+    </g>
+    <g id="node-concat-tar" ph-role="node" ph-label="c">
+      <circle cx="858.4" cy="156.3" r="9.4" fill="#f1f1f1" stroke="#010101" stroke-width="1.35"/>
+    </g>
+  </g>
+  <g id="group-flux-ref" ph-role="group">
+    <rect x="152.1" y="83.9" width="248.6" height="169.5" rx="7.5" fill="#f1f1f1" stroke="#d9d9d9" stroke-width="1.4" />
+    <g id="node-double-ref" ph-role="node" ph-label="Double Block">
+      <rect x="169" y="93.5" width="37" height="150.4" rx="3.9" fill="#91addf" />
+    </g>
+    <g id="node-dots-ref-text" ph-role="node" ph-label="">
+      <rect x="237" y="123" width="27" height="5" fill="#f1f1f1"/><circle cx="240.4" cy="125.5" r="1.22"/><circle cx="248.4" cy="125.5" r="1.22"/><circle cx="256.4" cy="125.5" r="1.22"/>
+    </g>
+    <g id="node-dots-ref-image" ph-role="node" ph-label="">
+      <rect x="237" y="192" width="27" height="5" fill="#f1f1f1"/><circle cx="240.6" cy="194.6" r="1.22"/><circle cx="248.6" cy="194.6" r="1.22"/><circle cx="256.6" cy="194.6" r="1.22"/>
+    </g>
+    <g id="node-concat-ref" ph-role="node" ph-label="c">
+      <circle cx="311.5" cy="159.1" r="9.4" fill="#f1f1f1" stroke="#010101" stroke-width="1.35"/>
+    </g>
+    <g id="node-single-ref" ph-role="node" ph-label="Single Block">
+      <rect x="335.9" y="93.5" width="38.7" height="150.3" rx="3.9" fill="#f8cdab" stroke="none" />
+    </g>
+  </g>
+  <g id="group-clock-grid" ph-role="group">
+    <rect x="936.6" y="338.2" width="148.1" height="148.7" fill="#ab9b7f" />
+    <svg x="936.6" y="338.2" width="148.1" height="148.7" viewBox="1034.1 79.9 74.8 74.8" preserveAspectRatio="none" overflow="hidden"><use href="#illus-clock"/></svg>
+    <rect x="936.6" y="338.2" width="148.1" height="148.7" fill="black" fill-opacity="0.25" stroke="#808080" stroke-width="1.35"/>
+    <path d="M985.9 338.2V486.9M1035.3 338.2V486.9M936.6 387.8H1084.7M936.6 437.3H1084.7" fill="none" stroke="#808080" stroke-width="1.35"/>
+  </g>
+  <g id="group-dog-grid" ph-role="group">
+    <rect x="1039" y="421" width="148.5" height="148.5" fill="#a99879" />
+    <svg x="1039" y="421" width="148.5" height="148.5" viewBox="433.8 120.5 74.75 74.1" preserveAspectRatio="none" overflow="hidden"><use href="#illus-puppy"/></svg>
+    <rect x="1039" y="421" width="148.5" height="148.5" fill="black" fill-opacity="0.25" stroke="#808080" stroke-width="1.35"/>
+    <path d="M1088.5 421V569.5M1138 421V569.5M1039 470.5H1187.5M1039 520H1187.5" fill="none" stroke="#808080" stroke-width="1.35"/>
+  </g>
+  <g id="node-cache" ph-role="node" ph-label="">
+    <rect x="321.9" y="11.2" width="67.5" height="61.3" rx="1.9" fill="#ffffff" stroke="#808080" stroke-width="1.3" />
+    <g id="part-cache">
+      <rect id="part-cache-r1c1" x="333.9" y="16.8" width="13.7" height="13.7" fill="#acd68e" />
+      <rect id="part-cache-r1c2" x="348.8" y="16.8" width="13.7" height="13.7" fill="#acd68e" />
+      <rect id="part-cache-r1c3" x="363.8" y="16.8" width="13.7" height="13.7" fill="#acd68e" />
+      <rect id="part-cache-r2c1" x="333.9" y="34.9" width="13.7" height="13.7" fill="#acd68e" />
+      <rect id="part-cache-r2c2" x="348.8" y="34.9" width="13.7" height="13.7" fill="#acd68e" />
+      <rect id="part-cache-r2c3" x="363.8" y="34.9" width="13.7" height="13.7" fill="#acd68e" />
+      <rect id="part-cache-r3c1" x="333.9" y="53" width="13.7" height="13.7" fill="#acd68e" />
+      <rect id="part-cache-r3c2" x="348.8" y="53" width="13.7" height="13.7" fill="#acd68e" />
+      <rect id="part-cache-r3c3" x="363.8" y="53" width="13.7" height="13.7" fill="#acd68e" />
+    </g>
+  </g>
+  <g id="node-prompt-ref" ph-role="node" ph-label="Dog in 3D realism style">
+    <rect x="9.2" y="100" width="127" height="41" fill="white" />
+  </g>
+  <g id="node-noise-ref" ph-role="node" ph-label="">
+    <rect x="33.7" y="152.8" width="101.8" height="75" fill="white" />
+    <image id="illus-ref-noise" href="img/rebuild/alignedgen/assets/blueprint/illus-ref-noise.png" x="33.1" y="152.2" width="76.1" height="76.1" preserveAspectRatio="none" ph-source="blueprint/blueprint.png#xywh=53,244,122,122" />
+  </g>
+  <g id="node-dots-ref-out" ph-role="node" ph-label="">
+    <rect x="390.7" y="156.3" width="26.7" height="5" fill="none"/><circle cx="395.5" cy="159" r="1.22"/><circle cx="403.5" cy="159" r="1.22"/><circle cx="411.5" cy="159" r="1.22"/>
+  </g>
+  <g id="node-dog" ph-role="node" ph-label="">
+    <rect x="433.7" y="120.4" width="74.9" height="74.2" fill="url(#ph-fill-node-dog)" stroke="none" />
+    <image id="illus-puppy" href="img/rebuild/alignedgen/assets/blueprint/illus-puppy.png" x="433.1" y="119.8" width="76.1" height="75.5" preserveAspectRatio="none" ph-source="blueprint/blueprint.png#xywh=694,192,122,121" />
+  </g>
+  <g id="node-prompt-tar" ph-role="node" ph-label="{Clock, Globe, Bicycle} in 3D realism style">
+    <rect x="531" y="81" width="163" height="42" fill="white" />
+  </g>
+  <g id="node-noise-tar" ph-role="node" ph-label="">
+    <rect x="550.4" y="131" width="138.2" height="114" fill="white" />
+    <image id="illus-noise-one" href="img/rebuild/alignedgen/assets/blueprint/illus-noise-one.png" x="549.8" y="131" width="59.9" height="57.4" preserveAspectRatio="none" ph-source="blueprint/blueprint.png#xywh=881,210,96,92" />
+    <image id="illus-noise-two" href="img/rebuild/alignedgen/assets/blueprint/illus-noise-two.png" x="605.9" y="130.4" width="59.9" height="57.4" preserveAspectRatio="none" ph-source="blueprint/blueprint.png#xywh=971,209,96,92" />
+    <image id="illus-noise-three" href="img/rebuild/alignedgen/assets/blueprint/illus-noise-three.png" x="579.1" y="187.1" width="57.4" height="58.6" preserveAspectRatio="none" ph-source="blueprint/blueprint.png#xywh=928,300,92,94" />
+  </g>
+  <g id="node-dots-tar-out" ph-role="node" ph-label="">
+    <rect x="991" y="153.7" width="27" height="5" fill="white"/><circle cx="996.3" cy="156" r="1.22"/><circle cx="1004.3" cy="156" r="1.22"/><circle cx="1012.3" cy="156" r="1.22"/>
+  </g>
+  <g id="node-outputs" ph-role="node" ph-label="">
+    <rect x="1034" y="79.8" width="154" height="152.3" fill="white" />
+    <image id="illus-clock" href="img/rebuild/alignedgen/assets/blueprint/illus-clock.png" x="1033.4" y="79.2" width="80.5" height="76.1" preserveAspectRatio="none" ph-source="blueprint/blueprint.png#xywh=1656,127,129,122" />
+    <image id="illus-bike" href="img/rebuild/alignedgen/assets/blueprint/illus-bike.png" x="1108.3" y="79.2" width="80.5" height="76.1" preserveAspectRatio="none" ph-source="blueprint/blueprint.png#xywh=1776,127,129,122" />
+    <image id="illus-globe" href="img/rebuild/alignedgen/assets/blueprint/illus-globe.png" x="1073.3" y="154.1" width="76.1" height="78.6" preserveAspectRatio="none" ph-source="blueprint/blueprint.png#xywh=1720,247,122,126" />
+  </g>
+  <g id="node-mm-q" ph-role="node" ph-label="">
+    <rect x="15" y="371.2" width="164.5" height="32" fill="none" />
+    <g id="part-mm-q">
+      <rect id="part-mm-q-r1c1" x="15.3" y="371.5" width="31.2" height="31.8" rx="1.8" fill="#5e75b9" stroke="#f7cebc" stroke-width="0.6" />
+      <rect id="part-mm-q-r1c2" x="48.4" y="371.5" width="31.2" height="31.8" rx="1.8" fill="#5e75b9" stroke="#f7cebc" stroke-width="0.6" />
+      <rect id="part-mm-q-r1c3" x="81.4" y="371.5" width="31.2" height="31.8" rx="1.8" fill="#f6b482" stroke="#f7cebc" stroke-width="0.6" />
+      <rect id="part-mm-q-r1c4" x="114.5" y="371.5" width="31.2" height="31.8" rx="1.8" fill="#f6b482" stroke="#f7cebc" stroke-width="0.6" />
+      <rect id="part-mm-q-r1c5" x="147.6" y="371.5" width="31.8" height="31.8" rx="1.8" fill="#f6b482" stroke="#f7cebc" stroke-width="0.6" />
+    </g>
+  </g>
+  <g id="node-mm-k" ph-role="node" ph-label="">
+    <rect x="15" y="438.5" width="164.5" height="32" fill="none" />
+    <g id="part-mm-k">
+      <rect id="part-mm-k-r1c1" x="15" y="438.5" width="31.8" height="31.8" fill="#5e75b9" />
+      <rect id="part-mm-k-r1c2" x="48" y="438.5" width="31.8" height="31.8" fill="#5e75b9" />
+      <rect id="part-mm-k-r1c3" x="81.1" y="438.5" width="31.8" height="31.8" fill="#f6b482" />
+      <rect id="part-mm-k-r1c4" x="114.2" y="438.5" width="31.8" height="31.8" rx="1.1" fill="#f6b482" />
+      <rect id="part-mm-k-r1c5" x="147.3" y="438.5" width="32.4" height="31.8" rx="2.1" fill="#f6b482" />
+    </g>
+  </g>
+  <g id="node-mm-v" ph-role="node" ph-label="">
+    <rect x="15" y="505.4" width="164.5" height="32" fill="none" />
+    <g id="part-mm-v">
+      <rect id="part-mm-v-r1c1" x="15.3" y="505.6" width="31.2" height="31.8" rx="1.8" fill="#5e75b9" stroke="#f8ceba" stroke-width="0.6" />
+      <rect id="part-mm-v-r1c2" x="48.4" y="505.6" width="31.2" height="31.8" rx="1.8" fill="#5e75b9" stroke="#f8ceba" stroke-width="0.6" />
+      <rect id="part-mm-v-r1c3" x="81.4" y="505.6" width="31.2" height="31.8" rx="1.8" fill="#f6b482" stroke="#f8ceba" stroke-width="0.6" />
+      <rect id="part-mm-v-r1c4" x="114.5" y="505.6" width="31.2" height="31.8" rx="1.8" fill="#f6b482" stroke="#f8ceba" stroke-width="0.6" />
+      <rect id="part-mm-v-r1c5" x="147.6" y="505.6" width="31.8" height="31.8" rx="1.8" fill="#f6b482" stroke="#f8ceba" stroke-width="0.6" />
+    </g>
+  </g>
+  <g id="node-vanilla-q" ph-role="node" ph-label="">
+    <rect x="201.3" y="366.6" width="174.2" height="41.6" class="token-frame" />
+    <g id="part-vanilla-q">
+      <rect id="part-vanilla-q-r1c1" x="206.2" y="371.5" width="31.2" height="31.8" rx="1.8" fill="#5e75b9" stroke="#f8d2c4" stroke-width="0.6" />
+      <rect id="part-vanilla-q-r1c2" x="239.3" y="371.5" width="31.2" height="31.8" rx="1.8" fill="#5e75b9" stroke="#f8d2c4" stroke-width="0.6" />
+      <rect id="part-vanilla-q-r1c3" x="272.4" y="371.5" width="31.2" height="31.8" rx="1.8" fill="#f6b482" stroke="#f8d2c4" stroke-width="0.6" />
+      <rect id="part-vanilla-q-r1c4" x="305.5" y="371.5" width="31.2" height="31.8" rx="1.8" fill="#f6b482" stroke="#f8d2c4" stroke-width="0.6" />
+      <rect id="part-vanilla-q-r1c5" x="338.5" y="371.5" width="31.8" height="31.8" rx="1.8" fill="#f6b482" stroke="#f8d2c4" stroke-width="0.6" />
+    </g>
+  </g>
+  <g id="node-vanilla-k" ph-role="node" ph-label="">
+    <rect x="201.3" y="443.4" width="174.2" height="41.7" class="token-frame" />
+    <g id="part-vanilla-k">
+      <rect id="part-vanilla-k-r1c1" x="205.9" y="448.5" width="31.8" height="31.8" fill="#5e75b9" />
+      <rect id="part-vanilla-k-r1c2" x="239" y="448.5" width="31.8" height="31.8" rx="1.1" fill="#5e75b9" />
+      <rect id="part-vanilla-k-r1c3" x="272.1" y="448.5" width="31.8" height="31.8" rx="1.1" fill="#f6b482" />
+      <rect id="part-vanilla-k-r1c4" x="305.1" y="448.5" width="31.8" height="31.8" rx="1.1" fill="#f6b482" />
+      <rect id="part-vanilla-k-r1c5" x="338.2" y="448.5" width="32.4" height="31.8" rx="2.1" fill="#f6b482" />
+    </g>
+  </g>
+  <g id="node-vanilla-v" ph-role="node" ph-label="">
+    <rect x="206" y="506.2" width="164.5" height="32" fill="none" />
+    <g id="part-vanilla-v">
+      <rect id="part-vanilla-v-r1c1" x="206.2" y="506.2" width="31.2" height="31.8" rx="1.8" fill="#5e75b9" stroke="#f7cac4" stroke-width="0.6" />
+      <rect id="part-vanilla-v-r1c2" x="239.3" y="506.2" width="31.2" height="31.8" rx="1.8" fill="#5e75b9" stroke="#f7cac4" stroke-width="0.6" />
+      <rect id="part-vanilla-v-r1c3" x="272.4" y="506.2" width="31.2" height="31.8" rx="1.8" fill="#f6b482" stroke="#f7cac4" stroke-width="0.6" />
+      <rect id="part-vanilla-v-r1c4" x="305.5" y="506.2" width="31.2" height="31.8" rx="1.8" fill="#f6b482" stroke="#f7cac4" stroke-width="0.6" />
+      <rect id="part-vanilla-v-r1c5" x="338.5" y="506.2" width="31.8" height="31.8" rx="1.8" fill="#f6b482" stroke="#f7cac4" stroke-width="0.6" />
+    </g>
+  </g>
+  <g id="node-vanilla-ref-q" ph-role="node" ph-label="">
+    <rect x="396.4" y="366.6" width="174.2" height="41.6" class="token-frame" />
+    <g id="part-vanilla-ref-q">
+      <rect id="part-vanilla-ref-q-r1c1" x="401.2" y="371.2" width="31.8" height="32.4" rx="2.1" fill="#fdd95f" />
+      <rect id="part-vanilla-ref-q-r1c2" x="434.3" y="371.2" width="31.8" height="32.4" rx="2.1" fill="#fdd95f" />
+      <rect id="part-vanilla-ref-q-r1c3" x="467.4" y="371.2" width="31.8" height="32.4" rx="2.1" fill="#acd68e" />
+      <rect id="part-vanilla-ref-q-r1c4" x="500.5" y="371.2" width="31.8" height="32.4" rx="2.1" fill="#acd68e" />
+      <rect id="part-vanilla-ref-q-r1c5" x="533.5" y="371.2" width="31.8" height="32.4" rx="2.1" fill="#acd68e" />
+    </g>
+  </g>
+  <g id="node-vanilla-ref-k" ph-role="node" ph-label="">
+    <rect x="396.4" y="443.4" width="174.2" height="41.7" class="token-frame" />
+    <g id="part-vanilla-ref-k">
+      <rect id="part-vanilla-ref-k-r1c1" x="401.2" y="448.5" width="31.8" height="31.8" fill="#fdd95f" />
+      <rect id="part-vanilla-ref-k-r1c2" x="434.3" y="448.5" width="31.8" height="31.8" fill="#fdd95f" />
+      <rect id="part-vanilla-ref-k-r1c3" x="467.4" y="448.5" width="31.8" height="31.8" fill="#acd68e" />
+      <rect id="part-vanilla-ref-k-r1c4" x="500.5" y="448.5" width="31.8" height="31.8" fill="#acd68e" />
+      <rect id="part-vanilla-ref-k-r1c5" x="533.5" y="448.5" width="31.8" height="31.8" rx="1.1" fill="#acd68e" />
+    </g>
+  </g>
+  <g id="node-vanilla-ref-v" ph-role="node" ph-label="">
+    <rect x="401.2" y="506.2" width="164.5" height="32" fill="none" />
+    <g id="part-vanilla-ref-v">
+      <rect id="part-vanilla-ref-v-r1c1" x="401.2" y="505.9" width="31.8" height="32.4" rx="1.1" fill="#fdd95f" />
+      <rect id="part-vanilla-ref-v-r1c2" x="434.3" y="505.9" width="31.8" height="32.4" rx="1.1" fill="#fdd95f" />
+      <rect id="part-vanilla-ref-v-r1c3" x="467.4" y="505.9" width="31.8" height="32.4" rx="2.1" fill="#acd68e" />
+      <rect id="part-vanilla-ref-v-r1c4" x="500.5" y="505.9" width="31.8" height="32.4" rx="2.1" fill="#acd68e" />
+      <rect id="part-vanilla-ref-v-r1c5" x="533.5" y="505.9" width="31.8" height="32.4" rx="2.1" fill="#acd68e" />
+    </g>
+  </g>
+  <g id="node-select-q-text" ph-role="node" ph-label="">
+    <rect x="591.5" y="371.2" width="65" height="32" fill="none" />
+    <g id="part-select-q-text">
+      <rect id="part-select-q-text-r1c1" x="591.9" y="371.5" width="31.2" height="31.8" rx="1.8" fill="#5e75b9" stroke="#9aa8d1" stroke-width="0.6" />
+      <rect id="part-select-q-text-r1c2" x="625" y="371.5" width="31.2" height="31.8" fill="#5e75b9" stroke="#9aa8d1" stroke-width="0.6" />
+    </g>
+  </g>
+  <g id="node-select-k-text" ph-role="node" ph-label="">
+    <rect x="591.5" y="448.5" width="65" height="32" fill="none" />
+    <g id="part-select-k-text">
+      <rect id="part-select-k-text-r1c1" x="591.6" y="447.9" width="31.8" height="32.4" rx="2.1" fill="#5e75b9" />
+      <rect id="part-select-k-text-r1c2" x="624.6" y="447.9" width="31.8" height="32.4" fill="#5e75b9" />
+    </g>
+  </g>
+  <g id="node-select-q" ph-role="node" ph-label="">
+    <rect x="657" y="366.6" width="103.5" height="41.6" class="token-frame" />
+    <g id="part-select-q">
+      <rect id="part-select-q-r1c1" x="657.7" y="371.2" width="31.8" height="32.4" rx="2.1" fill="#f6b482" />
+      <rect id="part-select-q-r1c2" x="690.8" y="371.2" width="31.8" height="32.4" rx="2.1" fill="#f6b482" />
+      <rect id="part-select-q-r1c3" x="723.9" y="371.2" width="31.8" height="32.4" rx="2.1" fill="#f6b482" />
+    </g>
+  </g>
+  <g id="node-select-k" ph-role="node" ph-label="">
+    <rect x="657" y="443.4" width="103.5" height="41.7" class="token-frame" />
+    <g id="part-select-k">
+      <rect id="part-select-k-r1c1" x="657.7" y="448.5" width="31.8" height="31.8" fill="#f6b482" />
+      <rect id="part-select-k-r1c2" x="690.8" y="448.5" width="31.8" height="31.8" fill="#f6b482" />
+      <rect id="part-select-k-r1c3" x="723.9" y="448.5" width="31.8" height="31.8" fill="#f6b482" />
+    </g>
+  </g>
+  <g id="node-select-v" ph-role="node" ph-label="">
+    <rect x="591.5" y="506.3" width="164.5" height="32" fill="none" />
+    <g id="part-select-v">
+      <rect id="part-select-v-r1c1" x="591.6" y="505.9" width="31.8" height="32.4" rx="2.1" fill="#5e75b9" />
+      <rect id="part-select-v-r1c2" x="624.6" y="505.9" width="31.8" height="32.4" rx="2.1" fill="#5e75b9" />
+      <rect id="part-select-v-r1c3" x="657.7" y="505.9" width="31.8" height="32.4" rx="2.1" fill="#f6b482" />
+      <rect id="part-select-v-r1c4" x="690.8" y="505.9" width="31.8" height="32.4" rx="1.1" fill="#f6b482" />
+      <rect id="part-select-v-r1c5" x="723.9" y="505.9" width="31.8" height="32.4" rx="1.1" fill="#f6b482" />
+    </g>
+  </g>
+  <g id="node-select-ref-q" ph-role="node" ph-label="">
+    <rect x="781.7" y="366.6" width="112.1" height="41.6" class="token-frame" />
+    <g id="part-select-ref-q">
+      <rect id="part-select-ref-q-r1c1" x="789.1" y="371.5" width="31.8" height="31.8" rx="1.8" fill="#acd68e" stroke="#dceecf" stroke-width="0.6" />
+      <rect id="part-select-ref-q-r1c2" x="822.2" y="371.5" width="31.8" height="31.8" rx="1.8" fill="#acd68e" stroke="#dceecf" stroke-width="0.6" />
+      <rect id="part-select-ref-q-r1c3" x="855.9" y="371.5" width="31.2" height="31.8" rx="1.8" fill="#acd68e" stroke="#dceecf" stroke-width="0.6" />
+    </g>
+  </g>
+  <g id="node-select-ref-k" ph-role="node" ph-label="">
+    <rect x="781.7" y="443.4" width="112.1" height="41.7" class="token-frame" />
+    <g id="part-select-ref-k">
+      <rect id="part-select-ref-k-r1c1" x="788.8" y="448.5" width="32.4" height="31.8" rx="2.1" fill="#acd68e" />
+      <rect id="part-select-ref-k-r1c2" x="821.8" y="448.5" width="32.4" height="31.8" rx="2.1" fill="#acd68e" />
+      <rect id="part-select-ref-k-r1c3" x="855.5" y="448.5" width="31.8" height="31.8" fill="#acd68e" />
+    </g>
+  </g>
+  <g id="node-select-ref-v" ph-role="node" ph-label="">
+    <rect x="788.8" y="506.5" width="98.6" height="31.8" fill="none" />
+    <g id="part-select-ref-v">
+      <rect id="part-select-ref-v-r1c1" x="789.1" y="506.2" width="31.8" height="31.8" rx="1.8" fill="#acd68e" stroke="#deefd4" stroke-width="0.6" />
+      <rect id="part-select-ref-v-r1c2" x="822.2" y="506.2" width="31.8" height="31.8" rx="1.8" fill="#acd68e" stroke="#deefd4" stroke-width="0.6" />
+      <rect id="part-select-ref-v-r1c3" x="855.9" y="506.2" width="31.2" height="31.8" rx="1.8" fill="#acd68e" stroke="#deefd4" stroke-width="0.6" />
+    </g>
+  </g>
+  <g id="node-target-tag" ph-role="node" ph-label="Target Image">
+    <rect x="1104" y="366.6" width="90" height="25.5" fill="white" />
+  </g>
+  <g id="node-reference-tag" ph-role="node" ph-label="Reference Image">
+    <rect x="920.6" y="516.5" width="114" height="25.3" fill="white" />
+  </g>
+  <g id="extra-key-text-tar" ph-role="extra">
+    <rect x="15.2" y="280.3" width="21.9" height="22" fill="#5e75b9" />
+  </g>
+  <g id="extra-key-text-ref" ph-role="extra">
+    <rect x="15.2" y="312.1" width="21.9" height="21.7" fill="#fdd95f" />
+  </g>
+  <g id="extra-key-image-tar" ph-role="extra">
+    <rect x="271.1" y="280.3" width="21.9" height="21.9" fill="#f6b482" />
+  </g>
+  <g id="extra-key-image-ref" ph-role="extra">
+    <rect x="271.1" y="312.1" width="21.9" height="21.9" fill="#acd68e" />
+  </g>
+  <g id="extra-concat" ph-role="extra">
+    <ellipse cx="538.9" cy="292.8" rx="8.7" ry="8.7" fill="#fefefe" stroke="#010101" stroke-width="1.4" />
+  </g>
+  <g id="extra-vanilla-k" ph-role="extra">
+    <ellipse cx="386.1" cy="464.4" rx="7.9" ry="7.9" fill="#fefefe" stroke="#020202" stroke-width="1.3" />
+  </g>
+  <g id="extra-vanilla-v" ph-role="extra">
+    <ellipse cx="386.1" cy="522.3" rx="7.9" ry="7.9" fill="#fefefe" stroke="#010101" stroke-width="1.4" />
+  </g>
+  <g id="extra-ssa-k" ph-role="extra">
+    <ellipse cx="771.3" cy="464.4" rx="7.9" ry="7.9" fill="#fefefe" stroke="#020202" stroke-width="1.3" />
+  </g>
+  <g id="extra-ssa-v" ph-role="extra">
+    <ellipse cx="771.3" cy="522.3" rx="7.9" ry="7.9" fill="#fefefe" stroke="#010101" stroke-width="1.4" />
+  </g>
+  <g id="edge-prompt-ref-double-ref" ph-role="edge" ph-from="node-prompt-ref" ph-to="node-double-ref">
+    <path d="M135.5 126.5H159.9" fill="none" stroke="black" stroke-width="2" marker-end="url(#ph-arrow-15)" />
+  </g>
+  <g id="edge-noise-ref-double-ref" ph-role="edge" ph-from="node-noise-ref" ph-to="node-double-ref">
+    <path d="M135.5 194.6H159.9" fill="none" stroke="black" stroke-width="2" marker-end="url(#ph-arrow-15)" />
+  </g>
+  <g id="edge-double-ref-dots-ref-text" ph-role="edge" ph-from="node-double-ref" ph-to="node-dots-ref-text">
+    <path d="M209.6 126H232.3" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#ph-arrow-15)" />
+  </g>
+  <g id="edge-double-ref-dots-ref-image" ph-role="edge" ph-from="node-double-ref" ph-to="node-dots-ref-image">
+    <path d="M209.8 194.6H232.5" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#ph-arrow-15)" />
+  </g>
+  <g id="edge-dots-ref-text-concat-ref" ph-role="edge" ph-from="node-dots-ref-text" ph-to="node-concat-ref">
+    <path d="M264.5 125H283.3V159.1H295.5" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#ph-arrow-9)" />
+  </g>
+  <g id="edge-dots-ref-image-concat-ref" ph-role="edge" ph-from="node-dots-ref-image" ph-to="node-concat-ref">
+    <path d="M264.5 192.7H283.3V159.1H295.5" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#ph-arrow-9)" />
+  </g>
+  <g id="edge-concat-ref-single-ref" ph-role="edge" ph-from="node-concat-ref" ph-to="node-single-ref">
+    <path d="M320.9 159.3H330.2" fill="none" stroke="#010101" stroke-width="2" marker-end="url(#ph-arrow-15)" />
+  </g>
+  <g id="edge-single-ref-dots-ref-out" ph-role="edge" ph-from="node-single-ref" ph-to="node-dots-ref-out">
+    <path d="M375.9 159.1H385.4" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#ph-arrow-15)" />
+  </g>
+  <g id="edge-dots-ref-out-dog" ph-role="edge" ph-from="node-dots-ref-out" ph-to="node-dog">
+    <path d="M417.4 159.1H426.9" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#ph-arrow-15)" />
+  </g>
+  <g id="edge-single-ref-cache" ph-role="edge" ph-from="node-single-ref" ph-to="node-cache">
+    <path d="M355.3 91.8V76.6" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#ph-arrow-15)" />
+  </g>
+  <g id="edge-cache-modified" ph-role="edge" ph-from="node-cache" ph-to="group-modified">
+    <path d="M389.4 41.8H930V83.3" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#ph-arrow-9)" />
+  </g>
+  <g id="edge-prompt-tar-double-tar" ph-role="edge" ph-from="node-prompt-tar" ph-to="node-double-tar">
+    <path d="M689 122.9H711.6" fill="none" stroke="black" stroke-width="2" marker-end="url(#ph-arrow-15)" />
+  </g>
+  <g id="edge-noise-tar-double-tar" ph-role="edge" ph-from="node-noise-tar" ph-to="node-double-tar">
+    <path d="M688.6 190.9H711.4" fill="none" stroke="#010101" stroke-width="2" marker-end="url(#ph-arrow-10)" />
+  </g>
+  <g id="edge-double-tar-dots-tar-text" ph-role="edge" ph-from="node-double-tar" ph-to="node-dots-tar-text">
+    <path d="M756.4 122.3H779.2" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#ph-arrow-15)" />
+  </g>
+  <g id="edge-double-tar-dots-tar-image" ph-role="edge" ph-from="node-double-tar" ph-to="node-dots-tar-image">
+    <path d="M756.6 190.9H779.4" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#ph-arrow-15)" />
+  </g>
+  <g id="edge-dots-tar-text-concat-tar" ph-role="edge" ph-from="node-dots-tar-text" ph-to="node-concat-tar">
+    <path d="M811.4 122.2H830.2V156.3H842.4" fill="none" stroke="#010101" stroke-width="2" marker-end="url(#ph-arrow-9)" />
+  </g>
+  <g id="edge-dots-tar-image-concat-tar" ph-role="edge" ph-from="node-dots-tar-image" ph-to="node-concat-tar">
+    <path d="M811.4 189.7H830.2V156.3H842.4" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#ph-arrow-9)" />
+  </g>
+  <g id="edge-concat-tar-modified" ph-role="edge" ph-from="node-concat-tar" ph-to="group-modified">
+    <path d="M867.8 156.4H877.4" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#ph-arrow-15)" />
+  </g>
+  <g id="edge-modified-dots-tar-out" ph-role="edge" ph-from="group-modified" ph-to="node-dots-tar-out">
+    <path d="M976.6 156H985.9" fill="none" stroke="black" stroke-width="2" marker-end="url(#ph-arrow-15)" />
+  </g>
+  <g id="edge-dots-tar-out-outputs" ph-role="edge" ph-from="node-dots-tar-out" ph-to="node-outputs">
+    <path d="M1018.2 156.2H1027.6" fill="none" stroke="#010101" stroke-width="2" marker-end="url(#ph-arrow-15)" />
+  </g>
+  <g id="edge-vanilla-ref-q-vanilla-q" ph-role="edge" ph-from="node-vanilla-ref-q" ph-to="node-vanilla-q">
+    <path d="M483.8 366.6 C483.8 353.1 432.8 342.1 386 342.1 C346.3 342.1 302 350.6 292.4 361.7" fill="none" stroke="#010101" stroke-width="1.2" marker-end="url(#ph-arrow-18)" />
+  </g>
+  <g id="edge-vanilla-ref-k-vanilla-k" ph-role="edge" ph-from="node-vanilla-ref-k" ph-to="node-vanilla-k">
+    <path d="M483.8 443.4 C483.8 429.9 432.8 418.9 386 418.9 C346.3 418.9 302 427.4 292.4 438.5" fill="none" stroke="#010101" stroke-width="1.25" marker-end="url(#ph-arrow-18)" />
+  </g>
+  <g id="edge-select-ref-q-select-q" ph-role="edge" ph-from="node-select-ref-q" ph-to="node-select-q">
+    <path d="M838.3 366.6 C838.3 353.2 805.7 342.1 773.8 342.1 C745.9 342.1 718.4 350.6 712.1 360.9" fill="none" stroke="#010101" stroke-width="1.25" marker-end="url(#ph-arrow-18)" />
+  </g>
+  <g id="edge-select-ref-k-select-k" ph-role="edge" ph-from="node-select-ref-k" ph-to="node-select-k">
+    <path d="M838.3 443.4 C838.3 430 805.7 418.9 773.8 418.9 C745.9 418.9 718.4 427.4 712.1 437.7" fill="none" stroke="#010101" stroke-width="1.25" marker-end="url(#ph-arrow-18)" />
+  </g>
+  <g id="edge-target-tag-clock-grid" ph-role="extra-edge" ph-from="node-target-tag" ph-to="group-clock-grid">
+    <path d="M1154 366.6 C1153.8 359.6 1126 351.8 1087.5 350.3" fill="none" stroke="#030303" stroke-width="1" marker-end="url(#ph-arrow-22)" />
+  </g>
+  <g id="edge-reference-tag-dog-grid" ph-role="extra-edge" ph-from="node-reference-tag" ph-to="group-dog-grid">
+    <path d="M974.2 541.8 C975.4 549.7 1001 556.3 1032.2 557.6" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#ph-arrow-23)" />
+  </g>
+  <g id="layer-text">
+    <g id="label-flux-tar" ph-role="title" ph-owner="group-flux-tar">
+      <text x="779.7" y="239.6" font-size="15.6" font-style="italic" font-weight="bold">Flux Model</text>
+    </g>
+    <g id="label-flux-ref" ph-role="title" ph-owner="group-flux-ref">
+      <text x="230.6" y="244.6" font-size="15.6" font-style="italic" font-weight="bold">Flux Model</text>
+    </g>
+    <text x="74.6" y="117.3" font-size="15.6" text-anchor="middle" fill="#0070c0" ph-owner="node-prompt-ref">Dog</text>
+    <text x="74.6" y="136" font-size="15.6" text-anchor="middle" ph-owner="node-prompt-ref">in <tspan fill="#e00000">3D realism</tspan> style</text>
+    <text x="193.6" y="167.1" transform="rotate(-90 193.6 167.1)" font-size="18.2" font-weight="bold" text-anchor="middle" ph-owner="node-double-ref">Double Block</text>
+    <text x="311.5" y="159.6" font-size="13.3" font-family="Arial, sans-serif" dominant-baseline="middle" text-anchor="middle" ph-owner="node-concat-ref">c</text>
+    <text x="361.3" y="167" transform="rotate(-90 361.3 167)" font-size="18.2" text-anchor="middle" font-weight="bold" ph-owner="node-single-ref">Single Block</text>
+    <text x="613.7" y="98.5" font-size="15.6" text-anchor="middle" ph-owner="node-prompt-tar">{<tspan fill="#0070c0">Clock</tspan>, <tspan fill="#0070c0">Globe</tspan>, <tspan fill="#0070c0">Bicycle</tspan>}</text>
+    <text x="613.7" y="117.2" font-size="15.6" text-anchor="middle" ph-owner="node-prompt-tar">in <tspan fill="#e00000">3D realism</tspan> style</text>
+    <text x="742" y="163.5" transform="rotate(-90 742 163.5)" font-size="18.2" text-anchor="middle" font-weight="bold" ph-owner="node-double-tar">Double Block</text>
+    <text x="858.4" y="156.8" font-size="13.3" font-family="Arial, sans-serif" dominant-baseline="middle" text-anchor="middle" ph-owner="node-concat-tar">c</text>
+    <text x="915" y="167.5" transform="rotate(-90 915 167.5)" font-size="18.2" font-weight="bold" text-anchor="middle" ph-owner="node-shift">ShiftPE</text>
+    <text x="956.6" y="167.5" transform="rotate(-90 956.6 167.5)" font-size="18.2" font-weight="bold" text-anchor="middle" ph-owner="node-ssa">SSA</text>
+    <text x="1149.8" y="386" font-size="15.6" text-anchor="middle" ph-owner="node-target-tag">Target Image</text>
+    <text x="977.6" y="532.8" font-size="15.6" text-anchor="middle" ph-owner="node-reference-tag">Reference Image</text>
+    <g text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif">
+      <text x="538.9" y="292.8" font-size="12.6" ph-owner="extra-concat">c</text>
+      <text x="386.1" y="464.4" font-size="11.8" ph-owner="extra-vanilla-k">c</text>
+      <text x="386.1" y="522.3" font-size="11.8" ph-owner="extra-vanilla-v">c</text>
+      <text x="771.3" y="464.4" font-size="11.8" ph-owner="extra-ssa-k">c</text>
+      <text x="771.3" y="522.3" font-size="11.8" ph-owner="extra-ssa-v">c</text>
+    </g>
+    <g id="label-cache-one" ph-role="label">
+      <text x="223" y="36.3" text-anchor="middle" font-size="15.6">Cached Reference Image</text>
+    </g>
+    <g id="label-cache-two" ph-role="label">
+      <text x="223" y="55" text-anchor="middle" font-size="15.6">Query &amp; Key &amp; Value</text>
+    </g>
+    <g id="label-noise-ref" ph-role="label">
+      <text x="24.7" y="246.6" font-size="15.6">Random Noise</text>
+    </g>
+    <g id="label-reference" ph-role="label">
+      <text x="471.1" y="214" text-anchor="middle" font-size="15.6">Reference</text>
+    </g>
+    <g id="label-image" ph-role="label">
+      <text x="471.1" y="232.7" text-anchor="middle" font-size="15.6">Image</text>
+    </g>
+    <g id="label-noise-tar" ph-role="label">
+      <text x="564.8" y="259.1" font-size="15.6">Random Noise</text>
+    </g>
+    <g id="label-targets" ph-role="label">
+      <text x="1108.9" y="251.3" text-anchor="middle" font-size="15.6">Target Images</text>
+    </g>
+    <g id="label-text-tar" ph-role="label">
+      <text x="43" y="296.3" font-size="15.6">Projected from <tspan x="141.2" font-style="italic">I</tspan><tspan x="147" y="290.2" font-style="italic" font-size="12.4" letter-spacing="1">tar</tspan><tspan x="165.2" y="296.3"> Text Tokens</tspan></text>
+    </g>
+    <g id="label-text-ref" ph-role="label">
+      <text x="43" y="327" font-size="15.6">Projected from <tspan x="141.2" font-style="italic">I</tspan><tspan x="147" y="321.1" font-style="italic" font-size="12.4" letter-spacing="1">ref</tspan><tspan x="166.1" y="327"> Text Tokens</tspan></text>
+    </g>
+    <g id="label-image-tar" ph-role="label">
+      <text x="298.9" y="296.3" font-size="15.6">Projected from <tspan x="397.1" font-style="italic">I</tspan><tspan x="402.9" y="290.2" font-style="italic" font-size="12.4" letter-spacing="1">tar</tspan><tspan x="421.2" y="296.3"> Image Tokens</tspan></text>
+    </g>
+    <g id="label-image-ref" ph-role="label">
+      <text x="298.9" y="327" font-size="15.6">Projected from <tspan x="397.1" font-style="italic">I</tspan><tspan x="402.9" y="321.1" font-style="italic" font-size="12.4" letter-spacing="1">ref</tspan><tspan x="422.1" y="327"> Image Tokens</tspan></text>
+    </g>
+    <g id="label-concat" ph-role="label">
+      <text x="552.8" y="297.6" font-size="15.6">Concat</text>
+    </g>
+    <g id="label-mm-q" ph-role="label">
+      <text x="14.9" y="364.3" font-size="18.2">Q</text>
+    </g>
+    <g id="label-mm-k" ph-role="label">
+      <text x="16.3" y="434.8" font-size="18.2">K</text>
+    </g>
+    <g id="label-mm-v" ph-role="label">
+      <text x="16.7" y="502.8" font-size="18.2">V</text>
+    </g>
+    <g id="label-vanilla-q" ph-role="label">
+      <text x="201.8" y="360.3" font-size="18.2">Q</text>
+    </g>
+    <g id="label-vanilla-k" ph-role="label">
+      <text x="204.1" y="439.1" font-size="18.2">K</text>
+    </g>
+    <g id="label-vanilla-v" ph-role="label">
+      <text x="205.2" y="503.6" font-size="18.2">V</text>
+    </g>
+    <g id="label-select-q" ph-role="label">
+      <text x="590.9" y="365" font-size="18.2">Q</text>
+    </g>
+    <g id="label-select-k" ph-role="label">
+      <text x="592.6" y="442.2" font-size="18.2">K</text>
+    </g>
+    <g id="label-select-v" ph-role="label">
+      <text x="592.6" y="503.3" font-size="18.2">V</text>
+    </g>
+    <g id="label-adain-bq" ph-role="label">
+      <text x="480.5" y="353.2" font-size="15.6">AdaIN</text>
+    </g>
+    <g id="label-adain-bk" ph-role="label">
+      <text x="480.5" y="433.5" font-size="15.6">AdaIN</text>
+    </g>
+    <g id="label-adain-cq" ph-role="label">
+      <text x="839.4" y="355.7" font-size="15.6">AdaIN</text>
+    </g>
+    <g id="label-adain-ck" ph-role="label">
+      <text x="839.4" y="433.5" font-size="15.6">AdaIN</text>
+    </g>
+    <g id="label-a" ph-role="label">
+      <text x="27.6" y="565.8" font-size="18.2">(a) MM-attention</text>
+    </g>
+    <g id="label-b" ph-role="label">
+      <text x="281.4" y="565.8" font-size="18.2">(b) Vanilla Share Attention</text>
+    </g>
+    <g id="label-c" ph-role="label">
+      <text x="604.9" y="565.8" font-size="18.2">(c) <tspan font-weight="bold">S</tspan>elective <tspan font-weight="bold">S</tspan>hared <tspan font-weight="bold">A</tspan>ttention <tspan font-weight="bold">(SSA)</tspan></text>
+    </g>
+    <g id="label-embedding" ph-role="label">
+      <text x="1058.6" y="299.5" font-size="18.1" text-anchor="middle"><tspan font-weight="bold">Shift</tspan>ed <tspan font-weight="bold">P</tspan>osition <tspan font-weight="bold">E</tspan>mbedding</text>
+    </g>
+    <g id="label-shift" ph-role="label">
+      <text x="1058.6" y="321.6" font-size="18.1" text-anchor="middle" font-weight="bold">(ShiftPE)</text>
+    </g>
+    <g id="label-zero-zero" ph-role="label">
+      <text x="961.2" y="370.4" font-size="20.5" text-anchor="middle" fill="white" font-weight="bold">0,0</text>
+    </g>
+    <g id="label-zero-one" ph-role="label">
+      <text x="1010.6" y="370.4" font-size="20.5" text-anchor="middle" fill="white" font-weight="bold">0,1</text>
+    </g>
+    <g id="label-zero-two" ph-role="label">
+      <text x="1060" y="370.4" font-size="20.5" text-anchor="middle" fill="white" font-weight="bold">0,2</text>
+    </g>
+    <g id="label-one-zero" ph-role="label">
+      <text x="961.2" y="419.8" font-size="20.5" text-anchor="middle" fill="white" font-weight="bold">1,0</text>
+    </g>
+    <g id="label-one-one" ph-role="label">
+      <text x="1010.6" y="419.8" font-size="20.5" text-anchor="middle" fill="white" font-weight="bold">1,1</text>
+    </g>
+    <g id="label-one-two" ph-role="label">
+      <text x="1060" y="419.8" font-size="20.5" text-anchor="middle" fill="white" font-weight="bold">1,2</text>
+    </g>
+    <g id="label-two-zero" ph-role="label">
+      <text x="961.2" y="469.2" font-size="20.5" text-anchor="middle" fill="white" font-weight="bold">2,0</text>
+    </g>
+    <g id="label-two-one" ph-role="label">
+      <text x="1010.6" y="469.2" font-size="20.5" text-anchor="middle" fill="white" font-weight="bold">2,1</text>
+    </g>
+    <g id="label-zero-three" ph-role="label">
+      <text x="1063.8" y="452.6" font-size="20.5" text-anchor="middle" fill="red" font-weight="bold">0,3</text>
+    </g>
+    <g id="label-zero-four" ph-role="label">
+      <text x="1113.3" y="452.6" font-size="20.5" text-anchor="middle" fill="red" font-weight="bold">0,4</text>
+    </g>
+    <g id="label-zero-five" ph-role="label">
+      <text x="1162.8" y="452.6" font-size="20.5" text-anchor="middle" fill="red" font-weight="bold">0,5</text>
+    </g>
+    <g id="label-one-three" ph-role="label">
+      <text x="1063.8" y="502.3" font-size="20.5" text-anchor="middle" fill="red" font-weight="bold">1,3</text>
+    </g>
+    <g id="label-one-four" ph-role="label">
+      <text x="1113.3" y="502.3" font-size="20.5" text-anchor="middle" fill="red" font-weight="bold">1,4</text>
+    </g>
+    <g id="label-one-five" ph-role="label">
+      <text x="1162.8" y="502.3" font-size="20.5" text-anchor="middle" fill="red" font-weight="bold">1,5</text>
+    </g>
+    <g id="label-two-three" ph-role="label">
+      <text x="1063.8" y="552" font-size="20.5" text-anchor="middle" fill="red" font-weight="bold">2,3</text>
+    </g>
+    <g id="label-two-four" ph-role="label">
+      <text x="1113.3" y="552" font-size="20.5" text-anchor="middle" fill="red" font-weight="bold">2,4</text>
+    </g>
+    <g id="label-two-five" ph-role="label">
+      <text x="1162.8" y="552" font-size="20.5" text-anchor="middle" fill="red" font-weight="bold">2,5</text>
+    </g>
+  </g>
+</svg>

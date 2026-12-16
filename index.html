@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Figo: your paper's figure, drawn and editable</title>
+  <meta name="description" content="Figo turns a paper into a method figure you can edit: an image model draws the blueprint, a coding agent rebuilds it as SVG, and a hard gate checks it.">
+  <meta name="figo-repo" content="https://github.com/jzx05/figo-site">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/screens.css">
+  <link rel="stylesheet" href="css/library.css">
+</head>
+<body>
+  <div id="snow" aria-hidden="true"><i style="left:11.91%;--s:5.3px;--d:14.1s;--w:-16.3s;--x:-32px;--o:0.55"></i><i style="left:60.1%;--s:5.5px;--d:16.8s;--w:-10.4s;--x:18px;--o:0.8"></i><i style="left:75.1%;--s:5.6px;--d:11.4s;--w:-11.7s;--x:-31px;--o:0.82"></i><i style="left:44.97%;--s:6.7px;--d:15.9s;--w:-12.9s;--x:-23px;--o:0.56"></i><i style="left:97.99%;--s:7.2px;--d:17.1s;--w:-19.0s;--x:1px;--o:0.48"></i><i style="left:34.04%;--s:5.5px;--d:11.9s;--w:-8.7s;--x:30px;--o:0.77"></i><i style="left:57.74%;--s:3.1px;--d:16.1s;--w:-6.9s;--x:-6px;--o:0.63"></i><i style="left:58.57%;--s:5.2px;--d:10.2s;--w:-9.6s;--x:20px;--o:0.72"></i><i style="left:49.1%;--s:7.1px;--d:11.6s;--w:-8.0s;--x:34px;--o:0.67"></i><i style="left:51.8%;--s:3.1px;--d:11.2s;--w:-2.5s;--x:-36px;--o:0.77"></i><i style="left:88.68%;--s:3.5px;--d:15.2s;--w:-8.9s;--x:-1px;--o:0.55"></i><i style="left:88.59%;--s:5.8px;--d:13.6s;--w:-8.9s;--x:34px;--o:0.89"></i><i style="left:54.56%;--s:5.5px;--d:15.7s;--w:-5.8s;--x:24px;--o:0.68"></i><i style="left:47.89%;--s:7.0px;--d:13.3s;--w:-5.6s;--x:-18px;--o:0.46"></i><i style="left:65.56%;--s:5.7px;--d:13.6s;--w:-9.9s;--x:-1px;--o:0.86"></i><i style="left:26.01%;--s:5.2px;--d:14.1s;--w:-15.7s;--x:25px;--o:0.7"></i><i style="left:90.73%;--s:6.7px;--d:12.2s;--w:-17.4s;--x:-32px;--o:0.76"></i><i style="left:78.51%;--s:5.3px;--d:13.5s;--w:-18.3s;--x:37px;--o:0.83"></i><i style="left:47.91%;--s:3.3px;--d:11.7s;--w:-9.5s;--x:-32px;--o:0.79"></i><i style="left:41.13%;--s:5.0px;--d:9.1s;--w:-0.0s;--x:6px;--o:0.87"></i><i style="left:8.31%;--s:6.6px;--d:11.5s;--w:-11.8s;--x:20px;--o:0.88"></i><i style="left:66.85%;--s:5.9px;--d:10.5s;--w:-6.0s;--x:7px;--o:0.8"></i><i style="left:94.99%;--s:5.2px;--d:16.2s;--w:-2.6s;--x:-22px;--o:0.71"></i><i style="left:95.83%;--s:6.9px;--d:14.0s;--w:-1.6s;--x:13px;--o:0.87"></i><i style="left:78.34%;--s:7.1px;--d:12.1s;--w:-7.8s;--x:25px;--o:0.68"></i><i style="left:19.67%;--s:3.1px;--d:10.1s;--w:-16.9s;--x:-36px;--o:0.61"></i><i style="left:35.34%;--s:6.5px;--d:9.3s;--w:-9.7s;--x:-14px;--o:0.59"></i><i style="left:32.6%;--s:3.5px;--d:18.5s;--w:-10.9s;--x:24px;--o:0.52"></i><i style="left:51.96%;--s:5.0px;--d:12.4s;--w:-11.4s;--x:14px;--o:0.48"></i><i style="left:39.92%;--s:3.9px;--d:18.2s;--w:-0.9s;--x:4px;--o:0.83"></i><i style="left:45.18%;--s:6.4px;--d:10.9s;--w:-13.5s;--x:30px;--o:0.51"></i><i style="left:52.99%;--s:6.5px;--d:14.2s;--w:-18.2s;--x:-27px;--o:0.83"></i><i style="left:39.0%;--s:4.9px;--d:13.1s;--w:-1.5s;--x:-16px;--o:0.6"></i><i style="left:26.34%;--s:5.2px;--d:16.8s;--w:-7.9s;--x:-3px;--o:0.6"></i><i style="left:48.21%;--s:3.5px;--d:17.0s;--w:-15.1s;--x:25px;--o:0.83"></i><i style="left:23.13%;--s:7.3px;--d:17.8s;--w:-12.3s;--x:-7px;--o:0.8"></i><i style="left:84.95%;--s:6.0px;--d:18.6s;--w:-6.7s;--x:-27px;--o:0.7"></i><i style="left:57.23%;--s:5.4px;--d:10.1s;--w:-13.6s;--x:4px;--o:0.71"></i><i style="left:21.44%;--s:4.3px;--d:11.7s;--w:-10.6s;--x:-32px;--o:0.57"></i><i style="left:95.49%;--s:3.8px;--d:15.8s;--w:-14.4s;--x:18px;--o:0.53"></i><i style="left:63.01%;--s:5.3px;--d:11.8s;--w:-15.9s;--x:-17px;--o:0.59"></i><i style="left:26.09%;--s:3.3px;--d:13.1s;--w:-17.1s;--x:22px;--o:0.64"></i><i style="left:1.54%;--s:3.4px;--d:9.2s;--w:-2.3s;--x:15px;--o:0.71"></i><i style="left:93.61%;--s:4.6px;--d:16.8s;--w:-11.5s;--x:12px;--o:0.73"></i><i style="left:92.47%;--s:4.4px;--d:11.2s;--w:-8.8s;--x:38px;--o:0.85"></i><i style="left:68.65%;--s:6.9px;--d:15.8s;--w:-17.6s;--x:-9px;--o:0.88"></i></div>
+  <header class="nav">
+    <div id="progress" aria-hidden="true"></div>
+    <a class="brand" href="#hero" aria-label="Figo">
+      <svg class="logo" viewBox="0 0 132 40" width="132" height="40" aria-hidden="true">
+        <g data-part="mark">
+          <path d="M14 27 C 24 27, 22 13, 34 13" fill="none" stroke="var(--dusk)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="2.5 3.5"/>
+          <rect x="4" y="21" width="14" height="12" rx="3.5" fill="var(--sky-mid)" stroke="var(--blue)" stroke-width="1.8"/>
+          <path d="M34 6 C 44 6, 48 16, 41 24 C 37 28, 31 26, 30 20 C 29 13, 30 6, 34 6 Z" fill="var(--meadow)" stroke="#4a7a3a" stroke-width="1.6"/>
+          <path d="M34 9 C 35 14, 35 19, 33 23" fill="none" stroke="#e3eed6" stroke-width="1.3" stroke-linecap="round"/>
+          <path d="M37 5 C 37 2, 39 1, 41 1" fill="none" stroke="#4a7a3a" stroke-width="1.6" stroke-linecap="round"/>
+          <text x="52" y="27" font-family="Geist, sans-serif" font-weight="750" font-size="21" letter-spacing="-0.6" fill="var(--ink)">Figo</text>
+        </g>
+        <g data-part="hat">
+          <path d="M3 22 C 5 13, 12 9, 20 13 L 16 20 Z" fill="#c8453a"/>
+          <path d="M20 13 C 24 15, 25 19, 25 21" fill="none" stroke="#c8453a" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="25.2" cy="22" r="2.6" fill="#fbf6e6"/>
+          <rect x="1.5" y="19.5" width="17.5" height="4.2" rx="2.1" fill="#fbf6e6"/>
+        </g>
+      </svg>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#run">Run</a>
+      <a href="#paper">Paper</a>
+      <a href="#edit">Edit</a>
+      <a href="#rebuild">SVG</a>
+      <a href="#poster">Poster</a>
+      <a href="#library">Library</a>
+    </nav>
+    <a class="nav-cta" href="#access">Watch</a>
+  </header>
+
+  <main>
+    <section class="screen" id="hero">
+      <div class="hero-copy">
+        <h1>From a paper to a figure <span>you can edit</span>.</h1>
+        <p class="lede">An image model draws it; an agent rebuilds it as SVG.</p>
+        <form class="prompt" action="#run" onsubmit="return false">
+          <label class="sr-only" for="ask">Paper</label>
+          <span class="typed" id="ask" aria-live="polite"></span><span class="caret" aria-hidden="true"></span>
+          <button type="button" class="go" aria-label="Watch Figo draw it">Draw <span aria-hidden="true">→</span></button>
+          <div class="chips"><button type="button" data-ask="2509.17186">an arXiv ID</button><button type="button" data-ask="paper.pdf">a PDF</button><button type="button" data-ask="idea.md">an idea</button></div>
+        </form>
+        <p class="actions"><a class="btn ghost" href="#library">Browse the library</a></p>
+      </div>
+      <div class="hero-shot">
+        <img src="img/showcase/c3.jpg" width="1600" height="679" alt="A method figure for CoPDT: a constraint prioritized prompt encoder above, return-to-go generation and a Decision Transformer policy below">
+        <p class="credit"></p>
+      </div>
+    </section>
+
+    <section class="screen" id="run">
+      <header class="head"><p class="eyebrow">Watch it run</p><h2>Seven questions, then three drawings.</h2></header>
+      <div class="term">
+        <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="title">pi — figo · fig-method</span></div>
+        <div class="screen-body" role="log" aria-label="A real /figo-paper session"></div>
+        <div class="thumbs" hidden></div>
+      </div>
+      <p class="run-controls"><button type="button" class="btn primary play">Play the real session</button><button type="button" class="btn ghost skip">Show it all</button><span class="clock"></span></p>
+    </section>
+
+    <section class="screen" id="paper">
+      <header class="head"><p class="eyebrow">Paper to figure</p><h2>Pick the figure you'd draw.</h2></header>
+      <div class="plate stage"><img class="main" alt=""></div>
+      <div class="candidates"></div>
+      <p class="ocr"></p>
+      <p class="model"></p>
+    </section>
+
+    <section class="screen" id="edit">
+      <header class="head"><p class="eyebrow">Edit</p><h2>Say what to change.</h2></header>
+      <div class="edit-grid">
+        <div class="compare plate">
+          <div class="frame">
+            <img class="before" alt="The figure before the edit">
+            <div class="after-wrap"><img class="after" alt="The figure after the edit"></div>
+            <div class="marks" aria-hidden="true"></div>
+            <div class="handle" aria-hidden="true"><span>⇆</span></div>
+            <input type="range" min="0" max="100" value="55" aria-label="Show more of the edited figure">
+          </div>
+          <p class="labels"><span>Before</span><span>After</span></p>
+        </div>
+        <div class="edit-side">
+          <p class="bubble-label">The request</p>
+          <blockquote class="request" lang="zh"></blockquote>
+          <p class="bubble-label">Figo's plan</p>
+          <p class="summary"></p>
+          <ol class="changes"></ol>
+          <p class="run"></p>
+        </div>
+      </div>
+      <p class="source">Figure from <i>Context-Aware Regularization with Markovian Integration for Attention-Based Nucleotide Analysis</i>; © its authors.</p>
+    </section>
+
+    <section class="screen" id="rebuild">
+      <header class="head"><p class="eyebrow">Rebuild as SVG</p><h2>Every part, editable.</h2></header>
+      <div class="examples" role="group" aria-label="Examples"></div>
+      <div class="rebuild-grid">
+        <figure class="plate before"><img class="original" alt="The original figure the SVG was rebuilt from"><figcaption>Original image</figcaption></figure>
+        <figure class="plate after"><div class="svg-stage"></div><figcaption>Rebuilt as SVG · click any part</figcaption></figure>
+      </div>
+      <div class="rebuild-foot">
+        <p class="verdict"></p>
+        <aside class="panel" hidden aria-live="polite">
+          <header class="panel-head"><span class="part-role"></span><b class="part-id"></b></header>
+          <div class="panel-body">
+            <div class="preview" aria-hidden="true"></div>
+            <div class="chips">
+              <div><span>Text</span><b class="part-text"></b></div>
+              <div><span>Size</span><b class="part-size"></b></div>
+              <div><span>Position</span><b class="part-pos"></b></div>
+            </div>
+          </div>
+          <div class="code">
+            <div class="code-bar"><span>SVG</span><button type="button" class="copy">Copy</button></div>
+            <pre></pre>
+          </div>
+        </aside>
+      </div>
+      <p class="source">Figure from <i></i>; © its authors.</p>
+    </section>
+
+    <section class="screen" id="poster">
+      <header class="head"><p class="eyebrow">Poster</p><h2>The same paper, as a poster.</h2></header>
+      <div class="poster-grid">
+        <button type="button" class="zoom plate" aria-label="Open the poster full size"><img class="poster-img" alt=""></button>
+        <div class="poster-side">
+          <p class="poster-title"></p>
+          <dl class="facts"></dl>
+          <p class="poster-actions"><a class="btn dark pdf" href="" download>Download PDF</a><span class="hint">Click the poster to see it full size</span></p>
+          <p class="source"></p>
+        </div>
+      </div>
+      <dialog class="poster-viewer" aria-label="The poster, full size"><img alt=""></dialog>
+    </section>
+
+    <section class="screen" id="how">
+      <header class="head"><p class="eyebrow">How it works</p><h2>The environment judges. The agent only claims.</h2></header>
+      <div class="flow">
+        <div><b>FREEZE</b>The spec comes from the paper.</div>
+        <div><b>DRAW</b>Three candidates from an image model.</div>
+        <div><b>PICK</b>You choose the blueprint.</div>
+        <div><b>REBUILD</b>A coding agent writes SVG.</div>
+        <div><b>GATE</b>It passes, or the run says it did not.</div>
+      </div>
+    </section>
+
+    <section class="screen" id="library">
+      <header class="head lib-head"><p class="eyebrow">Library</p><h2>Learn from what others drew.</h2></header>
+      <div class="search-hero">
+        <label class="search"><span class="sr-only">Search titles, captions and structure</span>
+          <span class="search-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13 L18 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+          <input type="search" placeholder="Search 1,308 figures and posters…" autocomplete="off">
+          <output id="library-count" aria-live="polite"></output>
+        </label>
+        <div class="suggestions" aria-label="Try"></div>
+        <div class="tabs" role="tablist" aria-label="Collections"></div>
+      </div>
+      <div class="facets"></div>
+      <div class="results">
+        <p class="empty" hidden>No figure matches. Try fewer words, or clear a filter.</p>
+        <div class="grid"></div>
+        <div class="sentinel"></div>
+      </div>
+      <p class="rights">Figures belong to their authors. Each card names its source; open one for the paper link.</p>
+      <dialog aria-label="Figure">
+        <button type="button" class="d-close" aria-label="Close">×</button>
+        <div class="d-body">
+          <div class="plate"><img alt=""></div>
+          <div class="d-text"><h3></h3><p class="d-caption"></p><p class="d-analysis"></p><p class="d-meta"></p><a class="d-paper" href="#" target="_blank" rel="noopener" hidden>Open the paper ↗</a></div>
+        </div>
+      </dialog>
+    </section>
+
+    <section class="screen" id="access">
+      <h2>Not open yet.</h2>
+      <p><a class="btn primary watch" href="">Watch on GitHub</a></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>Figo — method figures, drawn and editable.</span>
+    <nav aria-label="Links"><a class="repo" href="">Code on GitHub</a><a href="#library">Library</a><a href="#run">Watch it run</a></nav>
+    <span class="rights">Figures and posters belong to their authors; each names its source.</span>
+  </footer>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
