@@ -54,10 +54,12 @@ test("the recommended and the picked candidate are tagged", async ({ page }) => 
 // ---- gallery ----
 const galleryCards = (page) => page.locator("#gallery .g-card");
 
-test("the gallery opens with nine blueprints and shows all 28 on request", async ({ page }) => {
+test("the gallery credits AI generation and shows all 28 figures on request", async ({ page }) => {
   await page.goto("./");
   await expect(galleryCards(page)).toHaveCount(28);
-  await expect(page.locator("#gallery h2")).toHaveText("28 papers, one blueprint each.");
+  await expect(page.locator("#gallery h2")).toHaveText("28 AI-generated figures");
+  await expect(page.locator("#gallery .gallery-lede")).toContainText("None of these images were taken from the papers.");
+  await expect(page.locator("#gallery .g-meta").filter({ hasText: "AI-generated with Figo" })).toHaveCount(28);
   await expect(page.locator("#gallery .g-card:visible")).toHaveCount(9);
   await expect(galleryCards(page).first()).toContainText("1000+ FPS 4D Gaussian Splatting");
   await page.locator("#gallery button.more").click();
@@ -84,6 +86,8 @@ test("a gallery card opens the viewer, which steps through the shown cards and c
   await expect(viewer.locator(".g-pos")).toHaveText("1 / 9");
   await viewer.locator("button.next").click();
   await expect(viewer.locator(".g-pos")).toHaveText("2 / 9");
+  await expect(viewer.locator(".eyebrow")).toHaveText("AI-generated with Figo");
+  await expect(viewer.locator("h3")).toContainText("Based on “A Practical Guide");
   await page.keyboard.press("ArrowLeft");
   await expect(viewer.locator(".g-pos")).toHaveText("1 / 9");
   await page.keyboard.press("Escape");

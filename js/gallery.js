@@ -12,13 +12,7 @@ export function initGallery(root, data) {
   const filters = root.querySelector(".gallery-filters");
   const viewer = root.querySelector("dialog");
   const big = viewer.querySelector("img");
-  const papers = new Set(items.map((i) => i.id)).size;
-
-  root.querySelector("h2").textContent = `${papers} papers, one blueprint each.`;
-  root.querySelector(".gallery-lede span").textContent =
-    `Figo read only each paper's method section and figure caption (${data.bench}), ` +
-    `drew four blueprints with ${data.model.join(", ")} — three after a reference from the ` +
-    `library, one without — and we kept one.`;
+  root.querySelector("h2").textContent = `${items.length} AI-generated figures`;
 
   // ---- the cards ----
   const cards = items.map((item, index) => {
@@ -31,13 +25,13 @@ export function initGallery(root, data) {
     img.src = item.thumb;
     [img.width, img.height] = item.thumb_size;
     img.loading = "lazy";
-    img.alt = `A blueprint Figo drew for ${item.title}`;
+    img.alt = `AI-generated illustration by Figo based on ${item.title}`;
     const title = document.createElement("span");
     title.className = "g-title";
-    title.textContent = item.title;
+    title.textContent = `Paper: ${item.title}`;
     const meta = document.createElement("span");
     meta.className = "g-meta";
-    meta.textContent = `${item.topic} · ${item.aspect}`;
+    meta.textContent = `AI-generated with Figo · ${item.topic} · ${item.aspect}`;
     card.append(img, title, meta);
     card.addEventListener("click", () => open(index));
     grid.append(card);
@@ -95,12 +89,12 @@ export function initGallery(root, data) {
     const item = items[at];
     big.src = item.image; // the only place a large image is requested
     [big.width, big.height] = item.size;
-    big.alt = `A blueprint Figo drew for ${item.title}`;
-    viewer.querySelector("h3").textContent = item.title;
-    viewer.setAttribute("aria-label", item.title);
+    big.alt = `AI-generated illustration by Figo based on ${item.title}`;
+    viewer.querySelector("h3").textContent = `Based on “${item.title}”`;
+    viewer.setAttribute("aria-label", big.alt);
     viewer.querySelector(".d-meta").textContent =
       `${item.topic} · ${item.aspect} · candidate ${item.candidate}, ` +
-      `${item.reference ? "drawn after a library reference" : "drawn without a reference"} · ${item.model}`;
+      `${item.reference ? "with a style reference from the library" : "without a style reference"} · ${item.model}`;
     const list = visible();
     viewer.querySelector(".g-pos").textContent = `${list.indexOf(at) + 1} / ${list.length}`;
   }

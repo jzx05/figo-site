@@ -29,11 +29,13 @@ Decision Transformer* (NeurIPS 2025): `data/run.json` and `img/showcase/`.
 
 ## The gallery
 
-`data/gallery.json` and `img/gallery/` are blueprints from one batch of Figo runs on
-PaperBanana-Bench test papers: each paper's method section and caption went in, the
-image model drew four candidates (three after a library reference, one without), and
-one per paper was picked by hand. An experiment script outside the Figo repository
-writes them from that pick.
+I used Figo to generate all 28 gallery illustrations with AI. Each title
+identifies the paper whose methods section and figure caption informed the
+illustration. None of the images came from the papers.
+
+For each paper in the PaperBanana-Bench test set, Figo generated four candidates,
+three with a style reference from the library and one without. I selected one
+per paper for `img/gallery/`. The selection is recorded in `data/gallery.json`.
 
 ## The library
 

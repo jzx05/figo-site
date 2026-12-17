@@ -61,10 +61,10 @@
       </div>
       <div class="demo" id="demo">
         <div class="demo-frame">
-          <video controls playsinline preload="none" src="media/figo-540p.mp4" width="1920" height="1080"
+          <video controls playsinline preload="none" src="media/figo-540p.mp4?v=gallery3" width="1920" height="1080"
                  poster="media/figo-cover.webp" aria-label="Figo demo, 48 seconds, narrated in English">
-            <track kind="captions" srclang="en" label="English" src="media/figo-en.vtt">
-            <a href="media/figo-360p.mp4">Watch the Figo demo</a>
+            <track kind="captions" srclang="en" label="English" src="media/figo-en.vtt?v=gallery3">
+            <a href="media/figo-360p.mp4?v=gallery3">Watch the Figo demo</a>
           </video>
           <button type="button" class="demo-play" hidden>
             <span><svg width="15" height="16" viewBox="0 0 15 16" aria-hidden="true"><path fill="currentColor" d="M2 1a1 1 0 0 1 1.5-.86l10.7 7a1 1 0 0 1 0 1.72l-10.7 7A1 1 0 0 1 2 15Z"/></svg>Play demo <small>0:48</small></span>
@@ -77,7 +77,7 @@
             <option value="540" selected>540p</option>
             <option value="1080">1080p</option>
           </select>
-          <a href="media/figo-540p.mp4" target="_blank" rel="noopener" aria-label="Open video in a new tab">Open ↗</a>
+          <a href="media/figo-540p.mp4?v=gallery3" target="_blank" rel="noopener" aria-label="Open video in a new tab">Open ↗</a>
         </div>
       </div>
       <div class="hero-shot">
@@ -105,20 +105,21 @@
     </section>
 
     <section class="screen" id="gallery">
-      <header class="head"><p class="eyebrow">Gallery</p><h2>Many papers, one blueprint each.</h2></header>
-      <p class="gallery-lede"><span></span></p>
+      <header class="head"><p class="eyebrow">Gallery</p><h2>AI-generated figures</h2></header>
+      <p class="gallery-lede"><span>I used Figo to generate every image here with AI, using each paper’s methods section and figure caption. None of these images were taken from the papers.</span></p>
       <div class="gallery-filters" role="group" aria-label="Topics"></div>
       <div class="gallery-grid"></div>
       <p class="gallery-more"><button type="button" class="btn ghost more" hidden>Show all</button></p>
-      <p class="rights">Each blueprint is drawn from its paper's text; the papers belong to their authors.</p>
-      <dialog class="gallery-viewer" aria-label="Blueprint">
+      <p class="rights">The titles identify the papers behind each figure. The research belongs to the original authors.</p>
+      <dialog class="gallery-viewer" aria-label="AI-generated figure">
         <button type="button" class="d-close" aria-label="Close">×</button>
         <div class="d-body">
           <div class="plate"><img alt=""></div>
           <div class="d-text">
+            <p class="eyebrow">AI-generated with Figo</p>
             <h3></h3>
             <p class="d-meta"></p>
-            <p class="g-nav"><button type="button" class="prev" aria-label="Previous blueprint">← Previous</button><span class="g-pos"></span><button type="button" class="next" aria-label="Next blueprint">Next →</button></p>
+            <p class="g-nav"><button type="button" class="prev" aria-label="Previous figure">← Previous</button><span class="g-pos"></span><button type="button" class="next" aria-label="Next figure">Next →</button></p>
           </div>
         </div>
       </dialog>
@@ -238,9 +239,9 @@
   <footer class="foot">
     <span>Figo — method figures, drawn and editable.</span>
     <nav aria-label="Links"><a class="repo" href="">PaperHarness on GitHub</a><a href="#library">Library</a><a href="#demo">Video demo</a><a href="#run">Watch it run</a></nav>
-    <span class="rights">Figures and posters belong to their authors; each names its source.</span>
+    <span class="rights">Figures and posters in the reference library belong to their authors.</span>
   </footer>
-  <script src="js/demo.js" defer fetchpriority="high"></script>
-  <script type="module" src="js/main.js?v=demo2"></script>
+  <script src="js/demo.js?v=gallery3" defer fetchpriority="high"></script>
+  <script type="module" src="js/main.js?v=gallery3"></script>
 </body>
 </html>

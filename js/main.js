@@ -2,7 +2,7 @@ const repo = document.querySelector('meta[name="figo-repo"]').content;
 for (const link of document.querySelectorAll("a.repo")) link.href = repo;
 
 import { initCandidates } from "./candidates.js?v=demo2";
-import { initGallery } from "./gallery.js";
+import { initGallery } from "./gallery.js?v=gallery3";
 import { initLibrary } from "./library.js?v=demo2";
 import { initRebuild } from "./rebuild.js";
 import { initPoster } from "./poster.js";
