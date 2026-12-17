@@ -9,7 +9,7 @@
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/screens.css">
+  <link rel="stylesheet" href="css/screens.css?v=demo2">
   <link rel="stylesheet" href="css/library.css">
 </head>
 <body>
@@ -57,21 +57,31 @@
           <button type="button" class="go" aria-label="Watch Figo draw it">Draw <span aria-hidden="true">→</span></button>
           <div class="chips"><button type="button" data-ask="2509.17186">an arXiv ID</button><button type="button" data-ask="paper.pdf">a PDF</button><button type="button" data-ask="idea.md">an idea</button></div>
         </form>
-        <p class="actions"><a class="btn ghost" href="#library">Browse the library</a></p>
+        <p class="actions"><a class="btn ghost" href="#library">Browse library</a></p>
       </div>
       <div class="demo" id="demo">
-        <video controls playsinline preload="none" width="1920" height="1080"
-               poster="media/figo-cover.webp" aria-label="Figo demo, 48 seconds, narrated in English">
-          <source src="media/figo-demo.mp4" type="video/mp4">
-          <track kind="captions" srclang="en" label="English" src="media/figo-en.vtt">
-          <a href="media/figo-demo.mp4">Watch the Figo demo</a>
-        </video>
-        <button type="button" class="demo-play" hidden>
-          <span><svg width="15" height="16" viewBox="0 0 15 16" aria-hidden="true"><path fill="currentColor" d="M2 1a1 1 0 0 1 1.5-.86l10.7 7a1 1 0 0 1 0 1.72l-10.7 7A1 1 0 0 1 2 15Z"/></svg>Play demo <small>0:48</small></span>
-        </button>
+        <div class="demo-frame">
+          <video controls playsinline preload="none" src="media/figo-540p.mp4" width="1920" height="1080"
+                 poster="media/figo-cover.webp" aria-label="Figo demo, 48 seconds, narrated in English">
+            <track kind="captions" srclang="en" label="English" src="media/figo-en.vtt">
+            <a href="media/figo-360p.mp4">Watch the Figo demo</a>
+          </video>
+          <button type="button" class="demo-play" hidden>
+            <span><svg width="15" height="16" viewBox="0 0 15 16" aria-hidden="true"><path fill="currentColor" d="M2 1a1 1 0 0 1 1.5-.86l10.7 7a1 1 0 0 1 0 1.72l-10.7 7A1 1 0 0 1 2 15Z"/></svg>Play demo <small>0:48</small></span>
+          </button>
+        </div>
+        <div class="demo-tools">
+          <span role="status" aria-live="polite"></span>
+          <select aria-label="Video quality" hidden>
+            <option value="360">360p</option>
+            <option value="540" selected>540p</option>
+            <option value="1080">1080p</option>
+          </select>
+          <a href="media/figo-540p.mp4" target="_blank" rel="noopener" aria-label="Open video in a new tab">Open ↗</a>
+        </div>
       </div>
       <div class="hero-shot">
-        <img src="img/showcase/c3.jpg" width="1600" height="679" alt="A method figure for CoPDT: a constraint prioritized prompt encoder above, return-to-go generation and a Decision Transformer policy below">
+        <img fetchpriority="low" src="img/showcase/c3.jpg" srcset="img/showcase/preview.webp 1100w, img/showcase/c3.jpg 1600w" sizes="(max-width: 740px) 88vw, 1180px" width="1600" height="679" alt="A method figure for CoPDT: a constraint prioritized prompt encoder above, return-to-go generation and a Decision Transformer policy below">
         <p class="credit"></p>
       </div>
     </section>
@@ -88,7 +98,7 @@
 
     <section class="screen" id="paper">
       <header class="head"><p class="eyebrow">Paper to figure</p><h2>Pick the figure you'd draw.</h2></header>
-      <div class="plate stage"><img class="main" alt=""></div>
+      <div class="plate stage"><img class="main" loading="lazy" alt=""></div>
       <div class="candidates"></div>
       <p class="ocr"></p>
       <p class="model"></p>
@@ -119,8 +129,8 @@
       <div class="edit-grid">
         <div class="compare plate">
           <div class="frame">
-            <img class="before" alt="The figure before the edit">
-            <div class="after-wrap"><img class="after" alt="The figure after the edit"></div>
+            <img class="before" loading="lazy" alt="The figure before the edit">
+            <div class="after-wrap"><img class="after" loading="lazy" alt="The figure after the edit"></div>
             <div class="marks" aria-hidden="true"></div>
             <div class="handle" aria-hidden="true"><span>⇆</span></div>
             <input type="range" min="0" max="100" value="55" aria-label="Show more of the edited figure">
@@ -143,7 +153,7 @@
       <header class="head"><p class="eyebrow">Rebuild as SVG</p><h2>Every part, editable.</h2></header>
       <div class="examples" role="group" aria-label="Examples"></div>
       <div class="rebuild-grid">
-        <figure class="plate before"><img class="original" alt="The original figure the SVG was rebuilt from"><figcaption>Original image</figcaption></figure>
+        <figure class="plate before"><img class="original" loading="lazy" alt="The original figure the SVG was rebuilt from"><figcaption>Original image</figcaption></figure>
         <figure class="plate after"><div class="svg-stage"></div><figcaption>Rebuilt as SVG · click any part</figcaption></figure>
       </div>
       <div class="rebuild-foot">
@@ -170,7 +180,7 @@
     <section class="screen" id="poster">
       <header class="head"><p class="eyebrow">Poster</p><h2>The same paper, as a poster.</h2></header>
       <div class="poster-grid">
-        <button type="button" class="zoom plate" aria-label="Open the poster full size"><img class="poster-img" alt=""></button>
+        <button type="button" class="zoom plate" aria-label="Open the poster full size"><img class="poster-img" loading="lazy" alt=""></button>
         <div class="poster-side">
           <p class="poster-title"></p>
           <dl class="facts"></dl>
@@ -230,6 +240,7 @@
     <nav aria-label="Links"><a class="repo" href="">PaperHarness on GitHub</a><a href="#library">Library</a><a href="#demo">Video demo</a><a href="#run">Watch it run</a></nav>
     <span class="rights">Figures and posters belong to their authors; each names its source.</span>
   </footer>
-  <script type="module" src="js/main.js"></script>
+  <script src="js/demo.js" defer fetchpriority="high"></script>
+  <script type="module" src="js/main.js?v=demo2"></script>
 </body>
 </html>

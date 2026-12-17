@@ -8,6 +8,9 @@ export function initCandidates(root, run) {
   const buttons = [];
 
   const select = (candidate) => {
+    main.srcset = candidate.name === "c3"
+      ? "img/showcase/preview.webp 1100w, img/showcase/c3.jpg 1600w" : "";
+    main.sizes = "(max-width: 740px) 88vw, 1180px";
     main.src = `img/showcase/${candidate.image}`;
     main.alt = `Candidate ${candidate.name} for ${run.short}`;
     note.textContent = `${candidate.labels_found} of ${candidate.labels} labels found by OCR`;
@@ -22,7 +25,7 @@ export function initCandidates(root, run) {
     button.dataset.candidate = candidate.name;
     const tag = candidate.chosen ? "picked" : candidate.recommended ? "recommended" : "";
     button.innerHTML =
-      `<img src="img/showcase/${candidate.image}" alt="" loading="lazy">` +
+      `<img src="img/showcase/${candidate.name}-thumb.webp" alt="" loading="lazy">` +
       `<span>${candidate.name}${tag ? ` · <b>${tag}</b>` : ""}</span>`;
     button.addEventListener("click", () => select(candidate));
     list.append(button);

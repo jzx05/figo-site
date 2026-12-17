@@ -834,6 +834,7 @@ test("the search icon is drawn, not a glyph the font lacks", async ({ page }) =>
 
 test("the library sits on a green meadow, and its text stays readable there", async ({ page }) => {
   await page.goto("./");
+  await libraryReady(page);
   const [r, g, b] = rgbOf(await page.locator("#library").evaluate((el) => getComputedStyle(el).backgroundColor));
   expect(g).toBeGreaterThan(r + 12); // green leads
   expect(g).toBeGreaterThan(b + 25);

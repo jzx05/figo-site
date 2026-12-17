@@ -1,21 +1,9 @@
 const repo = document.querySelector('meta[name="figo-repo"]').content;
 for (const link of document.querySelectorAll("a.repo")) link.href = repo;
 
-// Keep native controls if JavaScript is unavailable or playback is blocked.
-const video = document.querySelector("#demo video");
-const play = document.querySelector("#demo .demo-play");
-video.controls = false;
-play.hidden = false;
-play.addEventListener("click", () => {
-  play.hidden = true;
-  video.controls = true;
-  video.focus({ preventScroll: true });
-  video.play().catch(() => { /* Native controls remain available for another attempt. */ });
-});
-
-import { initCandidates } from "./candidates.js";
+import { initCandidates } from "./candidates.js?v=demo2";
 import { initGallery } from "./gallery.js";
-import { initLibrary } from "./library.js";
+import { initLibrary } from "./library.js?v=demo2";
 import { initRebuild } from "./rebuild.js";
 import { initPoster } from "./poster.js";
 import { initEdit } from "./edit.js";
@@ -39,19 +27,43 @@ screen("paper", json("data/run.json").then((run) => {
 }));
 screen("gallery", json("data/gallery.json").then((d) => initGallery(document.querySelector("#gallery"), d)));
 screen("run", json("data/session.json").then((d) =>
-  initSession(document.querySelector("#run"), d, ["c1", "c2", "c3"].map((n) => `img/session/${n}.jpg`)),
+  initSession(document.querySelector("#run"), d, ["c1", "c2", "c3"].map((n) => `img/session/${n}-thumb.webp`)),
 ));
 initPrompt(document.querySelector("#hero .prompt"));
 screen("edit", json("data/edit.json").then((d) => initEdit(document.querySelector("#edit"), d)));
 screen("poster", json("data/poster.json").then((d) => initPoster(document.querySelector("#poster"), d)));
-screen("rebuild", json("data/rebuild/index.json").then((d) => initRebuild(document.querySelector("#rebuild"), d)));
-// The posters are optional: without them the library shows the method figures alone.
-screen("library", Promise.all([
-  json("data/library.json"),
-  json("data/posters.json").catch(() => null),
-]).then(([figures, posters]) =>
-  initLibrary(document.querySelector("#library"), posters ? { figures, posters } : { figures }),
-));
+// Give playback the first chance at the connection. Scrolling to the library
+// or SVG inspector always starts that section, even while the demo plays.
+const video = document.querySelector("#demo video");
+const rebuild = document.querySelector("#rebuild");
+const library = document.querySelector("#library");
+const pending = new Map([
+  [rebuild, () => screen("rebuild", json("data/rebuild/index.json").then((d) => initRebuild(rebuild, d)))],
+  [library, () => screen("library", Promise.all([
+    json("data/library.json"),
+    json("data/posters.json").catch(() => null),
+  ]).then(([figures, posters]) => initLibrary(library, posters ? { figures, posters } : { figures })))],
+]);
+
+function prepare(section) {
+  const load = pending.get(section);
+  if (!load) return;
+  pending.delete(section);
+  approach.unobserve(section);
+  return load();
+}
+const approach = new IntersectionObserver((entries) => {
+  for (const entry of entries) if (entry.isIntersecting) prepare(entry.target);
+}, { rootMargin: "800px" });
+for (const section of pending.keys()) approach.observe(section);
+
+async function prefetch() {
+  if (!video.paused) return;
+  await prepare(library);
+  if (video.paused) prepare(rebuild);
+}
+window.addEventListener("load", () => setTimeout(prefetch, 650));
+video.addEventListener("ended", prefetch);
 
 // ---- the top bar: light over the content, a progress bar, the section in view ----
 const nav = document.querySelector("header.nav");

@@ -96,6 +96,7 @@ export function initLibrary(root, collections) {
       t.setAttribute("aria-selected", String(on));
       t.tabIndex = on ? 0 : -1;
     }
+    if (nearby) loadText();
     buildFacets();
     buildSuggestions();
     update();
@@ -240,10 +241,14 @@ export function initLibrary(root, collections) {
     opener?.focus();
   });
 
-  // The long text (caption, analysis) loads after the grid; merge it into the items it
-  // belongs to, then refresh what depends on it: the search results and an open dialog.
-  for (const [key, collection] of Object.entries(collections)) {
-    if (!collection.text) continue;
+  // Defer the large search data until the reader approaches this collection.
+  const requested = new Set();
+  let nearby = false;
+  function loadText() {
+    const key = name;
+    const collection = collections[key];
+    if (!collection.text || requested.has(key)) return;
+    requested.add(key);
     fetch(collection.text)
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`${collection.text}: HTTP ${r.status}`))))
       .then((text) => {
@@ -251,9 +256,21 @@ export function initLibrary(root, collections) {
         if (key === name && search.value.trim()) update();
         if (openItem && text[openItem.id]) fillText(openItem);
       })
-      .catch((error) => console.warn("library text not loaded:", error.message));
+      .catch((error) => {
+        requested.delete(key);
+        console.warn("library text not loaded:", error.message);
+      });
   }
 
+  const approach = new IntersectionObserver((entries) => {
+    if (entries.some((entry) => entry.isIntersecting)) {
+      nearby = true;
+      approach.disconnect();
+      loadText();
+    }
+  }, { rootMargin: "800px" });
+  approach.observe(root);
+  root.addEventListener("focusin", loadText);
   search.addEventListener("input", update);
   matchMedia("(max-width: 899px)").addEventListener("change", update);
   choose("figures");
