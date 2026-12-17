@@ -190,15 +190,28 @@ button.zoom img { display: block; width: 100%; height: auto; border-radius: 8px;
 #library .card { background: #fbf7e8; }
 
 /* ---- snow: a seasonal exception to the no-timer rule; fixed flakes, under the top bar,
-   never in the way of a click, and gone for reduced motion. ---- */
+   never in the way of a click, and gone for reduced motion. The flakes are cream-white
+   with a faint sky-blue rim, so they show on the cream pages as well as on the sky. ---- */
 #snow { position: fixed; inset: 0; z-index: 15; pointer-events: none; overflow: hidden; }
-#snow i { position: absolute; top: -12px; width: var(--s); height: var(--s); border-radius: 50%; opacity: var(--o);
-  background: radial-gradient(circle at 35% 35%, #fffdf4, #f3f7ff 60%, rgba(243, 247, 255, 0) 72%);
-  animation: fall var(--d) linear var(--w) infinite; }
+#snow i { position: absolute; top: -24px; width: var(--s); height: var(--s); border-radius: 50%; opacity: var(--o);
+  background: radial-gradient(circle at 35% 35%, #fffdf4, #f3f7ff 55%, #dce9f5 75%, rgba(220, 233, 245, 0) 78%);
+  box-shadow: 0 0 2px rgba(74, 118, 160, .45), 0 0 6px rgba(255, 253, 244, .6);
+  animation: fall var(--d) linear var(--w) infinite; will-change: transform; }
+#snow i.big { width: auto; height: auto; background: none; box-shadow: none; border-radius: 0;
+  font: 400 var(--s)/1 var(--text); color: #f7fbff;
+  text-shadow: 0 0 1px #4a76a0, 0 0 3px rgba(74, 118, 160, .6), 0 0 8px rgba(255, 253, 244, .8);
+  animation-name: fall-spin; }
 @keyframes fall {
-  0% { transform: translate3d(0, -2vh, 0); }
-  50% { transform: translate3d(calc(var(--x) * .6), 50vh, 0); }
-  100% { transform: translate3d(var(--x), 104vh, 0); }
+  0% { transform: translate3d(0, -4vh, 0); }
+  25% { transform: translate3d(calc(var(--x) * .45), 24vh, 0); }
+  50% { transform: translate3d(calc(var(--x) * -.2), 50vh, 0); }
+  75% { transform: translate3d(calc(var(--x) * .7), 76vh, 0); }
+  100% { transform: translate3d(var(--x), 106vh, 0); }
+}
+@keyframes fall-spin {
+  0% { transform: translate3d(0, -4vh, 0) rotate(0deg); }
+  50% { transform: translate3d(calc(var(--x) * -.3), 50vh, 0) rotate(calc(var(--r) * .5)); }
+  100% { transform: translate3d(var(--x), 106vh, 0) rotate(var(--r)); }
 }
 @media (prefers-reduced-motion: reduce) { #snow { display: none; } }
 
