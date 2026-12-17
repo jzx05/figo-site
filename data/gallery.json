@@ -1,0 +1,541 @@
+{
+ "study": "nb3-test1-100",
+ "bench": "PaperBanana-Bench, test split",
+ "model": [
+  "gemini-nano-banana-3"
+ ],
+ "items": [
+  {
+   "id": "test_1",
+   "title": "1000+ FPS 4D Gaussian Splatting for Dynamic Scene Rendering",
+   "topic": "Vision",
+   "aspect": "21:9",
+   "candidate": "c3",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-1.jpg",
+   "thumb": "img/gallery/test-1-thumb.jpg",
+   "size": [
+    1600,
+    686
+   ],
+   "thumb_size": [
+    720,
+    309
+   ]
+  },
+  {
+   "id": "test_6",
+   "title": "A Practical Guide for Incorporating Symmetry in Diffusion Policy",
+   "topic": "Generative",
+   "aspect": "3:2",
+   "candidate": "c3",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-6.jpg",
+   "thumb": "img/gallery/test-6-thumb.jpg",
+   "size": [
+    1600,
+    1067
+   ],
+   "thumb_size": [
+    720,
+    480
+   ]
+  },
+  {
+   "id": "test_10",
+   "title": "A-Thought Efficient Reasoning via Bidirectional Compression for Low-Resource Settings",
+   "topic": "Agents",
+   "aspect": "3:2",
+   "candidate": "c2",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-10.jpg",
+   "thumb": "img/gallery/test-10-thumb.jpg",
+   "size": [
+    1600,
+    1067
+   ],
+   "thumb_size": [
+    720,
+    480
+   ]
+  },
+  {
+   "id": "test_11",
+   "title": "AANet Virtual Screening under Structural Uncertainty via Alignment and Aggregation",
+   "topic": "Science",
+   "aspect": "3:2",
+   "candidate": "c3",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-11.jpg",
+   "thumb": "img/gallery/test-11-thumb.jpg",
+   "size": [
+    1600,
+    1067
+   ],
+   "thumb_size": [
+    720,
+    480
+   ]
+  },
+  {
+   "id": "test_13",
+   "title": "AION-1 Omnimodal Foundation Model for Astronomical Sciences",
+   "topic": "Science",
+   "aspect": "21:9",
+   "candidate": "c3",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-13.jpg",
+   "thumb": "img/gallery/test-13-thumb.jpg",
+   "size": [
+    1600,
+    686
+   ],
+   "thumb_size": [
+    720,
+    309
+   ]
+  },
+  {
+   "id": "test_14",
+   "title": "Accurately Predicting Protein Mutational Effects via a Hierarchical Many-Body Attention Network",
+   "topic": "Science",
+   "aspect": "3:2",
+   "candidate": "c2",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-14.jpg",
+   "thumb": "img/gallery/test-14-thumb.jpg",
+   "size": [
+    1600,
+    1067
+   ],
+   "thumb_size": [
+    720,
+    480
+   ]
+  },
+  {
+   "id": "test_17",
+   "title": "Alias-Free ViT Fractional Shift Invariance via Linear Attention",
+   "topic": "Vision",
+   "aspect": "21:9",
+   "candidate": "c1",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-17.jpg",
+   "thumb": "img/gallery/test-17-thumb.jpg",
+   "size": [
+    1600,
+    686
+   ],
+   "thumb_size": [
+    720,
+    309
+   ]
+  },
+  {
+   "id": "test_18",
+   "title": "AlignedGen Aligning Style Across Generated Images",
+   "topic": "Generative",
+   "aspect": "21:9",
+   "candidate": "c1",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-18.jpg",
+   "thumb": "img/gallery/test-18-thumb.jpg",
+   "size": [
+    1600,
+    686
+   ],
+   "thumb_size": [
+    720,
+    309
+   ]
+  },
+  {
+   "id": "test_21",
+   "title": "AutoSciDACT Automated Scientific Discovery through Contrastive Embedding and Hypothesis Testing",
+   "topic": "Science",
+   "aspect": "16:9",
+   "candidate": "c1",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-21.jpg",
+   "thumb": "img/gallery/test-21-thumb.jpg",
+   "size": [
+    1600,
+    900
+   ],
+   "thumb_size": [
+    720,
+    405
+   ]
+  },
+  {
+   "id": "test_25",
+   "title": "BeyondMix Leveraging Structural Priors and Long-Range Dependencies for Domain-Invariant LiDAR Segmentation",
+   "topic": "Vision",
+   "aspect": "16:9",
+   "candidate": "c1",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-25.jpg",
+   "thumb": "img/gallery/test-25-thumb.jpg",
+   "size": [
+    1600,
+    900
+   ],
+   "thumb_size": [
+    720,
+    405
+   ]
+  },
+  {
+   "id": "test_26",
+   "title": "BioReason Incentivizing Multimodal Biological Reasoning within a DNA-LLM Model",
+   "topic": "Science",
+   "aspect": "16:9",
+   "candidate": "c3",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-26.jpg",
+   "thumb": "img/gallery/test-26-thumb.jpg",
+   "size": [
+    1600,
+    900
+   ],
+   "thumb_size": [
+    720,
+    405
+   ]
+  },
+  {
+   "id": "test_28",
+   "title": "Brain Harmony A Multimodal Foundation Model Unifying Morphology and Function into 1D Tokens",
+   "topic": "Science",
+   "aspect": "16:9",
+   "candidate": "c2",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-28.jpg",
+   "thumb": "img/gallery/test-28-thumb.jpg",
+   "size": [
+    1600,
+    900
+   ],
+   "thumb_size": [
+    720,
+    405
+   ]
+  },
+  {
+   "id": "test_30",
+   "title": "Bringing SAM to new heights leveraging elevation data for tree crown segmentation from drone imagery",
+   "topic": "Vision",
+   "aspect": "21:9",
+   "candidate": "c2",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-30.jpg",
+   "thumb": "img/gallery/test-30-thumb.jpg",
+   "size": [
+    1600,
+    686
+   ],
+   "thumb_size": [
+    720,
+    309
+   ]
+  },
+  {
+   "id": "test_31",
+   "title": "BundleFlow Deep Menus for Combinatorial Auctions by Diffusion-Based Optimization",
+   "topic": "Generative",
+   "aspect": "21:9",
+   "candidate": "c3",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-31.jpg",
+   "thumb": "img/gallery/test-31-thumb.jpg",
+   "size": [
+    1600,
+    686
+   ],
+   "thumb_size": [
+    720,
+    309
+   ]
+  },
+  {
+   "id": "test_33",
+   "title": "CALM-PDE Continuous and Adaptive Convolutions for Latent Space Modeling of Time-dependent PDEs",
+   "topic": "Science",
+   "aspect": "21:9",
+   "candidate": "c3",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-33.jpg",
+   "thumb": "img/gallery/test-33-thumb.jpg",
+   "size": [
+    1600,
+    686
+   ],
+   "thumb_size": [
+    720,
+    309
+   ]
+  },
+  {
+   "id": "test_36",
+   "title": "CReFT-CAD Boosting Orthographic Projection Reasoning for CAD via Reinforcement Fine-Tuning",
+   "topic": "Generative",
+   "aspect": "21:9",
+   "candidate": "c1",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-36.jpg",
+   "thumb": "img/gallery/test-36-thumb.jpg",
+   "size": [
+    1600,
+    686
+   ],
+   "thumb_size": [
+    720,
+    309
+   ]
+  },
+  {
+   "id": "test_37",
+   "title": "CSPCL Category Semantic Prior Contrastive Learning for Deformable DETR-Based Prohibited Item Detectors",
+   "topic": "Vision",
+   "aspect": "21:9",
+   "candidate": "noref-1",
+   "reference": false,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-37.jpg",
+   "thumb": "img/gallery/test-37-thumb.jpg",
+   "size": [
+    1600,
+    686
+   ],
+   "thumb_size": [
+    720,
+    309
+   ]
+  },
+  {
+   "id": "test_39",
+   "title": "Can LLMs Reason Over Non-Text Modalities in a Training-Free Manner A Case Study with In-Context Representation Learning",
+   "topic": "Agents",
+   "aspect": "21:9",
+   "candidate": "c3",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-39.jpg",
+   "thumb": "img/gallery/test-39-thumb.jpg",
+   "size": [
+    1600,
+    686
+   ],
+   "thumb_size": [
+    720,
+    309
+   ]
+  },
+  {
+   "id": "test_46",
+   "title": "CroPe Cross-Modal Semantic Compensation Adaptation for All Adverse Scene Understanding",
+   "topic": "Vision",
+   "aspect": "16:9",
+   "candidate": "c3",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-46.jpg",
+   "thumb": "img/gallery/test-46-thumb.jpg",
+   "size": [
+    1600,
+    900
+   ],
+   "thumb_size": [
+    720,
+    405
+   ]
+  },
+  {
+   "id": "test_47",
+   "title": "CrossAD Time Series Anomaly Detection with Cross-scale Associations and Cross-window Modeling",
+   "topic": "Science",
+   "aspect": "16:9",
+   "candidate": "c2",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-47.jpg",
+   "thumb": "img/gallery/test-47-thumb.jpg",
+   "size": [
+    1600,
+    900
+   ],
+   "thumb_size": [
+    720,
+    405
+   ]
+  },
+  {
+   "id": "test_48",
+   "title": "DAWP A framework for global observation forecasting via Data Assimilation and Weather Prediction in satellite observation space",
+   "topic": "Science",
+   "aspect": "21:9",
+   "candidate": "c3",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-48.jpg",
+   "thumb": "img/gallery/test-48-thumb.jpg",
+   "size": [
+    1600,
+    686
+   ],
+   "thumb_size": [
+    720,
+    309
+   ]
+  },
+  {
+   "id": "test_50",
+   "title": "DUET Dual-Perspective Pseudo Labeling and  Uncertainty-aware Exploration & Exploitation  Training for Source-Free Domain Adaptation",
+   "topic": "Generative",
+   "aspect": "21:9",
+   "candidate": "c1",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-50.jpg",
+   "thumb": "img/gallery/test-50-thumb.jpg",
+   "size": [
+    1600,
+    686
+   ],
+   "thumb_size": [
+    720,
+    309
+   ]
+  },
+  {
+   "id": "test_62",
+   "title": "Distil-E2D Distilling Image-to-Depth Priors for Event-Based Monocular Depth Estimation",
+   "topic": "Vision",
+   "aspect": "21:9",
+   "candidate": "c3",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-62.jpg",
+   "thumb": "img/gallery/test-62-thumb.jpg",
+   "size": [
+    1600,
+    686
+   ],
+   "thumb_size": [
+    720,
+    309
+   ]
+  },
+  {
+   "id": "test_65",
+   "title": "Don’t Forget the Enjoin FocalLoRA for Instruction Hierarchical Alignment in Large Language Models",
+   "topic": "Agents",
+   "aspect": "21:9",
+   "candidate": "c3",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-65.jpg",
+   "thumb": "img/gallery/test-65-thumb.jpg",
+   "size": [
+    1600,
+    686
+   ],
+   "thumb_size": [
+    720,
+    309
+   ]
+  },
+  {
+   "id": "test_70",
+   "title": "Dynam3D Dynamic Layered 3D Tokens Empower VLM for Vision-and-Language Navigation",
+   "topic": "Agents",
+   "aspect": "3:2",
+   "candidate": "c3",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-70.jpg",
+   "thumb": "img/gallery/test-70-thumb.jpg",
+   "size": [
+    1600,
+    1067
+   ],
+   "thumb_size": [
+    720,
+    480
+   ]
+  },
+  {
+   "id": "test_71",
+   "title": "Dynamic Masking and Auxiliary Hash Learning for Enhanced Cross-Modal Retrieval",
+   "topic": "Vision",
+   "aspect": "16:9",
+   "candidate": "c3",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-71.jpg",
+   "thumb": "img/gallery/test-71-thumb.jpg",
+   "size": [
+    1600,
+    900
+   ],
+   "thumb_size": [
+    720,
+    405
+   ]
+  },
+  {
+   "id": "test_78",
+   "title": "Enhancing Infrared Vision Progressive Prompt Fusion Network and Benchmark",
+   "topic": "Vision",
+   "aspect": "16:9",
+   "candidate": "c3",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-78.jpg",
+   "thumb": "img/gallery/test-78-thumb.jpg",
+   "size": [
+    1600,
+    900
+   ],
+   "thumb_size": [
+    720,
+    405
+   ]
+  },
+  {
+   "id": "test_80",
+   "title": "Event-based HDR Structured Light",
+   "topic": "Vision",
+   "aspect": "21:9",
+   "candidate": "c3",
+   "reference": true,
+   "model": "gemini-nano-banana-3",
+   "image": "img/gallery/test-80.jpg",
+   "thumb": "img/gallery/test-80-thumb.jpg",
+   "size": [
+    1600,
+    686
+   ],
+   "thumb_size": [
+    720,
+    309
+   ]
+  }
+ ]
+}

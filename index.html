@@ -37,6 +37,7 @@
     <nav aria-label="Sections">
       <a href="#run">Run</a>
       <a href="#paper">Paper</a>
+      <a href="#gallery">Gallery</a>
       <a href="#edit">Edit</a>
       <a href="#rebuild">SVG</a>
       <a href="#poster">Poster</a>
@@ -80,6 +81,26 @@
       <div class="candidates"></div>
       <p class="ocr"></p>
       <p class="model"></p>
+    </section>
+
+    <section class="screen" id="gallery">
+      <header class="head"><p class="eyebrow">Gallery</p><h2>Many papers, one blueprint each.</h2></header>
+      <p class="gallery-lede"><span></span></p>
+      <div class="gallery-filters" role="group" aria-label="Topics"></div>
+      <div class="gallery-grid"></div>
+      <p class="gallery-more"><button type="button" class="btn ghost more" hidden>Show all</button></p>
+      <p class="rights">Each blueprint is drawn from its paper's text; the papers belong to their authors.</p>
+      <dialog class="gallery-viewer" aria-label="Blueprint">
+        <button type="button" class="d-close" aria-label="Close">×</button>
+        <div class="d-body">
+          <div class="plate"><img alt=""></div>
+          <div class="d-text">
+            <h3></h3>
+            <p class="d-meta"></p>
+            <p class="g-nav"><button type="button" class="prev" aria-label="Previous blueprint">← Previous</button><span class="g-pos"></span><button type="button" class="next" aria-label="Next blueprint">Next →</button></p>
+          </div>
+        </div>
+      </dialog>
     </section>
 
     <section class="screen" id="edit">

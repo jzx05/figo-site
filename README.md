@@ -1,6 +1,6 @@
 # Figo site
 
-The showcase page for Figo: one page, eight
+The showcase page for Figo: one page, nine
 screens, a searchable library of 648 method figures. Static files only, no build step.
 
 ## View it
@@ -25,6 +25,14 @@ Every picture and number comes from a real Figo run, and a screen with no real r
 shows a hatched "to come" frame. The paper-to-figure screens use one run on
 *Adaptable Safe Policy Learning from Multi-task Data with Constraint Prioritized
 Decision Transformer* (NeurIPS 2025): `data/run.json` and `img/showcase/`.
+
+## The gallery
+
+`data/gallery.json` and `img/gallery/` are blueprints from one batch of Figo runs on
+PaperBanana-Bench test papers: each paper's method section and caption went in, the
+image model drew four candidates (three after a library reference, one without), and
+one per paper was picked by hand. An experiment script outside the Figo repository
+writes them from that pick.
 
 ## The library
 

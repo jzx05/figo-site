@@ -3,6 +3,7 @@ document.querySelector("#access a.watch").href = repo;
 document.querySelector("footer a.repo").href = repo;
 
 import { initCandidates } from "./candidates.js";
+import { initGallery } from "./gallery.js";
 import { initLibrary } from "./library.js";
 import { initRebuild } from "./rebuild.js";
 import { initPoster } from "./poster.js";
@@ -25,6 +26,7 @@ screen("paper", json("data/run.json").then((run) => {
   credit.title = run.title;
   initCandidates(document.querySelector("#paper"), run);
 }));
+screen("gallery", json("data/gallery.json").then((d) => initGallery(document.querySelector("#gallery"), d)));
 screen("run", json("data/session.json").then((d) =>
   initSession(document.querySelector("#run"), d, ["c1", "c2", "c3"].map((n) => `img/session/${n}.jpg`)),
 ));

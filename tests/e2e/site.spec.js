@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-const IDS = ["hero", "run", "paper", "edit", "rebuild", "poster", "how", "library", "access"];
+const IDS = ["hero", "run", "paper", "gallery", "edit", "rebuild", "poster", "how", "library", "access"];
 
 test("every screen exists in order", async ({ page }) => {
   await page.goto("./");
@@ -49,6 +49,45 @@ test("the recommended and the picked candidate are tagged", async ({ page }) => 
   await page.goto("./");
   await expect(page.locator("#paper button[data-candidate=c2]")).toContainText("recommended");
   await expect(page.locator("#paper button[data-candidate=c3]")).toContainText("picked");
+});
+
+// ---- gallery ----
+const galleryCards = (page) => page.locator("#gallery .g-card");
+
+test("the gallery opens with nine blueprints and shows all 28 on request", async ({ page }) => {
+  await page.goto("./");
+  await expect(galleryCards(page)).toHaveCount(28);
+  await expect(page.locator("#gallery h2")).toHaveText("28 papers, one blueprint each.");
+  await expect(page.locator("#gallery .g-card:visible")).toHaveCount(9);
+  await expect(galleryCards(page).first()).toContainText("1000+ FPS 4D Gaussian Splatting");
+  await page.locator("#gallery button.more").click();
+  await expect(page.locator("#gallery .g-card:visible")).toHaveCount(28);
+  await expect(page.locator("#gallery button.more")).toBeHidden();
+});
+
+test("a topic filter narrows the gallery", async ({ page }) => {
+  await page.goto("./");
+  await page.locator('#gallery .gallery-filters button[data-topic="Agents"]').click();
+  await expect(page.locator("#gallery .g-card:visible")).toHaveCount(4);
+  await expect(page.locator("#gallery button.more")).toBeHidden();
+  await page.locator('#gallery .gallery-filters button[data-topic="All"]').click();
+  await expect(page.locator("#gallery .g-card:visible")).toHaveCount(9);
+  await expect(page.locator("#gallery button.more")).toHaveText("Show all 28");
+});
+
+test("a gallery card opens the viewer, which steps through the shown cards and closes", async ({ page }) => {
+  await page.goto("./");
+  await galleryCards(page).first().click();
+  const viewer = page.locator("#gallery dialog");
+  await expect(viewer).toBeVisible();
+  await expect(viewer.locator("img")).toHaveAttribute("src", /gallery\/test-1\.jpg$/);
+  await expect(viewer.locator(".g-pos")).toHaveText("1 / 9");
+  await viewer.locator("button.next").click();
+  await expect(viewer.locator(".g-pos")).toHaveText("2 / 9");
+  await page.keyboard.press("ArrowLeft");
+  await expect(viewer.locator(".g-pos")).toHaveText("1 / 9");
+  await page.keyboard.press("Escape");
+  await expect(viewer).toBeHidden();
 });
 
 // ---- library ----
@@ -324,7 +363,7 @@ test("the top nav links to the sections and marks the one in view", async ({ pag
   test.skip(info.project.name === "phone", "the nav collapses on a phone");
   await page.goto("./");
   const links = await page.locator("header.nav nav a").evaluateAll((els) => els.map((e) => e.getAttribute("href")));
-  expect(links).toEqual(["#run", "#paper", "#edit", "#rebuild", "#poster", "#library"]);
+  expect(links).toEqual(["#run", "#paper", "#gallery", "#edit", "#rebuild", "#poster", "#library"]);
   await page.locator("#library").scrollIntoViewIfNeeded();
   await expect(page.locator('header.nav nav a[href="#library"]')).toHaveAttribute("aria-current", "true");
 });

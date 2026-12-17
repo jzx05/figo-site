@@ -19,6 +19,11 @@ The Apache License does not cover the pictures:
   - img/showcase/ shows candidates an image model drew for the figure of the
     NeurIPS 2025 paper "Adaptable Safe Policy Learning from Multi-task Data with
     Constraint Prioritized Decision Transformer" (Xue et al.). The paper is theirs.
+  - img/gallery/ holds blueprints an image model (gemini-nano-banana-3) drew in
+    Figo runs on papers of PaperBanana-Bench's test split (dwzhu/PaperBananaBench),
+    each from the paper's method section and figure caption; data/gallery.json
+    names each paper. The pictures show no figure of those papers; the papers
+    and their content belong to their authors.
   - img/rebuild/<example>/ holds a figure from another paper (original.jpg),
     Figo's SVG reconstruction of it (figure.svg), and the pictures the
     reconstruction crops from that figure (assets/). The examples are figures
