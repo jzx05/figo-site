@@ -1,6 +1,17 @@
 const repo = document.querySelector('meta[name="figo-repo"]').content;
-document.querySelector("#access a.watch").href = repo;
-document.querySelector("footer a.repo").href = repo;
+for (const link of document.querySelectorAll("a.repo")) link.href = repo;
+
+// Keep native controls if JavaScript is unavailable or playback is blocked.
+const video = document.querySelector("#demo video");
+const play = document.querySelector("#demo .demo-play");
+video.controls = false;
+play.hidden = false;
+play.addEventListener("click", () => {
+  play.hidden = true;
+  video.controls = true;
+  video.focus({ preventScroll: true });
+  video.play().catch(() => { /* Native controls remain available for another attempt. */ });
+});
 
 import { initCandidates } from "./candidates.js";
 import { initGallery } from "./gallery.js";

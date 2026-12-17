@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Figo: your paper's figure, drawn and editable</title>
   <meta name="description" content="Figo turns a paper into a method figure you can edit: an image model draws the blueprint, a coding agent rebuilds it as SVG, and a hard gate checks it.">
-  <meta name="figo-repo" content="https://github.com/jzx05/figo-site">
+  <meta name="figo-repo" content="https://github.com/jzx05/PaperHarness">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
@@ -43,7 +43,7 @@
       <a href="#poster">Poster</a>
       <a href="#library">Library</a>
     </nav>
-    <a class="nav-cta" href="#access">Watch</a>
+    <a class="nav-cta repo" href="#access" aria-label="PaperHarness on GitHub">GitHub ↗</a>
   </header>
 
   <main>
@@ -58,6 +58,17 @@
           <div class="chips"><button type="button" data-ask="2509.17186">an arXiv ID</button><button type="button" data-ask="paper.pdf">a PDF</button><button type="button" data-ask="idea.md">an idea</button></div>
         </form>
         <p class="actions"><a class="btn ghost" href="#library">Browse the library</a></p>
+      </div>
+      <div class="demo" id="demo">
+        <video controls playsinline preload="none" width="1920" height="1080"
+               poster="media/figo-cover.webp" aria-label="Figo demo, 48 seconds, narrated in English">
+          <source src="media/figo-demo.mp4" type="video/mp4">
+          <track kind="captions" srclang="en" label="English" src="media/figo-en.vtt">
+          <a href="media/figo-demo.mp4">Watch the Figo demo</a>
+        </video>
+        <button type="button" class="demo-play" hidden>
+          <span><svg width="15" height="16" viewBox="0 0 15 16" aria-hidden="true"><path fill="currentColor" d="M2 1a1 1 0 0 1 1.5-.86l10.7 7a1 1 0 0 1 0 1.72l-10.7 7A1 1 0 0 1 2 15Z"/></svg>Play demo <small>0:48</small></span>
+        </button>
       </div>
       <div class="hero-shot">
         <img src="img/showcase/c3.jpg" width="1600" height="679" alt="A method figure for CoPDT: a constraint prioritized prompt encoder above, return-to-go generation and a Decision Transformer policy below">
@@ -209,14 +220,14 @@
     </section>
 
     <section class="screen" id="access">
-      <h2>Not open yet.</h2>
-      <p><a class="btn primary watch" href="">Watch on GitHub</a></p>
+      <h2>Open-source release coming soon.</h2>
+      <p><a class="btn primary watch repo" href="">Watch PaperHarness on GitHub</a></p>
     </section>
   </main>
 
   <footer class="foot">
     <span>Figo — method figures, drawn and editable.</span>
-    <nav aria-label="Links"><a class="repo" href="">Code on GitHub</a><a href="#library">Library</a><a href="#run">Watch it run</a></nav>
+    <nav aria-label="Links"><a class="repo" href="">PaperHarness on GitHub</a><a href="#library">Library</a><a href="#demo">Video demo</a><a href="#run">Watch it run</a></nav>
     <span class="rights">Figures and posters belong to their authors; each names its source.</span>
   </footer>
   <script type="module" src="js/main.js"></script>
