@@ -24,7 +24,7 @@ const compareCards = (page) => page.locator("#compare .c-card");
 test("the human vs AI screen opens with four pairs and shows all 23 on request", async ({ page }) => {
   await page.goto("./");
   await expect(compareCards(page)).toHaveCount(23);
-  await expect(page.locator("#compare h2")).toHaveText("23 papers, human and AI side by side.");
+  await expect(page.locator("#compare h2")).toHaveText("Human and AI side by side.");
   await expect(page.locator("#compare .c-card:visible")).toHaveCount(4);
   await expect(compareCards(page).first()).toContainText("Pref-CTRL");
   await page.locator("#compare button.more").click();

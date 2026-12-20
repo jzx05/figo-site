@@ -10,7 +10,7 @@ export function initCompare(root, data) {
   const humanImg = viewer.querySelector("img.human");
   const aiImg = viewer.querySelector("img.ai");
 
-  root.querySelector("h2").textContent = `${items.length} papers, human and AI side by side.`;
+  root.querySelector("h2").textContent = "Human and AI side by side.";
   root.querySelector(".compare-lede span").textContent =
     `Each pair sets a paper's published method figure (Human) beside the blueprint Figo drew ` +
     `from its method section and figure caption (AI, ${data.model.join(", ")}). ` +
