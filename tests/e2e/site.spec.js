@@ -99,7 +99,7 @@ const galleryCards = (page) => page.locator("#gallery .g-card");
 test("the gallery credits AI generation and shows all 28 figures on request", async ({ page }) => {
   await page.goto("./");
   await expect(galleryCards(page)).toHaveCount(28);
-  await expect(page.locator("#gallery h2")).toHaveText("28 AI-generated figures");
+  await expect(page.locator("#gallery h2")).toHaveText("AI-generated figures");
   await expect(page.locator("#gallery .gallery-lede")).toContainText("None of these images were taken from the papers.");
   await expect(page.locator("#gallery .g-meta").filter({ hasText: "AI-generated with Figo" })).toHaveCount(28);
   await expect(page.locator("#gallery .g-card:visible")).toHaveCount(9);

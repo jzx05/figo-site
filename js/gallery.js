@@ -12,7 +12,7 @@ export function initGallery(root, data) {
   const filters = root.querySelector(".gallery-filters");
   const viewer = root.querySelector("dialog");
   const big = viewer.querySelector("img");
-  root.querySelector("h2").textContent = `${items.length} AI-generated figures`;
+  root.querySelector("h2").textContent = "AI-generated figures";
 
   // ---- the cards ----
   const cards = items.map((item, index) => {
