@@ -6,7 +6,7 @@
   const quality = demo.querySelector("select");
   const direct = demo.querySelector(".demo-tools a");
   const status = demo.querySelector("[role=status]");
-  const sources = { 360: "media/figo-360p.mp4?v=demo4", 540: video.getAttribute("src"), 1080: "media/figo-demo.mp4?v=demo4" };
+  const sources = { 360: "media/figo-360p.mp4?v=english68", 540: video.getAttribute("src"), 1080: "media/figo-demo.mp4?v=english68" };
   const connection = navigator.connection;
   let automatic = true;
   let timer;

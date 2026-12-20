@@ -1,57 +1,91 @@
 WEBVTT
 
 1
-00:00:00.190 --> 00:00:04.040
-Meet Figo. Turn a research paper
-into a figure you can edit.
+00:00:00.393 --> 00:00:03.663
+Meet Figo, a tool for creating
+research figures.
 
 2
-00:00:04.120 --> 00:00:05.970
-Start with a PDF.
+00:00:04.033 --> 00:00:06.566
+One paper, two ways to illustrate it.
 
 3
-00:00:06.050 --> 00:00:09.277
-Figo draws three designs.
-Pick your favorite.
+00:00:06.913 --> 00:00:08.927
+The original is on the left.
 
 4
-00:00:10.020 --> 00:00:14.335
-A coding agent rebuilds your design
-as an editable SVG.
+00:00:08.993 --> 00:00:11.977
+Figo drew the one on the right
+from the paper's text.
 
 5
-00:00:14.490 --> 00:00:16.971
-Now you can change a single label.
+00:00:12.043 --> 00:00:15.987
+Draw figures, make edits, and design
+posters in one workspace.
 
 6
-00:00:17.950 --> 00:00:19.720
-Or just ask Figo.
+00:00:16.053 --> 00:00:19.467
+In pi, switch between the coding models
+you've configured.
 
 7
-00:00:19.800 --> 00:00:23.155
-“Make both RMS boxes light green.”
+00:00:19.540 --> 00:00:23.738
+GPT, Claude, Gemini, DeepSeek.
 
 8
-00:00:24.050 --> 00:00:26.275
-Need a poster for a conference?
+00:00:24.093 --> 00:00:27.226
+Here are three layouts Figo drew
+for the same paper.
 
 9
-00:00:26.430 --> 00:00:29.780
-Figo lays out your methods,
-results, and conclusions.
+00:00:28.103 --> 00:00:32.027
+You can edit all 233 parts of this SVG.
 
 10
-00:00:29.860 --> 00:00:32.060
-Then export it as a PDF.
+00:00:32.093 --> 00:00:34.758
+Change a label or an arrow on its own.
 
 11
-00:00:32.140 --> 00:00:35.600
-Figo generated all 28 figures with AI.
+00:00:35.103 --> 00:00:38.900
+Only these two boxes changed
+from pink to light green.
 
 12
-00:00:35.680 --> 00:00:38.890
-Browse 648 research figures,
+00:00:40.133 --> 00:00:43.448
+Bring your methods and results
+together on one poster.
 
 13
-00:00:38.970 --> 00:00:41.408
-and 600 conference posters.
+00:00:43.763 --> 00:00:45.857
+Check the layout and export it.
+
+14
+00:00:46.053 --> 00:00:48.730
+Each paper gets its own project folder.
+
+15
+00:00:49.093 --> 00:00:51.963
+The paper and extracted content
+stay separate.
+
+16
+00:00:52.063 --> 00:00:54.601
+Every figure has its own folder, too.
+
+17
+00:00:54.913 --> 00:00:57.832
+It holds the drafts, source files,
+and report.
+
+18
+00:00:58.003 --> 00:01:00.689
+I made all 28 figures with Figo.
+
+19
+00:01:00.993 --> 00:01:03.695
+Add your own figures to the
+reference library.
+
+20
+00:01:04.293 --> 00:01:07.178
+Explore more examples on the Figo website.

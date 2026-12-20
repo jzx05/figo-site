@@ -1,6 +1,6 @@
 # Figo site
 
-[Figo website](https://jzx05.github.io/figo-site/) · [Watch the 48-second demo](https://jzx05.github.io/figo-site/#demo) · [PaperHarness on GitHub](https://github.com/jzx05/PaperHarness)
+[Figo website](https://jzx05.github.io/figo-site/) · [Watch the 68-second demo](https://jzx05.github.io/figo-site/#demo) · [PaperHarness on GitHub](https://github.com/jzx05/PaperHarness)
 
 The Figo showcase includes a narrated demo and a searchable library of method figures and conference posters. The site uses static files with no build step.
 
