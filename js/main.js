@@ -3,6 +3,7 @@ for (const link of document.querySelectorAll("a.repo")) link.href = repo;
 
 import { initCandidates } from "./candidates.js?v=demo2";
 import { initGallery } from "./gallery.js?v=gallery3";
+import { initCompare } from "./compare.js";
 import { initLibrary } from "./library.js?v=demo2";
 import { initRebuild } from "./rebuild.js";
 import { initPoster } from "./poster.js";
@@ -26,6 +27,7 @@ screen("paper", json("data/run.json").then((run) => {
   initCandidates(document.querySelector("#paper"), run);
 }));
 screen("gallery", json("data/gallery.json").then((d) => initGallery(document.querySelector("#gallery"), d)));
+screen("compare", json("data/compare.json").then((d) => initCompare(document.querySelector("#compare"), d)));
 screen("run", json("data/session.json").then((d) =>
   initSession(document.querySelector("#run"), d, ["c1", "c2", "c3"].map((n) => `img/session/${n}-thumb.webp`)),
 ));

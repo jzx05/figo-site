@@ -312,3 +312,37 @@ button.zoom img { display: block; width: 100%; height: auto; border-radius: 8px;
 .gallery-more .more { cursor: pointer; color: var(--ink); background: var(--card); border: 1px solid var(--card-line); }
 .gallery-more .more:hover { border-color: var(--blue); }
 .gallery-more .more[hidden] { display: none; }
+
+/* ---- human vs AI: the published figure and Figo's blueprint, left and right ---- */
+.compare-lede { font: 15px/1.6 var(--text); color: var(--muted); margin-top: -10px; margin-bottom: 22px; }
+.compare-lede span { display: block; max-width: 58em; }
+.compare-grid { display: grid; gap: 20px; }
+.c-card { background: var(--card); border: 1px solid var(--card-line); border-radius: 16px; padding: 14px; box-shadow: var(--shadow); }
+.c-card[hidden] { display: none; }
+.c-head { display: flex; flex-direction: column; gap: 4px; margin: 0 4px 12px; }
+.c-head h3 { font: 700 17px/1.3 var(--text); letter-spacing: -.01em; margin: 0; }
+.c-caption { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font: 13px/1.5 var(--text); color: var(--muted); margin: 0; }
+.c-open { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; width: 100%; padding: 0; border: 0; background: none; font: inherit; color: inherit; cursor: zoom-in; text-align: left; }
+.c-side { position: relative; margin: 0; display: flex; flex-direction: column; gap: 6px; padding: 8px; background: #fffdf6; border: 1px solid var(--card-line); border-radius: 12px; transition: border-color .15s; }
+.c-open:hover .c-side, .c-open:focus-visible .c-side { border-color: var(--blue); }
+.c-side img { display: block; width: 100%; height: 250px; object-fit: contain; border-radius: 8px; background: #fff; }
+.c-tag { position: absolute; top: 14px; left: 14px; z-index: 1; font: 700 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border-radius: 99px; color: #fbf6e6; background: var(--dusk); box-shadow: 0 2px 8px rgba(46, 59, 51, .18); }
+.c-ai .c-tag { background: var(--blue); }
+.c-side figcaption { font: 500 11px var(--mono); color: var(--muted); padding: 0 2px 2px; }
+.c-ai figcaption { color: var(--blue); }
+.compare-more { text-align: center; margin: 6px 0 10px; }
+.compare-more .more { cursor: pointer; color: var(--ink); background: var(--card); border: 1px solid var(--card-line); }
+.compare-more .more:hover { border-color: var(--blue); }
+.compare-more .more[hidden] { display: none; }
+#compare .rights { font-size: 12px; color: var(--muted); margin-top: 8px; margin-bottom: 0; }
+.compare-viewer .d-body { grid-template-columns: 1fr; }
+.compare-full { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.compare-viewer .c-side img { height: min(46vh, 440px); }
+@media (max-width: 899px) {
+  .c-card { padding: 10px; }
+  .c-open { gap: 8px; }
+  .c-side { padding: 6px; }
+  .c-side img { height: 170px; }
+  .compare-full { gap: 8px; }
+  .compare-viewer .c-side img { height: 170px; }
+}

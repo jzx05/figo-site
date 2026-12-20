@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-const IDS = ["hero", "run", "paper", "gallery", "edit", "rebuild", "poster", "how", "library", "access"];
+const IDS = ["hero", "run", "paper", "gallery", "compare", "edit", "rebuild", "poster", "how", "library", "access"];
 
 test("every screen exists in order", async ({ page }) => {
   await page.goto("./");
@@ -16,6 +16,48 @@ test("no request leaves the origin", async ({ page, baseURL }) => {
   await page.goto("./");
   await page.waitForLoadState("networkidle");
   expect(foreign).toEqual([]);
+});
+
+// ---- human vs AI ----
+const compareCards = (page) => page.locator("#compare .c-card");
+
+test("the human vs AI screen opens with four pairs and shows all 23 on request", async ({ page }) => {
+  await page.goto("./");
+  await expect(compareCards(page)).toHaveCount(23);
+  await expect(page.locator("#compare h2")).toHaveText("23 papers, human and AI side by side.");
+  await expect(page.locator("#compare .c-card:visible")).toHaveCount(4);
+  await expect(compareCards(page).first()).toContainText("Pref-CTRL");
+  await page.locator("#compare button.more").click();
+  await expect(page.locator("#compare .c-card:visible")).toHaveCount(23);
+  await expect(page.locator("#compare button.more")).toBeHidden();
+});
+
+test("each comparison shows the human figure on the left and the AI figure on the right", async ({ page }) => {
+  await page.goto("./");
+  const first = compareCards(page).first();
+  await expect(first.locator(".c-human .c-tag")).toHaveText("Human");
+  await expect(first.locator(".c-ai .c-tag")).toHaveText("AI");
+  await expect(first.locator(".c-human img")).toHaveAttribute("src", /compare\/.*-human-thumb\.jpg$/);
+  await expect(first.locator(".c-ai img")).toHaveAttribute("src", /compare\/.*-ai-thumb\.jpg$/);
+  const human = await first.locator(".c-human").boundingBox();
+  const ai = await first.locator(".c-ai").boundingBox();
+  expect(human.x).toBeLessThan(ai.x);
+});
+
+test("a comparison opens the viewer, which steps through the shown pairs and closes", async ({ page }) => {
+  await page.goto("./");
+  await compareCards(page).first().locator(".c-open").click();
+  const viewer = page.locator("#compare dialog");
+  await expect(viewer).toBeVisible();
+  await expect(viewer.locator("img.human")).toHaveAttribute("src", /compare\/.*-human\.jpg$/);
+  await expect(viewer.locator("img.ai")).toHaveAttribute("src", /compare\/.*-ai\.jpg$/);
+  await expect(viewer.locator(".g-pos")).toHaveText("1 / 4");
+  await viewer.locator("button.next").click();
+  await expect(viewer.locator(".g-pos")).toHaveText("2 / 4");
+  await page.keyboard.press("ArrowLeft");
+  await expect(viewer.locator(".g-pos")).toHaveText("1 / 4");
+  await page.keyboard.press("Escape");
+  await expect(viewer).toBeHidden();
 });
 
 test("the hero shows the picked blueprint and the paper's name", async ({ page }) => {
@@ -367,7 +409,7 @@ test("the top nav links to the sections and marks the one in view", async ({ pag
   test.skip(info.project.name === "phone", "the nav collapses on a phone");
   await page.goto("./");
   const links = await page.locator("header.nav nav a").evaluateAll((els) => els.map((e) => e.getAttribute("href")));
-  expect(links).toEqual(["#run", "#paper", "#gallery", "#edit", "#rebuild", "#poster", "#library"]);
+  expect(links).toEqual(["#run", "#paper", "#gallery", "#compare", "#edit", "#rebuild", "#poster", "#library"]);
   await page.locator("#library").scrollIntoViewIfNeeded();
   await expect(page.locator('header.nav nav a[href="#library"]')).toHaveAttribute("aria-current", "true");
 });

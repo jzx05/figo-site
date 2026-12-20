@@ -1,0 +1,722 @@
+{
+ "study": "cb-t2i-method",
+ "bench": "CraftBench t2i",
+ "model": [
+  "gemini-3-pro-image"
+ ],
+ "items": [
+  {
+   "id": "craftbench-0005",
+   "title": "Pref-CTRL: Preference Driven LLM Alignment using Representation Editing",
+   "caption": "Figure 2: Overview of Pref-CTRL: During value function training, preferred, rejected, and LLM-generated hidden states are extracted from a frozen LLM using preference data, unlike RLHF which fine-tunes the model. The value function estimates a reward for each hidden state, which are then used to train the objective loss functions: ℒ Regression \\mathcal{L}_{\\text{Regression}} , ℒ Margin \\mathcal{L}_{\\text{Margin}} , and ℒ Regularizer \\mathcal{L}_{\\text{Regularizer}} .",
+   "candidate": "c3",
+   "verdict": "Tie",
+   "human": {
+    "image": "img/compare/craftbench-0005-human.jpg",
+    "thumb": "img/compare/craftbench-0005-human-thumb.jpg",
+    "size": [
+     792,
+     210
+    ],
+    "thumb_size": [
+     720,
+     191
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0005-ai.jpg",
+    "thumb": "img/compare/craftbench-0005-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0008",
+   "title": "gMatch: Fine-Grained and Hardware-Efficient Subgraph Matching on GPUs",
+   "caption": "Figure 4 . An overview of gMatch.",
+   "candidate": "noref-1",
+   "verdict": "Human",
+   "human": {
+    "image": "img/compare/craftbench-0008-human.jpg",
+    "thumb": "img/compare/craftbench-0008-human-thumb.jpg",
+    "size": [
+     997,
+     578
+    ],
+    "thumb_size": [
+     720,
+     417
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0008-ai.jpg",
+    "thumb": "img/compare/craftbench-0008-ai-thumb.jpg",
+    "size": [
+     1600,
+     893
+    ],
+    "thumb_size": [
+     720,
+     402
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0016",
+   "title": "ProDock: From multi-target consensus docking into database-backed storage",
+   "caption": "Figure 1: Overview of the ProDock workflow. The package organizes docking into four connected stages: preprocessing of receptor and ligand inputs, docking execution, postprocessing of poses and interaction fingerprints, and SQLite result repository for downstream querying and comparison.",
+   "candidate": "c3",
+   "verdict": "Human",
+   "human": {
+    "image": "img/compare/craftbench-0016-human.jpg",
+    "thumb": "img/compare/craftbench-0016-human-thumb.jpg",
+    "size": [
+     996,
+     417
+    ],
+    "thumb_size": [
+     720,
+     301
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0016-ai.jpg",
+    "thumb": "img/compare/craftbench-0016-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0019",
+   "title": "Cross-Stage Coherence in Hierarchical Driving VQA: Explicit Baselines and Learned Gated Context Projectors",
+   "caption": "Figure 2: Architecture of the implicit variant. The frozen InternVL3-8B-Instruct backbone carries three stage-specific LoRA adapters. After each stage, a gated context projector extracts the hidden state at the final prompt token and injects a normalized, gated projection into the input embeddings of the next stage. The full three-stage chain executes in a single inference pipeline.",
+   "candidate": "c3",
+   "verdict": "Model",
+   "human": {
+    "image": "img/compare/craftbench-0019-human.jpg",
+    "thumb": "img/compare/craftbench-0019-human-thumb.jpg",
+    "size": [
+     1600,
+     1058
+    ],
+    "thumb_size": [
+     720,
+     476
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0019-ai.jpg",
+    "thumb": "img/compare/craftbench-0019-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0046",
+   "title": "PASR: Pose-Aware 3D Shape Retrieval from Occluded Single Views",
+   "caption": "Figure 2 : Overall architecture of PASR. (a) We distill semantic and spatial knowledge from a 2D foundation model into a 3D point cloud encoder. (b) Given a query image, we first perform an initial search by rendering the features of each 3D shape from a set of predefined poses and comparing them to the query image features. (c) Then, for the top-k candidates, we iteratively refine their poses to find the shape and pose that best reconstruct the query’s feature map via analysis-by-synthesis.",
+   "candidate": "c2",
+   "verdict": "Human",
+   "human": {
+    "image": "img/compare/craftbench-0046-human.jpg",
+    "thumb": "img/compare/craftbench-0046-human-thumb.jpg",
+    "size": [
+     996,
+     534
+    ],
+    "thumb_size": [
+     720,
+     386
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0046-ai.jpg",
+    "thumb": "img/compare/craftbench-0046-ai-thumb.jpg",
+    "size": [
+     1600,
+     893
+    ],
+    "thumb_size": [
+     720,
+     402
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0048",
+   "title": "MUSIC: Learning Muscle-Driven Dexterous Hand Control",
+   "caption": "Figure 2 . System Overview. The whole system of our framework is trained in three stages. First, we learn a single-hand tracking policy π track \\pi_{\\text{track}} that outputs high-frequency muscle activations for direct muscle-driven control (Sec. 4 ). Second, we perform on-policy distillation to obtain a VAE decoder as a low-level servo for muscle control, while taking as input the well-structured latent action 𝐳 t \\mathbf{z}_{t} (Sec. 5 ). Lastly, we train a piece-specific high-level controller over the latent to synthesize motions for piano playing (Sec. 6 ). While the first and third stag",
+   "candidate": "c2",
+   "verdict": "Tie",
+   "human": {
+    "image": "img/compare/craftbench-0048-human.jpg",
+    "thumb": "img/compare/craftbench-0048-human-thumb.jpg",
+    "size": [
+     897,
+     333
+    ],
+    "thumb_size": [
+     720,
+     267
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0048-ai.jpg",
+    "thumb": "img/compare/craftbench-0048-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0068",
+   "title": "ViPS: Video-informed Pose Spaces for Auto-Rigged Meshes",
+   "caption": "Figure 3 : The architecture of our universal pose denoiser f θ f_{\\theta} . Given a mesh M M and its skeleton S S in rest pose, we sample plausible poses using multiple iterations of the denoising process illustrated here. The rest pose is concatenated as reference to the noisy pose, and to capture skeleton node semantics, we compute per-node semantic features from the textured mesh. This information is aggregated into a set of per-node tokens and used to estimate a denoised pose with a transformer. Skeleton edges are used to guide attention using a specialized Skeletal Attention block [ 6 ] .",
+   "candidate": "noref-1",
+   "verdict": "Human",
+   "human": {
+    "image": "img/compare/craftbench-0068-human.jpg",
+    "thumb": "img/compare/craftbench-0068-human-thumb.jpg",
+    "size": [
+     1600,
+     648
+    ],
+    "thumb_size": [
+     720,
+     292
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0068-ai.jpg",
+    "thumb": "img/compare/craftbench-0068-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0074",
+   "title": "Listen, Pause, and Reason: Toward Perception-Grounded Hybrid Reasoning for Audio Understanding",
+   "caption": "Figure 2: An overview of our framework HyPeR. First, we construct the PAQA dataset with complex audio collection and hierarchical audio augmentation. Then each training example is converted into a grounded reasoning Chain-of-Thought containing verifiable acoustic evidence for explicit reasoning. In Stage 1, a pretrained audio language model is optimized on PAQA for structured reasoning that explicitly links perception to reasoning. To handle acoustic cues, HyPeR further introduces implicit reasoning with &lt;PAUSE&gt;, which allows HyPeR to listen, pause, and then reason. In Stage 2, the SFT-i",
+   "candidate": "c3",
+   "verdict": "Human",
+   "human": {
+    "image": "img/compare/craftbench-0074-human.jpg",
+    "thumb": "img/compare/craftbench-0074-human-thumb.jpg",
+    "size": [
+     896,
+     393
+    ],
+    "thumb_size": [
+     720,
+     316
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0074-ai.jpg",
+    "thumb": "img/compare/craftbench-0074-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0081",
+   "title": "MCSC-Bench: Multimodal Context-to-Script Creation for Realistic Video Production",
+   "caption": "Figure 1: An overview of our Multimodal Context-to-Script Creation (MCSC) task. Models should comprehend the multimodal long contexts, create the plot, and output the structured script, which includes material-based shots and newly planned shots.",
+   "candidate": "c1",
+   "verdict": "Tie",
+   "human": {
+    "image": "img/compare/craftbench-0081-human.jpg",
+    "thumb": "img/compare/craftbench-0081-human-thumb.jpg",
+    "size": [
+     996,
+     463
+    ],
+    "thumb_size": [
+     720,
+     335
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0081-ai.jpg",
+    "thumb": "img/compare/craftbench-0081-ai-thumb.jpg",
+    "size": [
+     1600,
+     893
+    ],
+    "thumb_size": [
+     720,
+     402
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0093",
+   "title": "On Reasoning Behind Next Occupation Recommendation",
+   "caption": "Figure 1 : Reasoning-Augmented Occupation Prediction Framework.",
+   "candidate": "c3",
+   "verdict": "Human",
+   "human": {
+    "image": "img/compare/craftbench-0093-human.jpg",
+    "thumb": "img/compare/craftbench-0093-human-thumb.jpg",
+    "size": [
+     1600,
+     924
+    ],
+    "thumb_size": [
+     720,
+     416
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0093-ai.jpg",
+    "thumb": "img/compare/craftbench-0093-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0098",
+   "title": "VARIANT: Web Server for Decoding and Analyzing Viral Mutations at Genome and Protein Levels",
+   "caption": "Figure 1: Overview of the VARIANT web server for genome- and protein-level viral mutation analysis. The VARIANT web server supports both single- and multi-segment viral genomes and offers single or batch decoding modes. The workflow begins with user pre-configuration and input of reference genome and proteome sequences (FASTA Format) along with aligned viral genomes (MSA Format). The server performs mutation decoding at both the nucleotide (genome-level) and amino acid (protein-level) resolution, supporting standard mutation types such as substitutions, insertions, and deletions, as well as co",
+   "candidate": "c1",
+   "verdict": "Model",
+   "human": {
+    "image": "img/compare/craftbench-0098-human.jpg",
+    "thumb": "img/compare/craftbench-0098-human-thumb.jpg",
+    "size": [
+     1079,
+     1041
+    ],
+    "thumb_size": [
+     720,
+     695
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0098-ai.jpg",
+    "thumb": "img/compare/craftbench-0098-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0103",
+   "title": "Reducing the Offline-Streaming Gap for Unified ASR Transducer with Consistency Regularization",
+   "caption": "Figure 1: Unified Transducer training in dual mode with mode-consistency regularization (MCR-RNNT) loss.",
+   "candidate": "c1",
+   "verdict": "Tie",
+   "human": {
+    "image": "img/compare/craftbench-0103-human.jpg",
+    "thumb": "img/compare/craftbench-0103-human-thumb.jpg",
+    "size": [
+     1060,
+     1210
+    ],
+    "thumb_size": [
+     631,
+     720
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0103-ai.jpg",
+    "thumb": "img/compare/craftbench-0103-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0106",
+   "title": "Factual and Edit-Sensitive Graph-to-Sequence Generation via Graph-Aware Adaptive Noising",
+   "caption": "Figure 1 : DLM4G framework: (A) Graph-Sequence alignment set { 𝒜 \\mathcal{A} }, obtains the aligned tokens; (B) The model is trained with a graph-aware noising schedule (C) Trained DLM4G samples output sequence conditioned on graph.",
+   "candidate": "c2",
+   "verdict": "Human",
+   "human": {
+    "image": "img/compare/craftbench-0106-human.jpg",
+    "thumb": "img/compare/craftbench-0106-human-thumb.jpg",
+    "size": [
+     1600,
+     515
+    ],
+    "thumb_size": [
+     720,
+     232
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0106-ai.jpg",
+    "thumb": "img/compare/craftbench-0106-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0115",
+   "title": "Machine learning approaches to uncover the neural mechanisms of motivated behaviour: from ADHD to individual differences in effort and reward sensitivity",
+   "caption": "Figure 3.1 : Experimental design, EEG data acquisition, preprocessing, feature extraction and classification pipeline. A. EEG was recorded during two conditions: resting state with eyes closed and performance of the stop-signal task. B. In the stop-signal task, participants responded to directional arrows on “Go” trials and withheld responses when a stop signal appeared. C. EEG data were preprocessed with bandpass (0–95 Hz) and notch (48–52 Hz) filters, followed by common average re-referencing. Spectral power features were extracted from 2-s resting-state epochs and 1-s task-related epochs. D",
+   "candidate": "c3",
+   "verdict": "Human",
+   "human": {
+    "image": "img/compare/craftbench-0115-human.jpg",
+    "thumb": "img/compare/craftbench-0115-human-thumb.jpg",
+    "size": [
+     1286,
+     1600
+    ],
+    "thumb_size": [
+     579,
+     720
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0115-ai.jpg",
+    "thumb": "img/compare/craftbench-0115-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0121",
+   "title": "OmniMouse: Scaling properties of multi-modal, multi-task Brain Models on 150B Neural Tokens",
+   "caption": "Figure 3: Model architecture. OmniMouse introduces a unified framework that handles arbitrary combinations of neural forecasting, sub-population prediction, stimulus encoding, and behavioral decoding through flexible masking. We adopt single-neuron, single-time-chunk tokenization and a cross-attention encoder (following POYO+ (Azabou et al. , 2025 ) ), along with analogous queries to the multi-modal cross-attention decoder. A step-by-step summary of the training procedure is provided in Appendix A.4 .",
+   "candidate": "c3",
+   "verdict": "Tie",
+   "human": {
+    "image": "img/compare/craftbench-0121-human.jpg",
+    "thumb": "img/compare/craftbench-0121-human-thumb.jpg",
+    "size": [
+     1600,
+     601
+    ],
+    "thumb_size": [
+     720,
+     270
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0121-ai.jpg",
+    "thumb": "img/compare/craftbench-0121-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0133",
+   "title": "CKM Beyond Channel Gain: Spatial Correlation Map Construction with Deep Learning",
+   "caption": "Figure 4: Architecture of E-SRResNet.",
+   "candidate": "c3",
+   "verdict": "Human",
+   "human": {
+    "image": "img/compare/craftbench-0133-human.jpg",
+    "thumb": "img/compare/craftbench-0133-human-thumb.jpg",
+    "size": [
+     1600,
+     389
+    ],
+    "thumb_size": [
+     720,
+     175
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0133-ai.jpg",
+    "thumb": "img/compare/craftbench-0133-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0134",
+   "title": "Phonemes vs. Projectors: An Investigation of Speech-Language Interfaces for LLM-based ASR",
+   "caption": "Figure 1: Overview of the two types of speech–language interfaces studied in this work. (a) Projector-based: a trainable projector transforms downsampled speech-encoder ouput vectors into the LLM embedding space, followed by LoRA adaptation of the LLM. (b) Phoneme-based: we first train a CTC speech-to-phoneme (S2P) model, then feed sampled phoneme sequences into the LLM and adapt it with LoRA for phoneme-to-grapheme (P2G) generation.",
+   "candidate": "noref-1",
+   "verdict": "Tie",
+   "human": {
+    "image": "img/compare/craftbench-0134-human.jpg",
+    "thumb": "img/compare/craftbench-0134-human-thumb.jpg",
+    "size": [
+     1600,
+     814
+    ],
+    "thumb_size": [
+     720,
+     366
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0134-ai.jpg",
+    "thumb": "img/compare/craftbench-0134-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0138",
+   "title": "Deep Supervised Contrastive Learning of Pitch Contours for Robust Pitch Accent Classification in Seoul Korean",
+   "caption": "Figure 2: Overview of the proposed Dual-Glob framework. The model processes entire F 0 F_{0} contours via parallel clean ( x c x_{c} ) and augmented ( x a x_{a} ) views using a shared encoder. A composite supervised contrastive objective ( ℒ T ​ o ​ t ​ a ​ l \\mathcal{L}_{Total} ) enforces structural consistency across both views to learn robust representations.",
+   "candidate": "c2",
+   "verdict": "Human",
+   "human": {
+    "image": "img/compare/craftbench-0138-human.jpg",
+    "thumb": "img/compare/craftbench-0138-human-thumb.jpg",
+    "size": [
+     1600,
+     671
+    ],
+    "thumb_size": [
+     720,
+     302
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0138-ai.jpg",
+    "thumb": "img/compare/craftbench-0138-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0154",
+   "title": "PCM-NeRF: Probabilistic Camera Modeling for Neural Radiance Fields under Pose Uncertainty",
+   "caption": "Figure 4 : Overview of the Uncertainty Feedback Loop. The framework establishes a dynamic link between view reliability and pose precision. (1) Initialization : Initial reliability is computed from feature correspondences ℳ i , j \\mathcal{M}_{i,j} to provide a starting prior for camera uncertainty. (2) Dynamic Performance : A feedback buffer ℬ i \\mathcal{B}_{i} tracks rolling PSNR scores to compute the dynamic confidence γ i ( t ) = ( 1 − α ) ​ γ i ( 0 ) + α ​ γ ^ i ( t ) \\gamma_{i}^{(t)}=(1-\\alpha)\\gamma_{i}^{(0)}+\\alpha\\hat{\\gamma}_{i}^{(t)} . (3) Probabilistic Optimization : The uncertainty",
+   "candidate": "noref-1",
+   "verdict": "Tie",
+   "human": {
+    "image": "img/compare/craftbench-0154-human.jpg",
+    "thumb": "img/compare/craftbench-0154-human-thumb.jpg",
+    "size": [
+     897,
+     516
+    ],
+    "thumb_size": [
+     720,
+     414
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0154-ai.jpg",
+    "thumb": "img/compare/craftbench-0154-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0166",
+   "title": "ROSE: An Intent-Centered Evaluation Metric for NL2SQL",
+   "caption": "Figure 1: ROSE Scoring Cascade. The red path indicates the workflow when execution results do not match, while the blue path is followed when they do.",
+   "candidate": "noref-1",
+   "verdict": "Human",
+   "human": {
+    "image": "img/compare/craftbench-0166-human.jpg",
+    "thumb": "img/compare/craftbench-0166-human-thumb.jpg",
+    "size": [
+     997,
+     668
+    ],
+    "thumb_size": [
+     720,
+     482
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0166-ai.jpg",
+    "thumb": "img/compare/craftbench-0166-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0174",
+   "title": "GAMMAF: A Common Framework for Graph-Based Anomaly Monitoring Benchmarking in LLM Multi-Agent Systems",
+   "caption": "Figure 2: Overview of the proposed framework for multi-agent adversarial synthesis and defense benchmarking. The pipeline is divided into (Left) a training data generation phase using varied network topologies (Chain, Tree, Random) to produce text and numerical embeddings, and (Right) a defense evaluation phase where models are benchmarked through iterative rounds of live debate and malicious agent pruning.",
+   "candidate": "c3",
+   "verdict": "Human",
+   "human": {
+    "image": "img/compare/craftbench-0174-human.jpg",
+    "thumb": "img/compare/craftbench-0174-human-thumb.jpg",
+    "size": [
+     1600,
+     1154
+    ],
+    "thumb_size": [
+     720,
+     519
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0174-ai.jpg",
+    "thumb": "img/compare/craftbench-0174-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0198",
+   "title": "RaTA-Tool: Retrieval-based Tool Selection with Multimodal Large Language Models",
+   "caption": "Figure 3: Overview of our pipeline. RaTA-Tool supports multimodal user queries by jointly processing the input prompt and associated modalities. A fine-tuned LLM encodes the combined inputs to generate a structured task description of the user request, further aligned via Direct Preference Optimization (DPO). This description is embedded and used to retrieve the most relevant tool from an external tool collection.",
+   "candidate": "c3",
+   "verdict": "Human",
+   "human": {
+    "image": "img/compare/craftbench-0198-human.jpg",
+    "thumb": "img/compare/craftbench-0198-human-thumb.jpg",
+    "size": [
+     987,
+     535
+    ],
+    "thumb_size": [
+     720,
+     390
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0198-ai.jpg",
+    "thumb": "img/compare/craftbench-0198-ai-thumb.jpg",
+    "size": [
+     1600,
+     679
+    ],
+    "thumb_size": [
+     720,
+     305
+    ]
+   }
+  },
+  {
+   "id": "craftbench-0210",
+   "title": "Closing the Domain Gap in Biomedical Imaging by In-Context Control Samples",
+   "caption": "Figure 3: Graphic representation of our method, CS-ARM-BN, and comparison to ARM-BN (Zhang et al.,, 2021 ) . Both are meta-learning methods that are be modified at test-time by using the BN statistics from the target domain (lilac). CS-ARM-BN uses control samples both at training and at inference time, which provides stability when (b) the number of perturbed samples is small or (c) the label distribution is shifted.",
+   "candidate": "noref-1",
+   "verdict": "Human",
+   "human": {
+    "image": "img/compare/craftbench-0210-human.jpg",
+    "thumb": "img/compare/craftbench-0210-human-thumb.jpg",
+    "size": [
+     793,
+     266
+    ],
+    "thumb_size": [
+     720,
+     242
+    ]
+   },
+   "ai": {
+    "image": "img/compare/craftbench-0210-ai.jpg",
+    "thumb": "img/compare/craftbench-0210-ai-thumb.jpg",
+    "size": [
+     1600,
+     893
+    ],
+    "thumb_size": [
+     720,
+     402
+    ]
+   }
+  }
+ ]
+}

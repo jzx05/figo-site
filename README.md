@@ -37,6 +37,12 @@ For each paper in the PaperBanana-Bench test set, Figo generated four candidates
 three with a style reference from the library and one without. I selected one
 per paper for `img/gallery/`. The selection is recorded in `data/gallery.json`.
 
+The human-vs-AI screen uses `data/compare.json` and `img/compare/`: 23 pairs from the
+cb-t2i-method CraftBench run, each setting the paper's published figure (Human) beside
+Figo's blueprint (AI). CraftBench t2i holds academic method-figure text-to-image
+samples, each with a human-drawn target; this run covers 53 of them. The same outside
+script writes the pairs from the run.
+
 ## The library
 
 `data/library.json` and `img/library/` are generated from Figo's exemplar library by

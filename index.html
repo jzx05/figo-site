@@ -38,6 +38,7 @@
       <a href="#run">Run</a>
       <a href="#paper">Paper</a>
       <a href="#gallery">Gallery</a>
+      <a href="#compare">Human vs AI</a>
       <a href="#edit">Edit</a>
       <a href="#rebuild">SVG</a>
       <a href="#poster">Poster</a>
@@ -120,6 +121,29 @@
             <h3></h3>
             <p class="d-meta"></p>
             <p class="g-nav"><button type="button" class="prev" aria-label="Previous figure">← Previous</button><span class="g-pos"></span><button type="button" class="next" aria-label="Next figure">Next →</button></p>
+          </div>
+        </div>
+      </dialog>
+    </section>
+
+    <section class="screen" id="compare">
+      <header class="head"><p class="eyebrow">Human vs AI</p><h2>Same paper, human and AI side by side.</h2></header>
+      <p class="compare-lede"><span></span></p>
+      <div class="compare-grid"></div>
+      <p class="compare-more"><button type="button" class="btn ghost more" hidden>Show all</button></p>
+      <p class="rights">Human is the paper's published figure; AI is a blueprint Figo drew from the paper's method section and caption. Figures belong to their authors.</p>
+      <dialog class="compare-viewer" aria-label="Human vs AI comparison">
+        <button type="button" class="d-close" aria-label="Close">×</button>
+        <div class="d-body">
+          <div class="compare-full">
+            <figure class="c-side c-human"><span class="c-tag">Human</span><img class="human" alt=""><figcaption>Published figure</figcaption></figure>
+            <figure class="c-side c-ai"><span class="c-tag">AI</span><img class="ai" alt=""><figcaption>Figo blueprint</figcaption></figure>
+          </div>
+          <div class="d-text">
+            <h3></h3>
+            <p class="d-caption"></p>
+            <p class="d-meta"></p>
+            <p class="g-nav"><button type="button" class="prev" aria-label="Previous comparison">← Previous</button><span class="g-pos"></span><button type="button" class="next" aria-label="Next comparison">Next →</button></p>
           </div>
         </div>
       </dialog>
