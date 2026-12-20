@@ -15,7 +15,7 @@ export function initCompare(root, data) {
     `Each pair sets a paper's published method figure (Human) beside the blueprint Figo drew ` +
     `from its method section and figure caption (AI, ${data.model.join(", ")}). ` +
     `Bench: ${data.bench} — academic method-figure text-to-image samples, each with a ` +
-    `human-drawn target; this run covers 53 of them, and ${items.length} pairs are shown here.`;
+    `human-drawn target.`;
 
   const cards = items.map((item, index) => {
     const card = document.createElement("article");
